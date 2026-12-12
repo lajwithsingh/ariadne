@@ -6,7 +6,7 @@ Ariadne is a TypeScript app that runs Relate natively in Node and as WebAssembly
 
 ## Step by step from the command line
 
-No install at all: open the live app at <https://lajwithsingh.github.io/ariadne/>. The steps below run everything on your own computer.
+No install at all: open the live app at <https://ariadne-trials.fly.dev/> (Fly.io) or <https://lajwithsingh.github.io/ariadne/> (GitHub Pages). The steps below run everything on your own computer.
 
 **1. Get the code.** You need Node 22 and git.
 

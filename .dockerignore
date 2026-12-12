@@ -1,0 +1,13 @@
+*
+!tools/serve-web.mjs
+!web/index.html
+!web/style.css
+!web/app.js
+!web/ariadne.worker.js
+!web/relate_bg.wasm
+!web/sw.js
+!web/fonts
+!web/licenses
+!web/data/demo.json
+!web/data/registry-2021.json
+!web/data/registry-sw.js
