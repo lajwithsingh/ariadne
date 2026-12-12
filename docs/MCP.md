@@ -63,6 +63,8 @@ $env:ARIADNE_LLM_API_KEY = "your OpenRouter key"
 npm run ask -- --allow-remote "Which trials rule out the heart attack patient, and why?"
 ```
 
+Run `npm run ask -- --allow-remote` with no question to get an `Ask Ariadne >` prompt and ask several questions in a row; type `exit` to stop. The key can also live in `.env` (copy `.env.example`). If the model keeps calling tools, the last round offers it no tools and asks it to answer from the results it already has.
+
 - **Provider and model:** OpenRouter, `deepseek/deepseek-v4.1-flash-1017`. Set `ARIADNE_LLM_MODEL` or `ARIADNE_LLM_BASE_URL` to change them. A judge enters their own key as `ARIADNE_LLM_API_KEY` in the environment. Ariadne never stores or prints it.
 - **No note leaves the device.** The model cannot send a note. Tools that need a patient take the id of one of the labelled synthetic sample patients, and the command substitutes that patient's text locally. Tool results carry public rule text and structured proofs, not note excerpts.
 - **Bounded.** One answer makes at most six rounds of tool calls and 1,024 output tokens per call. Without `--allow-remote` the command prints what would be sent and stops.

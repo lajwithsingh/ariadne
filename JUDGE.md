@@ -4,15 +4,67 @@
 
 Ariadne is a TypeScript app that runs Relate natively in Node and as WebAssembly in the browser. The store judges inspect is one `.rl` file. Built for the Relate by Neo4j hackathon.
 
-## The five-minute path
+## Step by step from the command line
 
-Use Node 22. No data download and no API key are needed.
+No install at all: open the live app at <https://lajwithsingh.github.io/ariadne/>. The steps below run everything on your own computer.
 
-1. `npm ci`
-2. `npm run judge`. It opens `store/ariadne-registry-2021.rl` read-only, checks that it matches the data the app loads, asks it a Cypher question, answers the five sample patients in rolled-back transactions, asks again in a fresh graph to confirm the answers repeat, and compares them with the recorded answers. Expect `All checks passed.`
-3. `npm run demo`, then open the printed address. Click **Sample case 1** and **Find trials**. Open any trial: the **Why** tab shows the rule, the MeSH path and a **How Relate found this** panel with the Cypher. The **Rehearse** tab flips a fact to Has or Denies and shows the verdicts move, in a transaction that rolls back.
-4. Paste your own note on the Patient screen. The facts read from it appear beside the note as you type, and nothing leaves the computer.
-5. Optional: `npm run check` runs the whole test suite, and `npm run results:check` replays every reported number from the downloaded data.
+**1. Get the code.** You need Node 22 and git.
+
+```
+git clone https://github.com/lajwithsingh/ariadne
+cd ariadne
+npm ci
+```
+
+**2. Check the Relate store.** No data download and no API key.
+
+```
+npm run judge
+```
+
+It opens `store/ariadne-registry-2021.rl` read-only, checks that it matches the data the app loads, asks it a Cypher question, answers the five sample patients in transactions that roll back, asks again in a fresh graph to confirm the answers repeat, and compares them with the recorded answers. It ends with `All checks passed.`
+
+**3. Open the app.**
+
+```
+npm run demo
+```
+
+Open the address it prints, `http://127.0.0.1:4174`.
+
+1. On **Patient**, click a sample such as **Recent heart attack**, then **Find trials**. Every one of the 500 trials gets a verdict: Eligible, Needs checking or Ruled out.
+2. Click the **Ruled out** tab and open a trial. **Summary** says why. **Why** shows the rule, the MeSH path through the graph and a **How Relate found this** panel with the Cypher.
+3. In **Summary**, click **Does not** next to the heart attack. The trial moves from Ruled out to Needs checking, and the change rolls back in a Relate transaction.
+4. **Closest to eligible** lists the trials one question away. **Ask about these next** lists the missing facts that keep the most trials open.
+5. **Check an AI** → **Fill in an example** → each claim of a chatbot's answer is Verified, Contradicted or Unverifiable against the same rules.
+6. Paste your own note on **Patient**. The facts read from it appear as you type, and the note never leaves the computer.
+
+**4. Ask Ariadne questions in plain English.** Optional; this needs a model key.
+
+In the app, click **Ask Ariadne**, open **Turn on AI answers with your own AI provider**, choose a provider (OpenRouter, OpenAI, Anthropic, Gemini, Groq, Mistral, DeepSeek or a local Ollama) and paste your key. The key stays in the page and is sent only to that provider. The model gets the verdicts and rule names, never the note.
+
+From the terminal, copy `.env.example` to `.env` and set `ARIADNE_LLM_API_KEY` to an OpenRouter key. Then start a question prompt:
+
+```
+npm run ask -- --allow-remote
+```
+
+Type a question at `Ask Ariadne >` and press Enter. Ask as many as you like, and type `exit` to stop. The model (`deepseek/deepseek-v4.1-flash-1017` unless you set `ARIADNE_LLM_MODEL`) reaches the graph only through Ariadne's read-only MCP tools, and each answer lists the tools it called. Questions to try:
+
+- `Which trials rule out the recent heart attack patient, and why? Name two.`
+- `Which missing facts would open the most trials for the kidney disease and stroke patient?`
+- `Is the no cardiac history patient eligible for NCT00161291? Show the rule.`
+
+For a single question: `npm run ask -- --allow-remote "your question"`.
+
+**5. Run the tests and replay the numbers.** Optional.
+
+```
+npm run check
+npm run results:check
+```
+
+`npm run check` runs lint, types, every unit test with a coverage gate and a duplicate-code check. `npm run results:check` replays every reported number from the downloaded data in a clean copy (see [DATA.md](DATA.md) for the download).
 
 ## The receipts
 

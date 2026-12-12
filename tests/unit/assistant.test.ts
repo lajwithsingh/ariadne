@@ -76,6 +76,13 @@ test("an unknown patient, bad arguments and endless tool calls are refused", asy
     await expect(askAriadne({ client, patients, question: "q", complete: async () => bad })).rejects.toThrow(
       "too many tool calls",
     );
+    const late = await askAriadne({
+      client,
+      patients,
+      question: "q",
+      complete: async (_messages, tools) => (tools.length ? bad : { role: "assistant", content: "from what I have" }),
+    });
+    expect(late.answer).toBe("from what I have");
   } finally {
     await close();
   }

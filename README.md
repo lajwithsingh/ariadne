@@ -9,7 +9,7 @@ Trial listings describe eligibility in free text. Ariadne turns their rules into
 
 **Result.** Over 75 NIST patient topics and 26,162 judged trials, ranking by the rule graph beat keyword search on NDCG@10 (0.441 to 0.557; paired p = 0.0001; 50 topics better, 23 worse, 2 tied). These are development results on the 2021 pools; the 2022 topics were not used. Limits are listed below.
 
-Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. [JUDGE.md](JUDGE.md) has the five-minute path, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)
+Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. To ask questions in plain English from the terminal, run `npm run ask -- --allow-remote` with an OpenRouter key in `.env`. [JUDGE.md](JUDGE.md) has the step-by-step command-line guide, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)
 
 | Criterion | Where it is answered |
 | --- | --- |

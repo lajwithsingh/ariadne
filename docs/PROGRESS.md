@@ -163,6 +163,11 @@ Read `docs/CODEMAP.md` for existing files and exported functions before adding c
 
 ## Session log
 
+### 2026-12-12 — claude-auditor — Judges' command-line guide and interactive ask
+
+- JUDGE.md has a step-by-step command-line guide: clone, `npm ci`, `npm run judge`, `npm run demo` with what to click, asking questions in the app or the terminal, then `npm run check` and `npm run results:check`. Checked on a fresh clone from GitHub: `npm ci` and `npm run judge` passed in 55 s and the demo server answered.
+- `npm run ask -- --allow-remote` with no question opens an `Ask Ariadne >` prompt for several questions. Up to eight tool rounds; when they run out or the model replies empty, a last round offers no tools and asks for an answer from the results so far (unit tested). The answer budget is 4,000 tokens. Three sample questions answered live through OpenRouter.
+
 ### 2026-12-12 — claude-auditor — Wide layout, decision graph, Rehearse and Ask
 
 - At 1100 px and wider the Patient screen shows the trial list beside a workspace with Note, Why and Rehearse tabs; below that Trials is a tab. From 1280 px the rail shows labels. Scrollbars are hidden everywhere.

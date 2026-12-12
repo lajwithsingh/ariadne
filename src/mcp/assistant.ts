@@ -41,7 +41,7 @@ export interface Answer {
   calls: string[];
 }
 
-const maxRounds = 6;
+const maxRounds = 8;
 
 const instructions = (patients: readonly SamplePatient[]) =>
   [
@@ -120,11 +120,18 @@ export async function askAriadne(options: {
   for (let round = 0; round < maxRounds; round += 1) {
     const reply = await complete(messages, described);
     messages.push(reply);
-    if (!reply.tool_calls?.length) return { answer: reply.content ?? "", calls };
+    if (!reply.tool_calls?.length) {
+      if (reply.content?.trim()) return { answer: reply.content, calls };
+      break;
+    }
     for (const call of reply.tool_calls) {
       calls.push(call.function.name);
       messages.push({ role: "tool", tool_call_id: call.id, content: await runTool(client, call, patients, takesNote) });
     }
   }
+  // Out of rounds, or an empty reply: offer no tools and ask for an answer from the results gathered so far.
+  messages.push({ role: "user", content: "Answer now from the tool results above. Do not call more tools." });
+  const final = await complete(messages, []);
+  if (!final.tool_calls?.length && final.content) return { answer: final.content, calls };
   throw new Error("The assistant made too many tool calls without answering.");
 }
