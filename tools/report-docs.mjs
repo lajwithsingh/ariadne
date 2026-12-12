@@ -48,7 +48,7 @@ const forJudges = [
   "",
   `**Result.** Over ${nist.topics} NIST patient topics and ${count(nist.trials)} judged trials, ranking by the rule graph beat keyword search on NDCG@10 (${keywordNdcg.toFixed(3)} to ${fullNdcg.toFixed(3)}; paired p = ${ndcgVsKeyword.p.toFixed(4)}; ${ndcgVsKeyword.wins} topics better, ${ndcgVsKeyword.losses} worse, ${ndcgVsKeyword.ties} tied). These are development results on the 2021 pools; the 2022 topics were not used. Limits are listed below.`,
   "",
-  "Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. [JUDGE.md](JUDGE.md) has the five-minute path, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)",
+  "Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. [JUDGE.md](JUDGE.md) has the step-by-step guide, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)",
   "",
   "| Criterion | Where it is answered |",
   "| --- | --- |",

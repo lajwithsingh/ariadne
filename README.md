@@ -4,14 +4,49 @@ Trial listings describe eligibility in free text. Ariadne turns their rules into
 
 [Architecture](ARCHITECTURE.md) · [Public demo publishing steps](docs/PUBLISH.md) · [Submission draft](docs/devpost.md)
 
+## Quick start for judges
+
+### 1. In the browser, nothing to install
+
+Open **<https://ariadne-trials.fly.dev/>** (or the copy on [GitHub Pages](https://lajwithsingh.github.io/ariadne/)). The note never leaves your browser.
+
+1. Click **Try a sample patient**, then **Find trials**. All 500 trials come back as Eligible, Needs checking or Ruled out.
+2. Click the **Ruled out** tab and open a trial. **Why** shows the rule, the MeSH path through the graph and the Cypher that found it.
+3. Type `NCT00161291` in the filter and open it. In **Summary**, click **Does not** next to the heart attack: the trial moves from Ruled out to Needs checking, and the change is rolled back.
+4. Click **Ask Ariadne** (top right) to ask questions. To use an AI model, open **Turn on AI answers with your own AI provider** and paste your own key.
+
+### 2. On your computer
+
+You need [Node 22](https://nodejs.org/) and git. No data download and no API key.
+
+```sh
+git clone https://github.com/lajwithsingh/ariadne
+cd ariadne
+npm ci
+npm run judge
+npm run demo
+```
+
+`npm run judge` checks the Relate store and the five sample patients and ends with `All checks passed.` `npm run demo` prints `Ariadne is at http://127.0.0.1:4174`: open that address and follow the browser steps above.
+
+### 3. Ask questions in the terminal
+
+This needs an [OpenRouter](https://openrouter.ai/) key. Copy `.env.example` to `.env` (`cp .env.example .env`, or `Copy-Item .env.example .env` in PowerShell) and set `ARIADNE_LLM_API_KEY` in it. Then run:
+
+```sh
+npm run ask -- --allow-remote
+```
+
+Type a question at `Ask Ariadne >` and press Enter, for example `Which trials rule out the recent heart attack patient, and why? Name two.` Type `exit` to stop. The model reaches the graph only through Ariadne's read-only MCP tools and never sees a patient note.
+
+The full walkthrough, with what to expect at each step, is in [JUDGE.md](JUDGE.md).
+
 <!-- judge:begin -->
 ## For judges
 
-**Live app:** <https://ariadne-trials.fly.dev/> (Fly.io) · <https://lajwithsingh.github.io/ariadne/> (GitHub Pages). Nothing to install; patient notes stay in the browser.
-
 **Result.** Over 75 NIST patient topics and 26,162 judged trials, ranking by the rule graph beat keyword search on NDCG@10 (0.441 to 0.557; paired p = 0.0001; 50 topics better, 23 worse, 2 tied). These are development results on the 2021 pools; the 2022 topics were not used. Limits are listed below.
 
-Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. To ask questions in plain English from the terminal, run `npm run ask -- --allow-remote` with an OpenRouter key in `.env`. [JUDGE.md](JUDGE.md) has the step-by-step command-line guide, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)
+Run it with Node 22 and no data download or API key: `npm ci`, then `npm run judge`, then `npm run demo`. [JUDGE.md](JUDGE.md) has the step-by-step guide, every receipt with its source file, and the Relate capabilities used. [System card](docs/SYSTEM_CARD.md)
 
 | Criterion | Where it is answered |
 | --- | --- |
