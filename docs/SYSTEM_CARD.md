@@ -30,7 +30,7 @@ It is not a medical device and gives no medical advice. A clinician or the trial
 
 - **Claude** wrote the first versions of the readers, graph loaders, ranking, scoring and demo, drafted reference labels, and audited benchmark reports and code.
 - **Codex** developed and tested the compiler, evaluator, benchmarks and browser demo.
-- **DeepSeek**, through OpenRouter, generated rules in the offline compiler pilot and in the live agent and claims runs. The app does not call any model. A judge who wants to repeat the live runs supplies their own key as `ARIADNE_LLM_API_KEY`. [Agent setup](AGENT.md)
+- **DeepSeek**, through OpenRouter, generated rules in the offline compiler pilot and in the live agent and claims runs. The app decides every verdict with the graph. Only if a user turns on AI answers in Ask Ariadne with their own key does a typed question go to the provider they chose, with the verdicts, rule text and fact names but never the note text. A judge who wants to repeat the live runs supplies their own key as `ARIADNE_LLM_API_KEY`. [Agent setup](AGENT.md)
 
 ## Measured behaviour
 

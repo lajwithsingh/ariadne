@@ -10,6 +10,7 @@ import { candidateCypher } from "../store/cypher.js";
 import { sentences } from "../core/text.js";
 import { dateFromEpochDay, utcEpochDay } from "../core/temporal.js";
 import type { createDemoEngine, DemoSeed } from "./engine.js";
+import { aiContext, aiProviders, askAi } from "./ai.js";
 import { answerQuestion, blockers, changes, missing, openFacts, suggestedQuestions, type RuleView } from "./insight.js";
 import type { DemoRequest } from "./worker.js";
 
@@ -755,6 +756,14 @@ class AriadneApp extends HTMLElement {
     $("summary").addEventListener("click", ({ target }) => {
       const button = target instanceof Element ? target.closest<HTMLButtonElement>("button") : null;
       if (button?.dataset.goto) selectTab($(button.dataset.goto));
+      if (button?.dataset.tryAll) {
+        this.rehearsed.clear();
+        for (const [concept, mode] of JSON.parse(button.dataset.tryAll) as [string, "has" | "denies"][])
+          this.rehearsed.set(concept, mode);
+        this.rehearse();
+        selectTab($("tab-rehearse"));
+        return;
+      }
       const concept = button?.dataset.tryConcept;
       const mode = button?.dataset.tryMode;
       if (!concept || (mode !== "has" && mode !== "denies")) return;
@@ -762,6 +771,10 @@ class AriadneApp extends HTMLElement {
       this.rehearsed.set(concept, mode);
       this.rehearse();
       selectTab($("tab-rehearse"));
+    });
+    $("closest").addEventListener("click", ({ target }) => {
+      const id = target instanceof Element ? target.closest<HTMLElement>("[data-closest]")?.dataset.closest : undefined;
+      if (id) this.explain(id);
     });
     $("trial-nav").addEventListener("click", ({ target }) => {
       const id =
@@ -1213,6 +1226,31 @@ class AriadneApp extends HTMLElement {
     const counts = { eligible: 0, needs_checking: 0, ruled_out: 0 };
     for (const { state } of verdicts) counts[state] += 1;
     const open = openFacts(verdicts, names);
+    const titles = this.trialTitles();
+    const closest = verdicts
+      .filter(({ state }) => state === "needs_checking")
+      .map(({ trial, rules }) => ({ trial, open: rules.filter(({ value }) => value === "unknown").length }))
+      .sort((a, b) => a.open - b.open || a.trial.localeCompare(b.trial))
+      .slice(0, 3);
+    $("closest").innerHTML = closest.length
+      ? '<p class="eyebrow">Closest to eligible</p><ul>' +
+        closest
+          .map(
+            ({ trial, open }) =>
+              '<li><button type="button" data-closest="' +
+              esc(trial) +
+              '"><strong>' +
+              open +
+              (open === 1 ? " question" : " questions") +
+              " away</strong><span>" +
+              esc(clip(titles.get(trial) ?? trial, 70)) +
+              "</span><code>" +
+              esc(trial) +
+              "</code></button></li>",
+          )
+          .join("") +
+        '</ul><p class="caption">Nothing rules the patient out of these. Answer their open rules and they become eligible.</p>'
+      : "";
     $("overview").innerHTML = open.length
       ? '<p class="eyebrow">Ask about these next</p><ul class="open-facts" title="The note says nothing about these, and they keep the most trials open">' +
         open
@@ -1385,7 +1423,23 @@ class AriadneApp extends HTMLElement {
       ". " +
       (before.state === after.state
         ? "This trial stays " + esc(badges[after.state]) + "."
-        : "This trial moves from " + esc(badges[before.state]) + " to " + esc(badges[after.state]) + ".") +
+        : "<strong>This trial moves from " +
+          esc(badges[before.state]) +
+          " to " +
+          esc(badges[after.state]) +
+          ".</strong>") +
+      " Rules still open on this trial: " +
+      before.rules.filter(({ value }) => value === "unknown").length +
+      " → " +
+      after.rules.filter(({ value }) => value === "unknown").length +
+      "." +
+      (before.state === "ruled_out"
+        ? " Exclusions met: " +
+          before.rules.filter(({ rule, value }) => value === "true" && rules.get(rule)?.kind === "exc").length +
+          " → " +
+          after.rules.filter(({ rule, value }) => value === "true" && rules.get(rule)?.kind === "exc").length +
+          "."
+        : "") +
       " " +
       (changed.length
         ? changed.length + " of " + (changed.length + unchanged) + " trials change in all."
@@ -1430,9 +1484,56 @@ class AriadneApp extends HTMLElement {
       }),
     );
     $("ask-open").addEventListener("click", () => dialog.showModal());
+    const providers = $<HTMLSelectElement>("ai-provider");
+    providers.innerHTML = aiProviders
+      .map(({ id, label }) => '<option value="' + id + '">' + esc(label) + "</option>")
+      .join("");
+    const chooseProvider = () => {
+      const provider = aiProviders.find(({ id }) => id === providers.value) ?? aiProviders[0];
+      const model = $<HTMLInputElement>("ai-model");
+      model.value = provider.model;
+      model.placeholder = provider.model ? "" : "Type the model name your provider offers";
+      $<HTMLInputElement>("ai-key").placeholder =
+        provider.id === "ollama" ? "Not needed for a local model" : "Your " + provider.label + " key";
+    };
+    providers.addEventListener("change", chooseProvider);
+    chooseProvider();
     $("ask-form").addEventListener("submit", (event) => {
       event.preventDefault();
-      if (input.value.trim()) ask(input.value);
+      const question = input.value.trim();
+      const key = $<HTMLInputElement>("ai-key").value.trim();
+      const model = $<HTMLInputElement>("ai-model").value.trim();
+      const provider = aiProviders.find(({ id }) => id === $<HTMLSelectElement>("ai-provider").value) ?? aiProviders[0];
+      if (!question) return;
+      if (!model || (!key && provider.id !== "ollama") || !this.result) return ask(question);
+      const names = new Map(this.seed?.concepts.map(([id, name]) => [id, name]));
+      const { patient, verdicts } = this.result;
+      const context = aiContext({
+        facts: patient.facts,
+        age: patient.age,
+        sex: patient.sex,
+        verdicts,
+        rules: this.ruleViews(),
+        titles: this.trialTitles(),
+        names,
+        open: this.selected,
+      });
+      const answer = $("ask-answer");
+      answer.innerHTML = '<p class="caption">Asking ' + esc(model) + " through " + esc(provider.label) + "…</p>";
+      askAi({ provider, key, model }, question, context)
+        .then((text) => {
+          answer.innerHTML =
+            '<p class="eyebrow">AI answer · ' +
+            esc(model) +
+            " · " +
+            esc(provider.label) +
+            '</p><div class="ai-answer">' +
+            esc(text).replace(/\n/g, "<br>") +
+            '</div><p class="caption">Written by an AI from the graph\u2019s results. Check it against the proofs on the Patient screen.</p>';
+        })
+        .catch((error: unknown) => {
+          answer.innerHTML = "<p>" + esc(error instanceof Error ? error.message : "The AI request failed.") + "</p>";
+        });
     });
   }
 
@@ -1596,10 +1697,11 @@ class AriadneApp extends HTMLElement {
           ? demographic.reason
           : "Excluded by a rule the note meets: " + (decisive?.compiled?.text ?? decisive?.proof.atom.span ?? "") + "."
         : verdict.state === "needs_checking"
-          ? "The note does not say enough to settle " +
+          ? "Nothing rules the patient out, but the note does not settle " +
             open.length +
-            (open.length === 1 ? " rule." : " rules.") +
-            " Nothing rules the patient out."
+            " of this trial\u2019s " +
+            evidence.length +
+            " rules. It becomes Eligible only when every one is answered, so one answer rarely moves the verdict; watch the open count fall instead."
           : "Every rule the note can be checked against is satisfied.";
     const seen = new Set<string>();
     const ways = (verdict.state === "ruled_out" ? evidence.filter(({ decisive }) => decisive) : open)
@@ -1631,7 +1733,9 @@ class AriadneApp extends HTMLElement {
       "</p>" +
       (ways.length
         ? '<div class="ways"><p class="eyebrow">' +
-          (verdict.state === "ruled_out" ? "What if the note said otherwise" : "To settle it, ask about") +
+          (verdict.state === "ruled_out"
+            ? "What if the note said otherwise? Try it and watch the verdict move"
+            : "To settle it, ask about") +
           "</p><ul>" +
           ways
             .map(({ proof, compiled }) => {
@@ -1659,6 +1763,21 @@ class AriadneApp extends HTMLElement {
             })
             .join("") +
           '</ul><p class="caption">Trying an answer rechecks every trial and puts the note back. Nothing is saved.</p></div>'
+        : "") +
+      (verdict.state === "needs_checking" && ways.length
+        ? '<button type="button" class="primary try-all" data-try-all="' +
+          esc(
+            JSON.stringify([
+              ...new Map(
+                open.flatMap(({ proof, compiled }) =>
+                  proof.atom.concept
+                    ? [[proof.atom.concept, compiled?.kind === "exc" ? "denies" : "has"] as const]
+                    : [],
+                ),
+              ).entries(),
+            ]),
+          ) +
+          '">Try the answers that would let this patient in</button>'
         : "") +
       '<div class="actions"><button type="button" data-goto="tab-why">See the proof</button><button type="button" data-goto="tab-rehearse">Rehearse</button></div></div>'
     );

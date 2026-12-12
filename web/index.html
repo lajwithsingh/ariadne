@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' https://openrouter.ai https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://api.groq.com https://api.mistral.ai https://api.deepseek.com http://localhost:11434; worker-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Ariadne — Clinical trial eligibility</title>
-  <link rel="stylesheet" href="style.css" integrity="sha256-HCqyrp9RCZF8GJEtwTqox8UCF+pDgTLu6dYkT6s4Tqo=">
+  <link rel="stylesheet" href="style.css" integrity="sha256-IzlFCBVIqsJxqR9vcTG57Dpxv8wZ92aAx86ThdF+rEY=">
 </head>
 <body>
 <ariadne-app>
@@ -193,6 +193,7 @@ npm run demo    # opens this app</code></pre>
             <button id="verdict-tab-needs_checking" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-needs_checking" data-verdict="needs_checking" tabindex="-1"><span id="count-needs_checking" class="tab-count"></span><span class="tile-label">Needs checking</span></button>
             <button id="verdict-tab-ruled_out" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-ruled_out" data-verdict="ruled_out" tabindex="-1"><span id="count-ruled_out" class="tab-count"></span><span class="tile-label">Ruled out</span></button>
           </div>
+          <div id="closest" class="closest"></div>
           <div id="overview" class="overview" aria-live="polite"></div>
           <div class="toolbar">
             <label class="filter"><span class="visually-hidden">Filter trials</span><input id="trial-filter" type="search" autocomplete="off" placeholder="Filter by condition, drug or title, for example stroke" /></label>
@@ -288,7 +289,16 @@ npm run demo    # opens this app</code></pre>
   <dialog id="ask" class="drawer" aria-labelledby="ask-title">
     <form method="dialog" class="drawer-head"><h2 id="ask-title">Ask Ariadne</h2><button type="submit" aria-label="Close">✕</button></form>
     <p class="caption">Ask Ariadne uses no AI. It answers these questions straight from the verdicts on the Patient screen, so it knows only these questions, and a typed question is matched to the nearest one. Nothing leaves this tab.</p>
-    <p class="caption">For questions in your own words, an optional AI assistant runs on your computer: <code>npm run ask</code> with your own OpenRouter key. It reads the same graph results and is never sent a patient note. See docs/MCP.md.</p>
+    <details id="ai-setup" class="ai-setup">
+      <summary>Turn on AI answers with your own AI provider</summary>
+      <label for="ai-provider">Provider</label>
+      <select id="ai-provider"></select>
+      <label for="ai-model">Model</label>
+      <input id="ai-model" type="text" autocomplete="off" spellcheck="false">
+      <label for="ai-key">API key</label>
+      <input id="ai-key" type="password" autocomplete="off" spellcheck="false">
+      <p class="caption">With a provider set, questions you type go to that provider, straight from this tab. Sent: your question, the verdicts, the trials' rule text and the names of the facts Ariadne read, such as "Myocardial Infarction, past". Never sent: the note's text. The key stays in this tab's memory and is gone when you close it. The verdicts themselves always come from the graph.</p>
+    </details>
     <div id="ask-suggestions" class="stack" aria-label="Suggested questions"></div>
     <form id="ask-form" class="ask-form">
       <label for="ask-input">Your question</label>
@@ -298,6 +308,6 @@ npm run demo    # opens this app</code></pre>
     <div id="ask-answer" aria-live="polite"></div>
   </dialog>
 </ariadne-app>
-<script type="module" src="app.js" integrity="sha256-v28oWvB30mde8fs1T4rRvmHUtAuLKanpEk5KhH43wtI="></script>
+<script type="module" src="app.js" integrity="sha256-aLN7GVjsjKe4AnqimN9uHF1DSgKZG8+Qdzvq3RbODJ4="></script>
 </body>
 </html>

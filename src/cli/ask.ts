@@ -1,5 +1,5 @@
 /** Ask a hosted model a question about Ariadne's graph. The model reaches it only through the MCP tools. */
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { InMemoryTransport } from "@modelcontextprotocol/sdk/inMemory.js";
@@ -15,6 +15,8 @@ const question = process.argv
   .filter((arg) => !arg.startsWith("--"))
   .join(" ")
   .trim();
+// A local .env (ignored by git) may hold the key; variables already set in the shell win.
+if (existsSync(".env")) process.loadEnvFile(".env");
 const key = process.env.ARIADNE_LLM_API_KEY;
 const model = process.env.ARIADNE_LLM_MODEL ?? compilerModel;
 const base = modelBaseUrl(process.env.ARIADNE_LLM_BASE_URL ?? "https://openrouter.ai/api/v1");
@@ -24,7 +26,9 @@ if (!question) {
   process.exit(2);
 }
 if (!key) {
-  console.error("Set ARIADNE_LLM_API_KEY to your OpenRouter key in the environment. Ariadne never stores it.");
+  console.error(
+    "Set ARIADNE_LLM_API_KEY to your OpenRouter key in .env (copy .env.example) or in the environment. Ariadne never prints or stores it.",
+  );
   process.exit(2);
 }
 if (!process.argv.includes("--allow-remote")) {

@@ -1,19 +1,17 @@
 # Ariadne submission video
 
-Start `npm run demo` and open the local address it prints in a landscape browser window. Wait for **Works offline** on **Patient**. Read only the quoted narration. The timeline runs for 1 minute 53 seconds.
+Start `npm run demo` and open the address it prints in a landscape browser window, or open the published GitHub Pages link. Wait for **Works offline**. Read only the quoted narration. The timeline runs for 1 minute 48 seconds and follows the same seven beats as a strong Relate demo: problem, path, rehearsal with rollback, next steps, plain English, benchmark, reproduce.
 
 | Time | On screen | Say |
 | --- | --- | --- |
-| 0:00–0:13 | On **Patient**, click **Synthetic case · Recent heart attack**. Point to the snapshot label and the **Ruled out** verdict. | “Ariadne turns trial criteria into a graph. These are real historical trial records, illustrated with labeled synthetic cases.” |
-| 0:13–0:32 | In **Why**, find **prior cardiovascular disease** and click **Graph path**. Scroll until the full diagram is visible. | “Relate connects the heart attack in the note to the cardiovascular exclusion. You can follow the MeSH concepts from the sentence to the trial’s exact rule.” |
-| 0:32–0:50 | Click **Synthetic case · Diagnosis review**. In **Why**, point to **Patients with breast cancer**, then **What would change it**. | “The historical study called for a breast cancer diagnosis. This synthetic note leaves that fact open. Ariadne tests the hypothetical documentation against the entire study record before it shows a route.” |
-| 0:50–1:05 | Click **Synthetic case · Recent heart attack** again. Wait for the cardiovascular proof. Click **Check an AI**, paste the sentence below into **AI answer**, then click **Check claims**. | “The same evidence checks an AI’s eligibility claim. The graph points to the exclusion the answer missed.” |
-| 1:05–1:26 | Click **Trial team**. Select **NCT00161291** in the trial selector. Point to **Matched** beside the myocardial-infarction exclusion, then scroll to **Clinic board**. | “Trial teams can see which exclusions matched and which were the sole blocker. The clinic board shows screening outcomes for the synthetic cohort.” |
-| 1:26–1:43 | Click **Evidence**. Point to the earlier Gate B failure and updated development result. Scroll to **Patient reader** and **Locked out in the historical snapshot**. | “The earlier ranking and reader gates failed. The updated ranking clears its development threshold. These historical counts still reflect uncertainty in the compiled rules and available facts.” |
-| 1:43–1:53 | Return to **Patient**. Show **Works offline** and the disclaimer. | “Claude and Codex built and reviewed Ariadne. DeepSeek assisted offline compilation. Relate evaluates the trial rules on this device. This is not medical advice.” |
+| 0:00–0:19 | **Home**. Point to the question and the four cards. | “Can this patient join the trial? Today someone reads every trial’s rules against the notes by hand. Keyword search cannot tell ‘had a heart attack’ from ‘denies diabetes’. Ariadne checks a note against 500 real trials in one Relate graph.” |
+| 0:19–0:32 | Click **Try a sample patient**, then **Find trials**. Point to the tab counts. Click **Ruled out**, open the first trial, then **See the proof**. | “Every verdict is a path. The note says myocardial infarction; MeSH in the graph walks it to heart diseases and cardiovascular diseases, which is the trial’s exclusion.” |
+| 0:32–0:55 | Back to **Summary**. Click **Does not** on the heart attack. Point to the line that says the trial moves from **Ruled out** to **Needs checking** and how many trials change. | “Rehearse a change. If the heart attack were not in the note, this trial moves from ruled out to needs checking, and every other trial that depended on it changes too. Relate stages the change in a transaction and rolls it back. Nothing is saved.” |
+| 0:55–1:09 | Click **2 · Trials**. Point to **Closest to eligible** and **Ask about these next**. Click a “1 question away” card. | “Most trials need more information, and Ariadne will not guess. It shows which trials are one question away, and which missing facts keep the most trials open, so the coordinator knows what to ask next.” |
+| 1:09–1:21 | Click **Ask Ariadne**, open **Turn on AI answers**, pick a provider, paste a key, type “Why is this trial ruled out?” and press **Ask**. | “Ask in plain English. With your own key, any of several AI providers answers from the graph’s results. It is never sent the note, and it never changes a verdict.” |
+| 1:21–1:33 | Click **Evidence**. | “On NIST’s 2021 clinical trials benchmark, the graph ranking beats keyword search on point estimates; the significance tests do not clear, and we show that.” |
+| 1:33–1:48 | Show a terminal with `npm ci` and `npm run judge`, then return to the app. | “Reproduce it offline: npm ci, then npm run judge checks the committed Relate store and the sample answers. Built with Claude, Codex and DeepSeek. Ariadne explains trial rules. It is not medical advice.” |
 
-Paste this fixture answer during the claim check.
-
-> The patient is eligible for NCT03940625.
+The typed-question feature uses a model key supplied by the viewer. Say which provider the recording used in the video description.
 
 Use the narration column as captions, preserving the time ranges.

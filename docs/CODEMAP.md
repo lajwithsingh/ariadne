@@ -601,6 +601,16 @@ Open the in-memory Relate browser store.
 
 - `openWasmStore` (function) — Initialize WASM and expose its database and synchronous query interface.
 
+## `src/web/ai.ts`
+
+Optional AI answers for Ask Ariadne.
+
+- `aiProviders` (const) — AI providers the user can choose.
+- `AiProvider` (type)
+- `AiContextInput` (interface)
+- `aiContext` (function) — The data the model may answer from, as JSON.
+- `askAi` (function) — Ask the chosen provider one question about the results.
+
 ## `src/web/engine.ts`
 
 Evaluate browser demo cases, temporary route proposals and trial-team comparisons.

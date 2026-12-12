@@ -66,4 +66,4 @@ npm run ask -- --allow-remote "Which trials rule out the heart attack patient, a
 - **Provider and model:** OpenRouter, `deepseek/deepseek-v4.1-flash-1017`. Set `ARIADNE_LLM_MODEL` or `ARIADNE_LLM_BASE_URL` to change them. A judge enters their own key as `ARIADNE_LLM_API_KEY` in the environment. Ariadne never stores or prints it.
 - **No note leaves the device.** The model cannot send a note. Tools that need a patient take the id of one of the labelled synthetic sample patients, and the command substitutes that patient's text locally. Tool results carry public rule text and structured proofs, not note excerpts.
 - **Bounded.** One answer makes at most six rounds of tool calls and 1,024 output tokens per call. Without `--allow-remote` the command prints what would be sent and stops.
-- The web app does not call a model. This command is an optional extra for agents and judges with a key.
+- The web app decides with the graph alone. Its optional AI answers (Ask Ariadne, the user's own key) are separate from this command, which is an extra for agents and judges with a key.

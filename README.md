@@ -141,7 +141,7 @@ The measured comparison with a BM25 keyword baseline, including where Ariadne do
 | `src/core` | Note reader, rule compiler, three-valued evaluator, ranker, MeSH graph |
 | `src/store` | Relate schema, loaders, the evidence Cypher, the `.rl` writer and the read-only verifier |
 | `src/web` | The browser app, the worker and the service worker |
-| `src/mcp` | A local read-only MCP server (`npm run mcp`) that lets an agent query the graph. The web app does not use it and runs no AI model |
+| `src/mcp` | A local read-only MCP server (`npm run mcp`) that lets an agent query the graph. The web app does not use it; its optional AI answers are in `src/web/ai.ts` |
 | `src/bench` | The NIST 2021 benchmark, the reader and Chia checks, and the optional model runs |
 | `src/cli` | `npm run` entry points: judge, verify-store, release, export-demo, aura |
 | `store/` | The committed Relate store judges can open |
@@ -181,6 +181,10 @@ The offline compiler turns registry criteria into Boolean expressions. The reade
 - The benchmark runs over the full snapshot, which `node tools/fetch-data.mjs data` downloads. [Data setup](DATA.md)
 
 ### Keys and models
+
+**AI answers in the app (optional).** Open **Ask Ariadne**, open **Turn on AI answers**, choose a provider (OpenRouter, OpenAI, Anthropic, Google Gemini, Groq, Mistral, DeepSeek or a local Ollama model), check the model name and paste your own key. Typed questions then go from your browser tab straight to that provider. It receives your question, the verdicts, the trials' rule text and the names of the facts Ariadne read; it never receives the note's text, and it never changes a verdict. The key stays in the tab's memory only. The recorded demo used OpenRouter with `deepseek/deepseek-v4.1-flash-1017`. Without a key, Ask Ariadne answers a fixed set of questions with no AI.
+
+**Terminal assistant (optional).** Copy `.env.example` to `.env` in the project folder and set `ARIADNE_LLM_API_KEY` to an OpenRouter key; `.env` is ignored by git. Then run `npm run ask -- --allow-remote "your question"`.
 
 The app, `npm run demo` and `npm run verify:store` need no API key. Only the optional commands call a model, namely `npm run ask` (an assistant that answers questions through the MCP tools, which never receives a note) and the live agent and claims runs: the provider is OpenRouter, the model `deepseek/deepseek-v4.1-flash-1017`, and a judge enters their own key as `ARIADNE_LLM_API_KEY` in the environment. [Agent setup](docs/AGENT.md)
 
