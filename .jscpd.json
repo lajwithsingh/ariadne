@@ -1,0 +1,10 @@
+{
+  "threshold": 3,
+  "minLines": 8,
+  "minTokens": 60,
+  "path": ["src", "tools"],
+  "ignore": ["**/*.test.ts", "**/fixtures/**", "web/app.js"],
+  "format": ["typescript", "javascript"],
+  "reporters": ["console"],
+  "gitignore": true
+}

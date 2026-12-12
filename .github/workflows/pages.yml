@@ -1,0 +1,44 @@
+name: Publish demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm run web
+      - name: Stage the public site with the committed registry slice
+        run: |
+          mkdir -p build/pages/data
+          cp web/index.html web/style.css web/app.js web/ariadne.worker.js web/relate_bg.wasm build/pages/
+          cp web/data/registry-sw.js build/pages/sw.js
+          cp -R web/fonts web/licenses build/pages/
+          cp web/data/registry-2021.json build/pages/data/demo.json
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: build/pages
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

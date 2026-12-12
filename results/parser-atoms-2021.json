@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "split": 2021,
+  "labelProvenance": "Independently AI-drafted reference labels",
+  "criteria": 50,
+  "matchedCriteria": 50,
+  "labelHash": "8c4b97b8569737c466e28afe5762b3a1ab2a0411150c0f4a2b8fc538544b4aee",
+  "scores": {
+    "concept": {
+      "strict": {
+        "correct": 8,
+        "predicted": 34,
+        "expected": 75,
+        "precision": 0.23529411764705882,
+        "recall": 0.10666666666666667,
+        "f1": 0.14678899082568808
+      },
+      "overlap": {
+        "correct": 26,
+        "predicted": 34,
+        "expected": 75,
+        "precision": 0.7647058823529411,
+        "recall": 0.3466666666666667,
+        "f1": 0.47706422018348627
+      }
+    },
+    "value": {
+      "strict": {
+        "correct": 0,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "overlap": {
+        "correct": 2,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25
+      }
+    },
+    "window": {
+      "strict": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      },
+      "overlap": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      }
+    }
+  }
+}

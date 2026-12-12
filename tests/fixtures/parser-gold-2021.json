@@ -1,0 +1,302 @@
+[
+  {
+    "trial": "NCT01397162",
+    "text": "Male and female patients aged at least 12 to 65 years",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00562705",
+    "text": "Malignant diseases in the past or in the present. Treated with chemotherapy or radiation.",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03952845",
+    "text": "American Association of Anesthesiology Class 1,\"A normal, healthy patient\" only",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03008369",
+    "text": "Pulmonary embolism, untreated deep venous thrombosis (DVT) or DVT which has been treated with therapeutic anticoagulation =< 30 days",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03997513",
+    "text": "Moderate or severe COPD with a forced expiratory volume in 1 second - forced vital capacity ratio (FEV1/FVC) < 0.70 and FEV1 < 80% predicted",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01236027",
+    "text": "Participation in a microbicide and/or contraceptive study within one month of genital sample collection.",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03252392",
+    "text": "Children aged 3-12 years diagnosed to have mild to moderate autism spectrum disorder diagnosed by childhood autism spectrum disorder(CARS 35% or less)",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03852433",
+    "text": "Receipt of bulevirtide previously, e.g. in clinical trials.",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02865187",
+    "text": "3. Report sexual dysfunction",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02606383",
+    "text": "Drugs addiction, including alcohol;",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT04702139",
+    "text": "Subject affiliated to a social security scheme or beneficiary of such a scheme",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01749384",
+    "text": "Patients with clinically significant cardiovascular disease, including any of the following, are excluded:",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00823511",
+    "text": "have never been diagnosed with genital warts;",
+    "kind": "inc",
+    "polarity": "negative"
+  },
+  {
+    "trial": "NCT01782443",
+    "text": "HIV positive or active Hepatitis infection",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01161966",
+    "text": "Has s/he provided written informed consent?",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00272545",
+    "text": "Diagnosis of a psychotic disorder",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02948166",
+    "text": "Patients with occlusive lesions of C and D type femoral artery and with chronic lower limb ischemia (II-IV degree by Fontaine, 4-6 degree by Rutherford)",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03833011",
+    "text": "Patients with diagnosed psychiatric disorders.",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00490165",
+    "text": "Child bearing age or above",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02160717",
+    "text": "On any medications that alter blood sugar",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01421797",
+    "text": "Early to late puberty (expected age range 7-18)",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02351128",
+    "text": "pregnancy or breast-feeding",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00139828",
+    "text": "Tested positive for HAV and HBV antibodies, induced by infection or vaccination, and negative for HBsAg",
+    "kind": "inc",
+    "polarity": "mixed"
+  },
+  {
+    "trial": "NCT02921893",
+    "text": "EXCEPTIONS: Non-melanotic skin cancer, ductal carcinoma in-situ, or carcinoma-in-situ of the cervix",
+    "kind": "exc",
+    "polarity": "negative"
+  },
+  {
+    "trial": "NCT04138069",
+    "text": "COPD stage 2 and 3 patients [based on \"Global Initiative for Chronic Obstructive Lung Disease (GOLD) criteria]",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01677091",
+    "text": "Visual disorder that does not allow assessment of the longitudinal axis or visual straight ahead",
+    "kind": "exc",
+    "polarity": "mixed"
+  },
+  {
+    "trial": "NCT02752906",
+    "text": "Aged >= 15 years on the day of inclusion.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03018132",
+    "text": "Any diagnosis of psychosis, past or current (evident by either meds taken via medical intake, or in clinical assessment - SCID)",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03471936",
+    "text": "a gradient across the RV outflow tract of ≥ 3 m/s on echocardiography and/or",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01466036",
+    "text": "Previous history of pulmonary embolism or deep venous thrombosis",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02731417",
+    "text": "Patients with postpartum urinary retention with either difficulty having voluntary micturition or a post-void residual (PVR) urine volume greater than 100 ml. confirmed by ultrasonography.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03623295",
+    "text": "Comorbidity affecting the musculoskeletal status",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00968760",
+    "text": "Not experiencing any new Grade >2 (CTC version 4) adverse neurologic, pulmonary, cardiac, gastrointestinal, renal or hepatic (excluding albumin) event within 24 hours prior to T-cell infusion.",
+    "kind": "inc",
+    "polarity": "negative"
+  },
+  {
+    "trial": "NCT04663685",
+    "text": "Absolute exercise contraindications (ACSM guidelines)",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03447340",
+    "text": "Systolic blood pressure 120 mm Hg or more or Diastolic blood pressure 80 mm Hg or more and not on blood pressure medication",
+    "kind": "inc",
+    "polarity": "mixed"
+  },
+  {
+    "trial": "NCT01105858",
+    "text": "Children under 18 years old",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT04415138",
+    "text": "Severe mitral regurgitation due to degenerative disease with indication to mitral repair surgery.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT00318708",
+    "text": "Inability, in the opinion of the study investigator, to coordinate use of dry powder or metered-dose inhaler or to comply with medication regimens",
+    "kind": "exc",
+    "polarity": "negative"
+  },
+  {
+    "trial": "NCT01536678",
+    "text": "Males between 18 and 50 years of age (both inclusive), who are willing to participate in the study and provide a written signed and dated informed consent.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01104051",
+    "text": "Greater than Grade 2 listhesis",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT02370108",
+    "text": "Patients with Parkinson's disease diagnosed according to the UKPDSBB criteria with predominantly feature of rest tremor that intractable to medically treatment.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01469663",
+    "text": "Post-Traumatic Stress Disorder in non-borderline personality disorder groups",
+    "kind": "exc",
+    "polarity": "mixed"
+  },
+  {
+    "trial": "NCT00466518",
+    "text": "1 year post kidney transplant",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT03747874",
+    "text": "past medical history of fluctuant hearing loss or pre-existant significative hearing loss",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01936584",
+    "text": "Primary unilateral inguinal hernia undergoing a preperitoneal laparoscopic repair.",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT04332198",
+    "text": "Alcohol or psychotropic drug the lasts 24 hours",
+    "kind": "exc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01570231",
+    "text": "Trial of Org 10172 in Acute Stroke Treatment-1 (TOAST-1) subtype",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT01202448",
+    "text": "Lymphomas other than diffuse large B cell lymphoma",
+    "kind": "exc",
+    "polarity": "mixed"
+  },
+  {
+    "trial": "NCT04178915",
+    "text": "the patient's ability to comply with the instructions of the research doctor and follow the procedures required by the test protocol;",
+    "kind": "inc",
+    "polarity": "positive"
+  },
+  {
+    "trial": "NCT04821882",
+    "text": "The subject with congenital disorders of the urinary tract.",
+    "kind": "exc",
+    "polarity": "positive"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "split": 2021,
+  "patient": "hand-built fixture",
+  "poolTrials": 616,
+  "missingTrials": 0,
+  "compiledRules": 10887,
+  "runtime": "v22.24.0",
+  "preparationMs": 10890.604,
+  "poolPreparationMs": 9559.975400000003,
+  "firstRunQueryDurationsMs": [
+    0.9213000000017928,
+    6.865200000000186,
+    4.614099999998871
+  ],
+  "durationsMs": [
+    118.3469999999943,
+    96.35970000000088,
+    72.38420000000042,
+    66.79739999999583,
+    63.0402000000031
+  ],
+  "maxMs": 118.3469999999943,
+  "budgetMs": 1000,
+  "passed": true
+}

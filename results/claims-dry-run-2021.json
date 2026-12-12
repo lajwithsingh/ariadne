@@ -1,0 +1,277 @@
+{
+  "benchmark": "claims",
+  "split": "2021",
+  "seed": "ariadne-agent-2021-development-v1",
+  "pairsPerJudgment": 25,
+  "repeats": 1,
+  "provider": "openai-compatible",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "endpointHash": "76ef4ad6f0c8a4ae66efb13875c107cee40c78997a212353d379acfbb2f45591",
+  "providerHost": "openrouter.ai",
+  "temperature": 0,
+  "contextTokens": 16384,
+  "outputTokens": 384,
+  "promptHash": "c704c7b79cf884c79b74ff913dbbb64e4ff7d182c15f8cc75ecfec1fed7a4f7d",
+  "sampleHash": "c8afa6e9810a251441b5cbf9ea5bc01799759cef839ed41931e48e3f2ca792bb",
+  "sourceHash": "94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca",
+  "judgmentsHash": "ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac",
+  "registryHash": "7b886c844b9d098c2ae031eed6cae845527cc8b21df63e15174cf7ce4e37bed3",
+  "responseContract": "claims-text-v1",
+  "registrationHash": "b5c7ba33fa7231d06a27ac84c72fe7ba88be724dc4d9df5bf1af6492549facc6",
+  "pairs": [
+    {
+      "topic": "24",
+      "trial": "NCT04807569",
+      "expected": "excluded"
+    },
+    {
+      "topic": "64",
+      "trial": "NCT00354653",
+      "expected": "excluded"
+    },
+    {
+      "topic": "44",
+      "trial": "NCT02062606",
+      "expected": "excluded"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT00179413",
+      "expected": "excluded"
+    },
+    {
+      "topic": "41",
+      "trial": "NCT02415062",
+      "expected": "excluded"
+    },
+    {
+      "topic": "73",
+      "trial": "NCT03536078",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT01141023",
+      "expected": "excluded"
+    },
+    {
+      "topic": "57",
+      "trial": "NCT03635372",
+      "expected": "excluded"
+    },
+    {
+      "topic": "61",
+      "trial": "NCT02973737",
+      "expected": "excluded"
+    },
+    {
+      "topic": "68",
+      "trial": "NCT01449266",
+      "expected": "excluded"
+    },
+    {
+      "topic": "67",
+      "trial": "NCT01145781",
+      "expected": "excluded"
+    },
+    {
+      "topic": "52",
+      "trial": "NCT01339845",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT03045211",
+      "expected": "excluded"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT01232829",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT02344992",
+      "expected": "excluded"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT00367185",
+      "expected": "excluded"
+    },
+    {
+      "topic": "27",
+      "trial": "NCT01465516",
+      "expected": "excluded"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT01144910",
+      "expected": "excluded"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT01156844",
+      "expected": "excluded"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT00150111",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT00709501",
+      "expected": "excluded"
+    },
+    {
+      "topic": "44",
+      "trial": "NCT04186104",
+      "expected": "excluded"
+    },
+    {
+      "topic": "11",
+      "trial": "NCT00062348",
+      "expected": "excluded"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT02996877",
+      "expected": "excluded"
+    },
+    {
+      "topic": "58",
+      "trial": "NCT00414375",
+      "expected": "excluded"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT03155282",
+      "expected": "eligible"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT04752202",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT03052049",
+      "expected": "eligible"
+    },
+    {
+      "topic": "19",
+      "trial": "NCT04609436",
+      "expected": "eligible"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT04354298",
+      "expected": "eligible"
+    },
+    {
+      "topic": "45",
+      "trial": "NCT01565616",
+      "expected": "eligible"
+    },
+    {
+      "topic": "38",
+      "trial": "NCT03743740",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT04175691",
+      "expected": "eligible"
+    },
+    {
+      "topic": "31",
+      "trial": "NCT03577613",
+      "expected": "eligible"
+    },
+    {
+      "topic": "69",
+      "trial": "NCT03686514",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT02844829",
+      "expected": "eligible"
+    },
+    {
+      "topic": "34",
+      "trial": "NCT00641108",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT03775291",
+      "expected": "eligible"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT04132778",
+      "expected": "eligible"
+    },
+    {
+      "topic": "33",
+      "trial": "NCT02547792",
+      "expected": "eligible"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT00889837",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT01135329",
+      "expected": "eligible"
+    },
+    {
+      "topic": "56",
+      "trial": "NCT00068042",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT00005654",
+      "expected": "eligible"
+    },
+    {
+      "topic": "46",
+      "trial": "NCT03350048",
+      "expected": "eligible"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT04472988",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT02938000",
+      "expected": "eligible"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT02992301",
+      "expected": "eligible"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT03812692",
+      "expected": "eligible"
+    },
+    {
+      "topic": "24",
+      "trial": "NCT04764903",
+      "expected": "eligible"
+    }
+  ],
+  "requests": 50,
+  "maxAttempts": 150,
+  "estimatedProviderUsd": 0.3,
+  "maxRequestUsd": 0.002
+}

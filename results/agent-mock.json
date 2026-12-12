@@ -1,0 +1,84 @@
+{
+  "benchmark": "agent",
+  "split": "2021",
+  "seed": "ariadne-agent-2021-development-v1",
+  "pairsPerJudgment": 100,
+  "repeats": 1,
+  "provider": "mock",
+  "model": "synthetic-fixture",
+  "temperature": 0,
+  "contextTokens": 16384,
+  "outputTokens": 384,
+  "promptHash": "bc2ddd818f6605f0a083df56439390f76db392521805d8cb90b8bca8bc5bb498",
+  "sampleHash": "b353e41ca0428ffbb3a1cb0a54a8fee08aec99e0421a5a3b85b04df5ce3d2860",
+  "sourceHash": "94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca",
+  "judgmentsHash": "ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac",
+  "registryHash": "7b886c844b9d098c2ae031eed6cae845527cc8b21df63e15174cf7ce4e37bed3",
+  "responseContract": "decision-and-rule-ids-v1",
+  "registrationHash": "b20c91344509667fa5859d111898c64b05b503dabf0295e2c0d440d9e10ab9b1",
+  "pairs": [
+    {
+      "topic": "fixture",
+      "trial": "NCT00000001",
+      "expected": "excluded"
+    }
+  ],
+  "requests": 0,
+  "maxAttempts": 0,
+  "estimatedProviderUsd": 0,
+  "maxRequestUsd": 0,
+  "decisionsPerArm": 1,
+  "mode": "fixture_mock",
+  "summary": {
+    "baseline": {
+      "total": 1,
+      "correct": 0,
+      "falseEligible": 1,
+      "uncertain": 0,
+      "invalid": 0,
+      "truncated": 0,
+      "invalidCitations": 0,
+      "usedTool": 0
+    },
+    "withTools": {
+      "total": 1,
+      "correct": 1,
+      "falseEligible": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "truncated": 0,
+      "invalidCitations": 0,
+      "usedTool": 1
+    }
+  },
+  "transcripts": [
+    {
+      "topic": "fixture",
+      "trial": "NCT00000001",
+      "expected": "excluded",
+      "repeat": 1,
+      "arm": "baseline",
+      "decision": "eligible",
+      "ruleIds": [],
+      "invalidCitations": 0,
+      "usedTool": false,
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "topic": "fixture",
+      "trial": "NCT00000001",
+      "expected": "excluded",
+      "repeat": 1,
+      "arm": "withTools",
+      "decision": "excluded",
+      "ruleIds": [
+        "NCT00000001#2"
+      ],
+      "invalidCitations": 0,
+      "usedTool": true,
+      "inputTokens": 0,
+      "outputTokens": 0
+    }
+  ]
+}

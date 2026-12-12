@@ -1,0 +1,12 @@
+{
+  "archive": "chia_without_scope.zip",
+  "seed": "ariadne-chia-trial-split-v1",
+  "development": {
+    "trials": 782,
+    "sha256": "cea82efd2d6e4ce6ac532c8cd93af00aba27f0b40a28a2a99226aae6ecab2312"
+  },
+  "heldOut": {
+    "trials": 218,
+    "sha256": "4b48dace61ec174fb1e488d1e4259de43d2189061863f22cf67a0521d3abeb48"
+  }
+}

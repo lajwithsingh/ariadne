@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clinical_study>
+  <id_info><nct_id>NCT00000004</nct_id></id_info>
+  <brief_title>Diabetes and heart</brief_title>
+  <brief_summary><textblock>Type 2 diabetes cardiovascular outcomes</textblock></brief_summary>
+  <condition>Type 2 Diabetes</condition>
+  <eligibility>
+    <criteria><textblock>
+        Inclusion Criteria:
+
+          - Type 2 diabetes
+
+        Exclusion Criteria:
+
+          - Pregnancy
+
+          - Other malignancy within 5 years
+      </textblock></criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <condition_browse><mesh_term>Diabetes Mellitus, Type 2</mesh_term></condition_browse>
+</clinical_study>

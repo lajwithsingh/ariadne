@@ -1,0 +1,81 @@
+{
+  "teamTrial": "NCT00161291",
+  "studyCondition": "D001943",
+  "catalogLimit": 500,
+  "maxCriteria": 12,
+  "conditions": [
+    { "pattern": "\\bbreast (?:cancer|neoplasms?)\\b", "limit": 130 },
+    { "pattern": "\\blung (?:cancer|neoplasms?)|nsclc", "limit": 50 },
+    { "pattern": "colorectal|colon cancer|rectal cancer", "limit": 50 },
+    { "pattern": "diabetes", "limit": 60 },
+    { "pattern": "heart failure|coronary|myocardial|atrial fibrillation|hypertension", "limit": 60 },
+    { "pattern": "stroke|cerebrovascular", "limit": 40 },
+    { "pattern": "kidney|renal", "limit": 40 },
+    { "pattern": "copd|asthma|pulmonary disease", "limit": 40 },
+    { "pattern": "prostate", "limit": 17 }
+  ],
+  "trialIds": [
+    "NCT00088829",
+    "NCT00129376",
+    "NCT00130533",
+    "NCT00138125",
+    "NCT00161291",
+    "NCT00378638",
+    "NCT00427427",
+    "NCT00476203",
+    "NCT01047358",
+    "NCT03940625",
+    "NCT00372424",
+    "NCT00393939",
+    "NCT01619514"
+  ],
+  "teamCohort": {
+    "opening": "woman with breast cancer.",
+    "ages": [45, 52, 58, 63, 69],
+    "factors": [
+      { "has": "She had a myocardial infarction two months ago.", "denies": "She denies myocardial infarction." },
+      { "has": "She had a stroke last year.", "denies": "She denies stroke." },
+      { "has": "She has heart failure.", "denies": "She denies heart failure." },
+      { "has": "She has diabetes.", "denies": "She denies diabetes." },
+      { "has": "She has chronic kidney disease.", "denies": "She denies chronic kidney disease." },
+      { "has": "She has hypertension.", "denies": "She denies hypertension." }
+    ]
+  },
+  "fixtureTeamCases": [
+    { "text": "A 52-year-old woman with breast cancer. She denies cardiovascular disease and heart disease. She denies diabetes." },
+    { "text": "A 52-year-old woman with breast cancer. She has cardiovascular disease. She denies heart disease. She denies diabetes." },
+    { "text": "A 52-year-old woman with breast cancer. She has heart disease. She denies diabetes." }
+  ],
+  "cases": [
+    {
+      "id": "recent-infarction",
+      "label": "Synthetic case · Recent heart attack",
+      "focusTrial": "NCT03940625",
+      "text": "A 62-year-old woman with operable breast cancer. She had a myocardial infarction two months ago. She denies diabetes."
+    },
+    {
+      "id": "no-cardiac-history",
+      "label": "Synthetic case · No cardiac history",
+      "focusTrial": "NCT00161291",
+      "text": "A 48-year-old woman with newly diagnosed breast cancer. She denies myocardial infarction, stroke and heart failure."
+    },
+    {
+      "id": "screening-follow-up",
+      "label": "Synthetic case · Screening follow-up",
+      "focusTrial": "NCT01047358",
+      "text": "A 61-year-old postmenopausal woman with breast cancer. Her oncology team documented eligibility for hormonal therapy."
+    },
+    {
+      "id": "diagnosis-review",
+      "label": "Synthetic case · Diagnosis review",
+      "focusTrial": "NCT01619514",
+      "text": "A 61-year-old woman is reviewing historical research options. Her diagnosis has not been documented in this note."
+    },
+    {
+      "id": "kidney-stroke",
+      "label": "Synthetic case · Kidney disease and stroke",
+      "focusTrial": "NCT00479518",
+      "text": "A 54-year-old man has chronic kidney disease and had an ischemic stroke. He denies hypertension and tobacco use. His father had colorectal cancer."
+    }
+  ]
+}

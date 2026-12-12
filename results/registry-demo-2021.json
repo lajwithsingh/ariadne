@@ -1,0 +1,71 @@
+{
+  "split": 2021,
+  "protocol": "Serial local Chromium, fresh context per viewport, no throttling. Navigation start to first rendered trial card.",
+  "seedGzipBytes": 1450787,
+  "measurements": [
+    {
+      "layout": "desktop",
+      "trials": 500,
+      "firstResultMs": 5291,
+      "accessibility": [
+        {
+          "screen": "Patient",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Check an AI",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Trial team",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Evidence",
+          "violations": 0,
+          "overflow": false
+        }
+      ],
+      "printPages": 1,
+      "pageErrors": 0,
+      "proofVerified": true,
+      "oneFactRouteVerified": true,
+      "partialExclusionUnresolved": true
+    },
+    {
+      "layout": "phone",
+      "trials": 500,
+      "firstResultMs": 5767,
+      "accessibility": [
+        {
+          "screen": "Patient",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Check an AI",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Trial team",
+          "violations": 0,
+          "overflow": false
+        },
+        {
+          "screen": "Evidence",
+          "violations": 0,
+          "overflow": false
+        }
+      ],
+      "printPages": 1,
+      "pageErrors": 0,
+      "proofVerified": true,
+      "oneFactRouteVerified": true,
+      "partialExclusionUnresolved": true
+    }
+  ]
+}

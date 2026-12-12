@@ -1,0 +1,59 @@
+{
+  "cohort": "synthetic",
+  "trial": "NCT00000001",
+  "cases": 3,
+  "before": 1,
+  "costs": [
+    {
+      "id": "NCT00000001#2",
+      "text": "History of cardiovascular disease",
+      "cost": 2,
+      "matched": 2,
+      "narrower": [
+        "D006331"
+      ]
+    },
+    {
+      "id": "NCT00000001#3",
+      "text": "Diabetes mellitus",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D003924"
+      ]
+    }
+  ],
+  "comparison": 2,
+  "narrowedMatches": 1,
+  "clinic": [
+    {
+      "state": "eligible",
+      "narrowedState": "eligible",
+      "label": "Case 1"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00000001#2",
+      "narrowedState": "eligible",
+      "label": "Case 2"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00000001#2",
+      "narrowedState": "ruled_out",
+      "label": "Case 3"
+    }
+  ],
+  "peers": [],
+  "sameCondition": [
+    {
+      "id": "NCT00000002",
+      "title": "Diet in breast cancer"
+    },
+    {
+      "id": "NCT00000003",
+      "title": "Breast cancer in older women"
+    }
+  ],
+  "disclaimer": "Ariadne explains trial rules. It is not medical advice."
+}

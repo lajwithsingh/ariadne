@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "snapshotDate": "2021-04-27",
+  "store": {
+    "trials": 500,
+    "criteria": 3513,
+    "concepts": 10635,
+    "broader": 10328
+  },
+  "condition": "Breast Neoplasms",
+  "trialsStudying": 151,
+  "cases": [
+    {
+      "id": "recent-infarction",
+      "label": "Synthetic case · Recent heart attack",
+      "eligible": 1,
+      "needs_checking": 398,
+      "ruled_out": 101,
+      "answerSha256": "3ba99f32a93f79d43b8cb6f17d68d139e20790374588c61b593885326a02e6de"
+    },
+    {
+      "id": "no-cardiac-history",
+      "label": "Synthetic case · No cardiac history",
+      "eligible": 1,
+      "needs_checking": 410,
+      "ruled_out": 89,
+      "answerSha256": "14cff7470b4ab470be06a68f6a1e98bccc3a2af331edaed2933af70c9d6b4c02"
+    },
+    {
+      "id": "screening-follow-up",
+      "label": "Synthetic case · Screening follow-up",
+      "eligible": 1,
+      "needs_checking": 410,
+      "ruled_out": 89,
+      "answerSha256": "73b587b38f8c16a5c0129eadba35f93efc91bafb1c838c9a4f985ffee84037ee"
+    },
+    {
+      "id": "diagnosis-review",
+      "label": "Synthetic case · Diagnosis review",
+      "eligible": 0,
+      "needs_checking": 434,
+      "ruled_out": 66,
+      "answerSha256": "f7dd05b2c56ab48050d814149ce26da30d9b6cdb485202b2288cb49d727124c4"
+    },
+    {
+      "id": "kidney-stroke",
+      "label": "Synthetic case · Kidney disease and stroke",
+      "eligible": 0,
+      "needs_checking": 339,
+      "ruled_out": 161,
+      "answerSha256": "bff63d4cfe84785a15a5b8a087400acf2b8366fde78135b8cf47c9db5de8a737"
+    }
+  ]
+}

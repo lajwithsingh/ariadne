@@ -1,0 +1,297 @@
+{
+  "split": 2021,
+  "condition": "D001943",
+  "heading": "Breast Neoplasms",
+  "referenceDate": "2021-04-27",
+  "snapshotTrialsScanned": 375580,
+  "conditionTrials": 10000,
+  "topicsExamined": 75,
+  "topicsInScope": 2,
+  "conditionPairs": 20000,
+  "counts": {
+    "eligible": 24,
+    "ruled_out": 4459,
+    "needs_checking": 15517
+  },
+  "exclusionsByConcept": [
+    {
+      "concept": "D009369",
+      "heading": "Neoplasms",
+      "pairs": 1849
+    },
+    {
+      "concept": "D001943",
+      "heading": "Breast Neoplasms",
+      "pairs": 1125
+    },
+    {
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis",
+      "pairs": 731
+    },
+    {
+      "concept": "D008408",
+      "heading": "Mastectomy",
+      "pairs": 103
+    },
+    {
+      "concept": "D008593",
+      "heading": "Menopause",
+      "pairs": 70
+    },
+    {
+      "concept": "D017698",
+      "heading": "Postmenopause",
+      "pairs": 69
+    },
+    {
+      "concept": "D015412",
+      "heading": "Mastectomy, Segmental",
+      "pairs": 65
+    },
+    {
+      "concept": "D000072662",
+      "heading": "Margins of Excision",
+      "pairs": 42
+    },
+    {
+      "concept": "D013514",
+      "heading": "Surgical Procedures, Operative",
+      "pairs": 24
+    },
+    {
+      "concept": "D001941",
+      "heading": "Breast Diseases",
+      "pairs": 22
+    },
+    {
+      "concept": "D012871",
+      "heading": "Skin Diseases",
+      "pairs": 22
+    },
+    {
+      "concept": "D012907",
+      "heading": "Smoking",
+      "pairs": 22
+    },
+    {
+      "concept": "D001519",
+      "heading": "Behavior",
+      "pairs": 9
+    }
+  ],
+  "spotCheck": [
+    {
+      "id": "NCT00117663#10",
+      "criterion": "Mastectomy",
+      "atom": "Mastectomy",
+      "concept": "D008408",
+      "heading": "Mastectomy"
+    },
+    {
+      "id": "NCT01402193#16",
+      "criterion": "Presence of metastatic disease.",
+      "atom": "Presence of metastatic disease.",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT04313075#28",
+      "criterion": "Patients who have a known additional malignancy that is progressing or requires active treatment are not eligible. Patients who have had a prior diagnosis of cancer and if it has been <3 years since their last treatment are not eligible. Exceptions include basal cell carcinoma of the skin or squamous cell carcinoma of the skin that has undergone potentially curative therapy or in situ cervical cancer;",
+      "atom": "Patients who have a known additional malignancy that is progressing",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT01014715#21",
+      "criterion": "Patients with skin involvement, regardless of tumor size.",
+      "atom": "Patients with skin involvement, regardless of tumor size.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT03249389#7",
+      "criterion": "The presence of metastatic disease.",
+      "atom": "The presence of metastatic disease.",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT00950300#9",
+      "criterion": "Metastatic disease",
+      "atom": "Metastatic disease",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT04137640#8",
+      "criterion": "inflammatory breast cancer or occult breast cancer;",
+      "atom": "occult breast cancer;",
+      "concept": "D001943",
+      "heading": "Breast Neoplasms"
+    },
+    {
+      "id": "NCT00189670#13",
+      "criterion": "Intraductal breast cancer",
+      "atom": "Intraductal breast cancer",
+      "concept": "D001943",
+      "heading": "Breast Neoplasms"
+    },
+    {
+      "id": "NCT00161291#30",
+      "criterion": "Patients with metastatic disease.",
+      "atom": "Patients with metastatic disease.",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT01552655#4",
+      "criterion": "Other malignancies",
+      "atom": "Other malignancies",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT00584142#6",
+      "criterion": "History of mastectomy",
+      "atom": "History of mastectomy",
+      "concept": "D008408",
+      "heading": "Mastectomy"
+    },
+    {
+      "id": "NCT04491864#8",
+      "criterion": "Prior history of breast cancer",
+      "atom": "Prior history of breast cancer",
+      "concept": "D001943",
+      "heading": "Breast Neoplasms"
+    },
+    {
+      "id": "NCT04683120#17",
+      "criterion": "D) Mastectomy",
+      "atom": "D) Mastectomy",
+      "concept": "D008408",
+      "heading": "Mastectomy"
+    },
+    {
+      "id": "NCT02643420#14",
+      "criterion": "Locally recurrent/metastatic",
+      "atom": "Locally recurrent/metastatic",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT01267110#8",
+      "criterion": "Cognitive impairment or inappropriate affect or behavior",
+      "atom": "behavior",
+      "concept": "D001519",
+      "heading": "Behavior"
+    },
+    {
+      "id": "NCT03095352#40",
+      "criterion": "Has a known additional malignancy that is progressing or requires active treatment. Exceptions include basal cell carcinoma of the skin or squamous cell carcinoma of the skin that has undergone potentially curative therapy or in situ cervical cancer.",
+      "atom": "Has a known additional malignancy that is progressing",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT01891357#21",
+      "criterion": "Sequential breast cancer",
+      "atom": "Sequential breast cancer",
+      "concept": "D001943",
+      "heading": "Breast Neoplasms"
+    },
+    {
+      "id": "NCT00191672#7",
+      "criterion": "Cancer that has spread to the brain",
+      "atom": "Cancer that has spread to the brain",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT03514654#12",
+      "criterion": "Metastatic disease",
+      "atom": "Metastatic disease",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    },
+    {
+      "id": "NCT04791384#29",
+      "criterion": "Wome who are pre-menopausal (women with chemically induced menopause are eligible).",
+      "atom": "Wome who are pre-menopausal (women with chemically induced menopause are eligible).",
+      "concept": "D008593",
+      "heading": "Menopause"
+    },
+    {
+      "id": "NCT01953536#13",
+      "criterion": "Has a primary central nervous system (CNS) tumor.",
+      "atom": "Has a primary central nervous system (CNS) tumor.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT04580784#6",
+      "criterion": "Patients with synchronous or prior malignancy.",
+      "atom": "prior malignancy.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT00849472#13",
+      "criterion": "Excisional biopsy or lumpectomy performed prior to study entry.",
+      "atom": "lumpectomy performed prior to study entry.",
+      "concept": "D015412",
+      "heading": "Mastectomy, Segmental"
+    },
+    {
+      "id": "NCT01658462#38",
+      "criterion": "Radiographic evidence of cavitary or necrotic tumors",
+      "atom": "necrotic tumors",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT03761914#72",
+      "criterion": "Additional Exclusion Criteria for Selected Tumor Types:",
+      "atom": "Additional Exclusion Criteria for Selected Tumor Types:",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT02097459#22",
+      "criterion": "Concurrent treatment with other experimental drugs or any other anti-cancer therapy.",
+      "atom": "any other anti-cancer therapy.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT00437359#11",
+      "criterion": "Multiple cancers.",
+      "atom": "Multiple cancers.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT04282044#23",
+      "criterion": "Known human immunodeficiency virus (HIV) infection, active chronic hepatitis B or C, life-threatening illnesses unrelated to cancer, or any serious medical or psychiatric illness that could, in the Investigator's opinion, interfere with participation in this study.",
+      "atom": "C, life-threatening illnesses unrelated to cancer,",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT01713049#8",
+      "criterion": "Known cancers in other organs.",
+      "atom": "Known cancers in other organs.",
+      "concept": "D009369",
+      "heading": "Neoplasms"
+    },
+    {
+      "id": "NCT03202862#17",
+      "criterion": "Presence of life-threatening metastatic visceral disease, defined as extensive hepatic involvement, or any degree of brain or leptomeningeal involvement (past or present), or symptomatic pulmonary lymphangitic spread. Patients with discrete pulmonary parenchymal metastases are eligible, provided their respiratory function is not compromised as a result of disease.",
+      "atom": "Presence of life-threatening metastatic visceral disease, defined as extensive hepatic involvement,",
+      "concept": "D009362",
+      "heading": "Neoplasm Metastasis"
+    }
+  ],
+  "compiledSnapshotHash": "9e40bf0f2dfc1a2f27f300c413777adfc44256fb4dd434f640e5114b19dea59a",
+  "caveat": "This diagnostic covers one condition in the historical 2021 registry and its matching development topics. The counts reflect the compiler, reader and evaluator. Compound or unresolved qualifications and missing patient facts can affect every verdict. These counts cannot establish a clinical exclusion rate. Ariadne explains trial rules. It is not medical advice."
+}

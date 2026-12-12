@@ -1,0 +1,20 @@
+{
+  "split": 2021,
+  "sample": "dev",
+  "labelProvenance": "AI-drafted reference labels, not clinician-reviewed",
+  "topics": 15,
+  "predicted": 127,
+  "expected": 141,
+  "strict": {
+    "correct": 124,
+    "precision": 0.9763779527559056,
+    "recall": 0.8794326241134752,
+    "f1": 0.9253731343283582
+  },
+  "lenient": {
+    "correct": 125,
+    "precision": 0.984251968503937,
+    "recall": 0.8865248226950354,
+    "f1": 0.9328358208955224
+  }
+}

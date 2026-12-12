@@ -1,0 +1,15 @@
+{
+  "split": "2021",
+  "seed": "ariadne-agent-2021-development-v1",
+  "pairsPerJudgment": 100,
+  "trialsPerArm": 3,
+  "claimsPairsPerJudgment": 25,
+  "topicSha256": "94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca",
+  "qrelsSha256": "ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac",
+  "registrySha256": "7b886c844b9d098c2ae031eed6cae845527cc8b21df63e15174cf7ce4e37bed3",
+  "fixtureSha256": "d028b393b99be5819a21331300e6f741f194babb119169293794d4a02fec9923",
+  "provider": "openai-compatible",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "outputTokens": 384,
+  "contextTokens": 16384
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clinical_study>
+  <id_info><nct_id>NCT00000003</nct_id></id_info>
+  <brief_title>Breast cancer in older women</brief_title>
+  <brief_summary><textblock>Breast cancer program for women over 80</textblock></brief_summary>
+  <condition>Breast Cancer</condition>
+  <eligibility>
+    <criteria><textblock>
+        Inclusion Criteria:
+
+          - Breast cancer
+
+        Exclusion Criteria:
+
+          - Dementia
+
+          - Other malignancy within 5 years
+      </textblock></criteria>
+    <gender>Female</gender>
+    <minimum_age>80 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <condition_browse><mesh_term>Breast Neoplasms</mesh_term></condition_browse>
+</clinical_study>

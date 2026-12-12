@@ -1,0 +1,38 @@
+{
+  "trec": {
+    "topics2021.xml": "https://trec.nist.gov/data/trials/topics2021.xml",
+    "qrels2021.txt": "https://trec.nist.gov/data/trials/qrels2021.txt",
+    "topics2022.xml": "https://trec.nist.gov/data/trials/topics2022.xml",
+    "qrels2022.txt": "https://trec.nist.gov/data/trials/qrels2022.txt"
+  },
+  "snapshot": {
+    "page": "https://www.trec-cds.org/2021.html#documents",
+    "parts": [
+      "https://www.trec-cds.org/2021_data/ClinicalTrials.2021-04-27.part1.zip",
+      "https://www.trec-cds.org/2021_data/ClinicalTrials.2021-04-27.part2.zip",
+      "https://www.trec-cds.org/2021_data/ClinicalTrials.2021-04-27.part3.zip",
+      "https://www.trec-cds.org/2021_data/ClinicalTrials.2021-04-27.part4.zip",
+      "https://www.trec-cds.org/2021_data/ClinicalTrials.2021-04-27.part5.zip"
+    ]
+  },
+  "mesh": [
+    "https://nlmpubs.nlm.nih.gov/projects/mesh/2025/asciimesh/d2025.bin",
+    "https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/asciimesh/d2025.bin",
+    "https://nlmpubs.nlm.nih.gov/projects/mesh/2024/asciimesh/d2024.bin"
+  ],
+  "meshSupplementary": {
+    "name": "c2025.bin",
+    "url": "https://nlmpubs.nlm.nih.gov/projects/mesh/2025/asciimesh/c2025.bin",
+    "sha256": "d2b52a5141213839b32730d77c38bd8589037afad5792637c65bb364c02a13c1"
+  },
+  "chia": {
+    "chia/chia_with_scope.zip": {
+      "url": "https://api.figshare.com/v2/file/download/21728850",
+      "md5": "54b33164da88da88e47b2a009e150a82"
+    },
+    "chia/chia_without_scope.zip": {
+      "url": "https://api.figshare.com/v2/file/download/21728853",
+      "md5": "e5b4578b11139b80d64aeca0cc4a76b8"
+    }
+  }
+}

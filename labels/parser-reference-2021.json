@@ -1,0 +1,692 @@
+[
+  {
+    "trial": "NCT01397162",
+    "text": "Male and female patients aged at least 12 to 65 years",
+    "atoms": [
+      {
+        "span": "aged at least 12 to 65 years",
+        "value": {
+          "cmp": "between",
+          "v": 12,
+          "v2": 65,
+          "unit": "year"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT00562705",
+    "text": "Malignant diseases in the past or in the present. Treated with chemotherapy or radiation.",
+    "atoms": [
+      {
+        "concept": "D009369",
+        "span": "Malignant diseases"
+      },
+      {
+        "concept": "D004358",
+        "span": "chemotherapy"
+      },
+      {
+        "concept": "D011878",
+        "span": "radiation"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03952845",
+    "text": "American Association of Anesthesiology Class 1,\"A normal, healthy patient\" only",
+    "atoms": []
+  },
+  {
+    "trial": "NCT03008369",
+    "text": "Pulmonary embolism, untreated deep venous thrombosis (DVT) or DVT which has been treated with therapeutic anticoagulation =< 30 days",
+    "atoms": [
+      {
+        "concept": "D011655",
+        "span": "Pulmonary embolism"
+      },
+      {
+        "concept": "D020246",
+        "span": "deep venous thrombosis"
+      },
+      {
+        "concept": "D020246",
+        "span": "DVT"
+      },
+      {
+        "concept": "D000925",
+        "span": "therapeutic anticoagulation =< 30 days",
+        "value": {
+          "cmp": "<=",
+          "v": 30,
+          "unit": "day"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT03997513",
+    "text": "Moderate or severe COPD with a forced expiratory volume in 1 second - forced vital capacity ratio (FEV1/FVC) < 0.70 and FEV1 < 80% predicted",
+    "atoms": [
+      {
+        "concept": "D029424",
+        "span": "COPD"
+      },
+      {
+        "concept": "D005541",
+        "span": "FEV1 < 80% predicted",
+        "value": {
+          "cmp": "<",
+          "v": 80,
+          "unit": "%"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT01236027",
+    "text": "Participation in a microbicide and/or contraceptive study within one month of genital sample collection.",
+    "atoms": []
+  },
+  {
+    "trial": "NCT03252392",
+    "text": "Children aged 3-12 years diagnosed to have mild to moderate autism spectrum disorder diagnosed by childhood autism spectrum disorder(CARS 35% or less)",
+    "atoms": [
+      {
+        "span": "aged 3-12 years",
+        "value": {
+          "cmp": "between",
+          "v": 3,
+          "v2": 12,
+          "unit": "year"
+        }
+      },
+      {
+        "concept": "D000067877",
+        "span": "autism spectrum disorder"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03852433",
+    "text": "Receipt of bulevirtide previously, e.g. in clinical trials.",
+    "atoms": [
+      {
+        "concept": "C000718249",
+        "span": "bulevirtide"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02865187",
+    "text": "3. Report sexual dysfunction",
+    "atoms": [
+      {
+        "concept": "D012735",
+        "span": "sexual dysfunction"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02606383",
+    "text": "Drugs addiction, including alcohol;",
+    "atoms": [
+      {
+        "concept": "D019966",
+        "span": "Drugs addiction"
+      },
+      {
+        "concept": "D000437",
+        "span": "alcohol"
+      }
+    ]
+  },
+  {
+    "trial": "NCT04702139",
+    "text": "Subject affiliated to a social security scheme or beneficiary of such a scheme",
+    "atoms": [
+      {
+        "concept": "D012943",
+        "span": "social security"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01749384",
+    "text": "Patients with clinically significant cardiovascular disease, including any of the following, are excluded:",
+    "atoms": [
+      {
+        "concept": "D002318",
+        "span": "cardiovascular disease"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00823511",
+    "text": "have never been diagnosed with genital warts;",
+    "atoms": [
+      {
+        "concept": "D003218",
+        "span": "genital warts"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01782443",
+    "text": "HIV positive or active Hepatitis infection",
+    "atoms": [
+      {
+        "concept": "D015658",
+        "span": "HIV positive"
+      },
+      {
+        "concept": "D006505",
+        "span": "Hepatitis infection"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01161966",
+    "text": "Has s/he provided written informed consent?",
+    "atoms": [
+      {
+        "concept": "D007258",
+        "span": "informed consent"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00272545",
+    "text": "Diagnosis of a psychotic disorder",
+    "atoms": [
+      {
+        "concept": "D011618",
+        "span": "psychotic disorder"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02948166",
+    "text": "Patients with occlusive lesions of C and D type femoral artery and with chronic lower limb ischemia (II-IV degree by Fontaine, 4-6 degree by Rutherford)",
+    "atoms": [
+      {
+        "concept": "D001157",
+        "span": "occlusive lesions"
+      },
+      {
+        "concept": "D058729",
+        "span": "chronic lower limb ischemia"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03833011",
+    "text": "Patients with diagnosed psychiatric disorders.",
+    "atoms": [
+      {
+        "concept": "D001523",
+        "span": "psychiatric disorders"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00490165",
+    "text": "Child bearing age or above",
+    "atoms": []
+  },
+  {
+    "trial": "NCT02160717",
+    "text": "On any medications that alter blood sugar",
+    "atoms": [
+      {
+        "concept": "D001786",
+        "span": "blood sugar"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01421797",
+    "text": "Early to late puberty (expected age range 7-18)",
+    "atoms": [
+      {
+        "concept": "D011627",
+        "span": "puberty"
+      },
+      {
+        "span": "age range 7-18",
+        "value": {
+          "cmp": "between",
+          "v": 7,
+          "v2": 18,
+          "unit": "year"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT02351128",
+    "text": "pregnancy or breast-feeding",
+    "atoms": [
+      {
+        "concept": "D011247",
+        "span": "pregnancy"
+      },
+      {
+        "concept": "D001942",
+        "span": "breast-feeding"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00139828",
+    "text": "Tested positive for HAV and HBV antibodies, induced by infection or vaccination, and negative for HBsAg",
+    "atoms": [
+      {
+        "concept": "D035922",
+        "span": "HAV"
+      },
+      {
+        "concept": "D006510",
+        "span": "HBV antibodies"
+      },
+      {
+        "concept": "D014611",
+        "span": "vaccination"
+      },
+      {
+        "concept": "D006514",
+        "span": "HBsAg"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02921893",
+    "text": "EXCEPTIONS: Non-melanotic skin cancer, ductal carcinoma in-situ, or carcinoma-in-situ of the cervix",
+    "atoms": [
+      {
+        "concept": "D012878",
+        "span": "Non-melanotic skin cancer"
+      },
+      {
+        "concept": "D002285",
+        "span": "ductal carcinoma in-situ"
+      },
+      {
+        "concept": "D002278",
+        "span": "carcinoma-in-situ of the cervix"
+      }
+    ]
+  },
+  {
+    "trial": "NCT04138069",
+    "text": "COPD stage 2 and 3 patients [based on \"Global Initiative for Chronic Obstructive Lung Disease (GOLD) criteria]",
+    "atoms": [
+      {
+        "concept": "D029424",
+        "span": "COPD"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01677091",
+    "text": "Visual disorder that does not allow assessment of the longitudinal axis or visual straight ahead",
+    "atoms": [
+      {
+        "concept": "D014786",
+        "span": "Visual disorder"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02752906",
+    "text": "Aged >= 15 years on the day of inclusion.",
+    "atoms": [
+      {
+        "span": "Aged >= 15 years",
+        "value": {
+          "cmp": ">=",
+          "v": 15,
+          "unit": "year"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT03018132",
+    "text": "Any diagnosis of psychosis, past or current (evident by either meds taken via medical intake, or in clinical assessment - SCID)",
+    "atoms": [
+      {
+        "concept": "D011618",
+        "span": "psychosis"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03471936",
+    "text": "a gradient across the RV outflow tract of ≥ 3 m/s on echocardiography and/or",
+    "atoms": [
+      {
+        "span": "gradient across the RV outflow tract of ≥ 3 m/s",
+        "value": {
+          "cmp": ">=",
+          "v": 3,
+          "unit": "m/s"
+        }
+      },
+      {
+        "concept": "D004452",
+        "span": "echocardiography"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01466036",
+    "text": "Previous history of pulmonary embolism or deep venous thrombosis",
+    "atoms": [
+      {
+        "concept": "D011655",
+        "span": "pulmonary embolism"
+      },
+      {
+        "concept": "D020246",
+        "span": "deep venous thrombosis"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02731417",
+    "text": "Patients with postpartum urinary retention with either difficulty having voluntary micturition or a post-void residual (PVR) urine volume greater than 100 ml. confirmed by ultrasonography.",
+    "atoms": [
+      {
+        "concept": "D016055",
+        "span": "urinary retention"
+      },
+      {
+        "concept": "D014554",
+        "span": "micturition"
+      },
+      {
+        "span": "post-void residual (PVR) urine volume greater than 100 ml",
+        "value": {
+          "cmp": ">",
+          "v": 100,
+          "unit": "mL"
+        }
+      },
+      {
+        "concept": "D014463",
+        "span": "ultrasonography"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03623295",
+    "text": "Comorbidity affecting the musculoskeletal status",
+    "atoms": [
+      {
+        "concept": "D015897",
+        "span": "Comorbidity"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00968760",
+    "text": "Not experiencing any new Grade >2 (CTC version 4) adverse neurologic, pulmonary, cardiac, gastrointestinal, renal or hepatic (excluding albumin) event within 24 hours prior to T-cell infusion.",
+    "atoms": [
+      {
+        "concept": "D009422",
+        "span": "neurologic"
+      },
+      {
+        "concept": "D008171",
+        "span": "pulmonary"
+      },
+      {
+        "concept": "D006331",
+        "span": "cardiac"
+      },
+      {
+        "concept": "D005767",
+        "span": "gastrointestinal"
+      },
+      {
+        "concept": "D007674",
+        "span": "renal"
+      },
+      {
+        "concept": "D008107",
+        "span": "hepatic"
+      }
+    ]
+  },
+  {
+    "trial": "NCT04663685",
+    "text": "Absolute exercise contraindications (ACSM guidelines)",
+    "atoms": [
+      {
+        "concept": "D015444",
+        "span": "exercise"
+      }
+    ]
+  },
+  {
+    "trial": "NCT03447340",
+    "text": "Systolic blood pressure 120 mm Hg or more or Diastolic blood pressure 80 mm Hg or more and not on blood pressure medication",
+    "atoms": [
+      {
+        "concept": "D001794",
+        "span": "Systolic blood pressure 120 mm Hg or more",
+        "value": {
+          "cmp": ">=",
+          "v": 120,
+          "unit": "mmHg"
+        }
+      },
+      {
+        "concept": "D001794",
+        "span": "Diastolic blood pressure 80 mm Hg or more",
+        "value": {
+          "cmp": ">=",
+          "v": 80,
+          "unit": "mmHg"
+        }
+      },
+      {
+        "concept": "D000959",
+        "span": "blood pressure medication"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01105858",
+    "text": "Children under 18 years old",
+    "atoms": [
+      {
+        "span": "under 18 years old",
+        "value": {
+          "cmp": "<",
+          "v": 18,
+          "unit": "year"
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT04415138",
+    "text": "Severe mitral regurgitation due to degenerative disease with indication to mitral repair surgery.",
+    "atoms": [
+      {
+        "concept": "D008944",
+        "span": "mitral regurgitation"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00318708",
+    "text": "Inability, in the opinion of the study investigator, to coordinate use of dry powder or metered-dose inhaler or to comply with medication regimens",
+    "atoms": [
+      {
+        "concept": "D036501",
+        "span": "metered-dose inhaler"
+      },
+      {
+        "concept": "D055118",
+        "span": "comply with medication regimens"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01536678",
+    "text": "Males between 18 and 50 years of age (both inclusive), who are willing to participate in the study and provide a written signed and dated informed consent.",
+    "atoms": [
+      {
+        "span": "between 18 and 50 years of age",
+        "value": {
+          "cmp": "between",
+          "v": 18,
+          "v2": 50,
+          "unit": "year"
+        }
+      },
+      {
+        "concept": "D007258",
+        "span": "informed consent"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01104051",
+    "text": "Greater than Grade 2 listhesis",
+    "atoms": [
+      {
+        "concept": "D013168",
+        "span": "listhesis"
+      }
+    ]
+  },
+  {
+    "trial": "NCT02370108",
+    "text": "Patients with Parkinson's disease diagnosed according to the UKPDSBB criteria with predominantly feature of rest tremor that intractable to medically treatment.",
+    "atoms": [
+      {
+        "concept": "D010300",
+        "span": "Parkinson's disease"
+      },
+      {
+        "concept": "D014202",
+        "span": "rest tremor"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01469663",
+    "text": "Post-Traumatic Stress Disorder in non-borderline personality disorder groups",
+    "atoms": [
+      {
+        "concept": "D013313",
+        "span": "Post-Traumatic Stress Disorder"
+      },
+      {
+        "concept": "D001883",
+        "span": "borderline personality disorder"
+      }
+    ]
+  },
+  {
+    "trial": "NCT00466518",
+    "text": "1 year post kidney transplant",
+    "atoms": [
+      {
+        "concept": "D016030",
+        "span": "1 year post kidney transplant",
+        "window": {
+          "since": {
+            "n": 1,
+            "unit": "year"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "trial": "NCT03747874",
+    "text": "past medical history of fluctuant hearing loss or pre-existant significative hearing loss",
+    "atoms": [
+      {
+        "concept": "D034381",
+        "span": "hearing loss"
+      },
+      {
+        "concept": "D034381",
+        "span": "hearing loss"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01936584",
+    "text": "Primary unilateral inguinal hernia undergoing a preperitoneal laparoscopic repair.",
+    "atoms": [
+      {
+        "concept": "D006552",
+        "span": "inguinal hernia"
+      },
+      {
+        "concept": "D010535",
+        "span": "laparoscopic"
+      }
+    ]
+  },
+  {
+    "trial": "NCT04332198",
+    "text": "Alcohol or psychotropic drug the lasts 24 hours",
+    "atoms": [
+      {
+        "concept": "D000428",
+        "span": "Alcohol"
+      },
+      {
+        "concept": "D011619",
+        "span": "psychotropic drug"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01570231",
+    "text": "Trial of Org 10172 in Acute Stroke Treatment-1 (TOAST-1) subtype",
+    "atoms": [
+      {
+        "concept": "D020521",
+        "span": "Acute Stroke"
+      }
+    ]
+  },
+  {
+    "trial": "NCT01202448",
+    "text": "Lymphomas other than diffuse large B cell lymphoma",
+    "atoms": [
+      {
+        "concept": "D008223",
+        "span": "Lymphomas"
+      },
+      {
+        "concept": "D016403",
+        "span": "diffuse large B cell lymphoma"
+      }
+    ]
+  },
+  {
+    "trial": "NCT04178915",
+    "text": "the patient's ability to comply with the instructions of the research doctor and follow the procedures required by the test protocol;",
+    "atoms": []
+  },
+  {
+    "trial": "NCT04821882",
+    "text": "The subject with congenital disorders of the urinary tract.",
+    "atoms": [
+      {
+        "concept": "D014564",
+        "span": "congenital disorders of the urinary tract"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1765 @@
+{
+  "cohort": "synthetic",
+  "trial": "NCT00161291",
+  "cases": 64,
+  "before": 0,
+  "costs": [
+    {
+      "id": "NCT00161291#16",
+      "text": "History of myocardial infarction within 6 months",
+      "cost": 0,
+      "matched": 13,
+      "narrower": [
+        "D012770",
+        "D056988",
+        "D056989",
+        "D000072657",
+        "D000072658",
+        "D000088442"
+      ]
+    },
+    {
+      "id": "NCT00161291#12",
+      "text": "Current, recent (within 4 weeks of the first infusion of this study), or planned participation in an experimental drug study other than this sponsor-investigator Bevacizumab cancer study.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#13",
+      "text": "Uncontrolled high blood pressure (150/100 mmHg)",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#14",
+      "text": "Unstable angina",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D000788"
+      ]
+    },
+    {
+      "id": "NCT00161291#15",
+      "text": "New York Heart Association (NYHA) Grade II or greater congestive heart failure see Appendix G)",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D004418",
+        "D004489",
+        "D054143",
+        "D054144",
+        "D059347"
+      ]
+    },
+    {
+      "id": "NCT00161291#17",
+      "text": "History of stroke within 6 months",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D020520",
+        "D000083242",
+        "D000083302"
+      ]
+    },
+    {
+      "id": "NCT00161291#18",
+      "text": "Clinically significant peripheral vascular disease",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D004916",
+        "D010689",
+        "D011928",
+        "D018438",
+        "D054068",
+        "D058729",
+        "D062108"
+      ]
+    },
+    {
+      "id": "NCT00161291#19",
+      "text": "History of a bleeding disorder",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D004438",
+        "D004844",
+        "D005130",
+        "D006395",
+        "D006398",
+        "D006406",
+        "D006417",
+        "D006431",
+        "D006465",
+        "D006469",
+        "D006471",
+        "D006472",
+        "D006491",
+        "D011693",
+        "D012771",
+        "D014592",
+        "D016063",
+        "D019106",
+        "D019315",
+        "D020300",
+        "D058734"
+      ]
+    },
+    {
+      "id": "NCT00161291#20",
+      "text": "Presence of central nervous system or brain metastases",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#21",
+      "text": "Major surgical procedure, open biopsy, or significant traumatic injury within 28 days prior to Day 0, anticipation of need for major surgical procedure during the course of the study",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#22",
+      "text": "Minor surgical procedures, fine needle aspirations or core biopsies within 7 days prior to Day 0",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#23",
+      "text": "Pregnant (positive pregnancy test) or lactating",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#24",
+      "text": "Urine protein: creatinine ratio 1.0 at screening. Patients demonstrating > 1 gr of protein in 24 hr urine collection within 4 weeks prior to study entry will not participate in the trial.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#25",
+      "text": "History of abdominal fistula, gastrointestinal perforation, or intra-abdominal abscess within 6 months prior to Day 0",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#26",
+      "text": "Serious, non-healing wound, ulcer, or bone fracture",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#27",
+      "text": "Unwilling or unable to comply with the protocol for the duration of the study.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#28",
+      "text": "Psychiatric illness/social situations that would limit compliance with study requirements.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D001008",
+        "D001068",
+        "D004213",
+        "D007174",
+        "D009497",
+        "D010262",
+        "D010554",
+        "D012893",
+        "D013001",
+        "D019960",
+        "D019964",
+        "D019965",
+        "D019966",
+        "D019967",
+        "D020018",
+        "D065886",
+        "D000068079",
+        "D000068099"
+      ]
+    },
+    {
+      "id": "NCT00161291#29",
+      "text": "History of another malignancy within the last five years except cured basal cell carcinoma of skin and carcinoma in-situ of uterine cervix.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": []
+    },
+    {
+      "id": "NCT00161291#30",
+      "text": "Patients with metastatic disease.",
+      "cost": 0,
+      "matched": 0,
+      "narrower": [
+        "D008207",
+        "D009360",
+        "D009366",
+        "D009382",
+        "D061206",
+        "D000079822"
+      ]
+    }
+  ],
+  "clinic": [
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 1"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 2"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 3"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 4"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 5"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 6"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 7"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 8"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 9"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 10"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 11"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 12"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 13"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 14"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 15"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 16"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 17"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 18"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 19"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 20"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 21"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 22"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 23"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 24"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 25"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 26"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 27"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 28"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 29"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 30"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 31"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 32"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 33"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 34"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 35"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 36"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 37"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 38"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 39"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 40"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 41"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 42"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 43"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 44"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 45"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 46"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 47"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 48"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 49"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 50"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 51"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 52"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 53"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 54"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 55"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 56"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 57"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 58"
+    },
+    {
+      "state": "needs_checking",
+      "label": "Synthetic patient 59"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 60"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 61"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 62"
+    },
+    {
+      "state": "ruled_out",
+      "demographic": {
+        "constraint": "minimum_age",
+        "required": 60,
+        "value": "false",
+        "reason": "The registry requires a minimum age of 60 years."
+      },
+      "label": "Synthetic patient 63"
+    },
+    {
+      "state": "ruled_out",
+      "decisive": "NCT00161291#16",
+      "label": "Synthetic patient 64"
+    }
+  ],
+  "peers": [
+    {
+      "id": "NCT00378638",
+      "title": "Dose-Dense Chemotherapy Plus Bevacizumab in High Risk Lymph Node Positive Breast Cancer: A Pilot Study",
+      "sharedClasses": [
+        "D000074322",
+        "D020533"
+      ],
+      "shared": 11,
+      "onlySelected": 19,
+      "onlyPeer": 12
+    },
+    {
+      "id": "NCT00138125",
+      "title": "Fulvestrant and/or Trastuzumab as First-Line Therapy in Treating Postmenopausal Women With Stage IV Breast Cancer",
+      "sharedClasses": [
+        "D000074322"
+      ],
+      "shared": 5,
+      "onlySelected": 25,
+      "onlyPeer": 27
+    },
+    {
+      "id": "NCT00088829",
+      "title": "Genetic Testing in Predicting Response to Paclitaxel in Women With Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 3,
+      "onlySelected": 27,
+      "onlyPeer": 15
+    },
+    {
+      "id": "NCT00427427",
+      "title": "Delayed Adjuvant Herceptin® Treatment in Patients With HER-2 Positive Breast Cancer",
+      "sharedClasses": [
+        "D000074322"
+      ],
+      "shared": 2,
+      "onlySelected": 28,
+      "onlyPeer": 15
+    },
+    {
+      "id": "NCT01560663",
+      "title": "Predictors of Response to Neoadjuvant Docetaxel-Carboplatin Chemotherapy for Patients With Stage II and III Triple Negative Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 2,
+      "onlySelected": 28,
+      "onlyPeer": 4
+    },
+    {
+      "id": "NCT00022672",
+      "title": "A Study to Evaluate the Efficacy and Safety of Herceptin® (Trastuzumab) in Combination With Arimidex® (Anastrozole) an Aromatase Inhibitor Compared to Arimidex® Alone in Patients With Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000074322",
+        "D047072"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 4
+    },
+    {
+      "id": "NCT00046527",
+      "title": "Study of ABI-007 and Taxol in Patients With Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 13
+    },
+    {
+      "id": "NCT00073723",
+      "title": "Trial of ABI-007 Administered Weekly in Chemotherapy Naive Patients With Advanced Non-Small Cell Lung Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 14
+    },
+    {
+      "id": "NCT00129376",
+      "title": "Doxorubicin and Cyclophosphamide (AC) Followed by Weekly Docetaxel as Neoadjuvant Treatment of Breast Cancer Patients",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 31
+    },
+    {
+      "id": "NCT00237133",
+      "title": "Treatment of Locally Advanced Breast Cancer With Letrozole in Postmenopausal Women",
+      "sharedClasses": [
+        "D000970",
+        "D047072"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 7
+    },
+    {
+      "id": "NCT00372424",
+      "title": "Study Of SU011248 In Combination With Docetaxel And Trastuzumab In Patients With Advanced Breast Cancer HER-2 Positive",
+      "sharedClasses": [
+        "D000074322",
+        "D000970",
+        "D020533"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 5
+    },
+    {
+      "id": "NCT00393939",
+      "title": "Study Of Sunitinib In Combination With Docetaxel Vs Docetaxel In Patients With Advanced Breast Cancer",
+      "sharedClasses": [
+        "D000970",
+        "D020533"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 4
+    },
+    {
+      "id": "NCT00485303",
+      "title": "An Efficacy and Safety Study of Abiraterone Acetate and Prednisone in Participants With Prostate Cancer Who Failed Androgen Deprivation and Docetaxel-Based Chemotherapy",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 4
+    },
+    {
+      "id": "NCT00542191",
+      "title": "Phase II Trial of Neoadjuvant Metronomic Chemotherapy in Triple-Negative Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 8
+    },
+    {
+      "id": "NCT00908531",
+      "title": "Trial of Endocrine Against Locoregional Therapy First in Postmenopausal Women With Early Breast Cancer",
+      "sharedClasses": [
+        "D000970",
+        "D047072"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 5
+    },
+    {
+      "id": "NCT01501487",
+      "title": "MINT I Multi- Institutional Neo-adjuvant Therapy MammaPrint Project I",
+      "sharedClasses": [
+        "D000074322",
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 9
+    },
+    {
+      "id": "NCT01850628",
+      "title": "NSABP Biospecimen Discovery Project",
+      "sharedClasses": [
+        "D000074322",
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 8
+    },
+    {
+      "id": "NCT01897441",
+      "title": "Chemotherapy Before Surgery and Tissue Sample Collection in Patients With Stage IIA-IIIC Breast Cancer",
+      "sharedClasses": [
+        "D000074322",
+        "D000970"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 13
+    },
+    {
+      "id": "NCT02441946",
+      "title": "A Neoadjuvant Study of Abemaciclib (LY2835219) in Postmenopausal Women With Hormone Receptor Positive, HER2 Negative Breast Cancer",
+      "sharedClasses": [
+        "D047072"
+      ],
+      "shared": 1,
+      "onlySelected": 29,
+      "onlyPeer": 5
+    },
+    {
+      "id": "NCT00003041",
+      "title": "Pyrazoloacridine in Treating Women With Refractory Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 6
+    },
+    {
+      "id": "NCT00003072",
+      "title": "Combination Chemotherapy in Treating Patients With Metastatic Ovarian Cancer or Non-small Cell Lung Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 3
+    },
+    {
+      "id": "NCT00003126",
+      "title": "Interleukin-2 in Treating Patients With Stage III or Stage IV Kidney Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 10
+    },
+    {
+      "id": "NCT00003519",
+      "title": "Combination Chemotherapy in Treating Women With Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 6
+    },
+    {
+      "id": "NCT00005072",
+      "title": "Leuvectin in Treating Patients With Locally Recurrent Prostate Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 9
+    },
+    {
+      "id": "NCT00005635",
+      "title": "Trastuzumab Plus Paclitaxel in Treating Women With Metastatic Breast Cancer That Overexpresses HER2",
+      "sharedClasses": [
+        "D000074322"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 2
+    },
+    {
+      "id": "NCT00014638",
+      "title": "Letrozole in Treating Postmenopausal Women With Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000970",
+        "D047072"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 2
+    },
+    {
+      "id": "NCT00076024",
+      "title": "AG-013736 In Combination With Docetaxel Versus Docetaxel Alone For Patients With Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 3
+    },
+    {
+      "id": "NCT00235937",
+      "title": "Study on Pre-menopausal Patients With Advanced ER and PR + BC Treated With Arimidex Plus Zoladex",
+      "sharedClasses": [
+        "D047072"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 0
+    },
+    {
+      "id": "NCT00246571",
+      "title": "Study Of SU011248 Versus Chemotherapy For Patients With Previously Treated Triple Receptor Negative Breast Cancer",
+      "sharedClasses": [
+        "D000970",
+        "D020533"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 4
+    },
+    {
+      "id": "NCT00323479",
+      "title": "Arthralgia During Anastrozole Therapy for Breast Cancer",
+      "sharedClasses": [
+        "D047072"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 3
+    },
+    {
+      "id": "NCT00428220",
+      "title": "A Continuation Study Using Sunitinib Malate For Patients Leaving Treatment On A Previous Sunitinib Study.",
+      "sharedClasses": [
+        "D000970",
+        "D020533"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 1
+    },
+    {
+      "id": "NCT00618657",
+      "title": "Carboplatin+Nab-paclitaxel, Plus Trastuzumab (HER2+) or Bevacizumab (HER2-) in the Neoadjuvant Setting",
+      "sharedClasses": [
+        "D000074322",
+        "D000970",
+        "D020533"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 15
+    },
+    {
+      "id": "NCT00633464",
+      "title": "Randomized Phase II Study of Ixabepilone Alone and Ixabepilone Plus Cetuximab as First-Line Treatment for Female Subjects With Triple Negative Locally Advanced Non-resectable and/or Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000074322"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 1
+    },
+    {
+      "id": "NCT00688740",
+      "title": "Docetaxel in Node Positive Adjuvant Breast Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 1
+    },
+    {
+      "id": "NCT00721916",
+      "title": "Randomized Phase II Study of SOL for Untreated Metastatic Colorectal Cancer",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 6
+    },
+    {
+      "id": "NCT00864175",
+      "title": "Open Label Trial of INCB07839 to Determine Effect and Safety of INCB007839 Plus Trastuzumab in HER2 Positive Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000074322",
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 8
+    },
+    {
+      "id": "NCT01047358",
+      "title": "Post Marketing Surveillance Study To Observe Safety And Efficacy Of Aromasin In The Patients With Early Or Advanced Breast Cancer",
+      "sharedClasses": [
+        "D000970",
+        "D047072"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 0
+    },
+    {
+      "id": "NCT01152606",
+      "title": "A Study of Cardiac Safety in Patients With HER2 Positive Early Breast Cancer Treated With Herceptin",
+      "sharedClasses": [
+        "D000074322"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 2
+    },
+    {
+      "id": "NCT01215123",
+      "title": "An Observational Study of Avastin (Bevacizumab) in Patients With Metastatic Breast Cancer",
+      "sharedClasses": [
+        "D000074322",
+        "D020533"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 0
+    },
+    {
+      "id": "NCT02054052",
+      "title": "Intrapleural Bevacizumab Injection for Malignant Effusion in Lung Cancer",
+      "sharedClasses": [
+        "D000074322",
+        "D020533"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 6
+    },
+    {
+      "id": "NCT02422199",
+      "title": "A Study of Pyrotinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+Metastatic Breast Cancer Who Have Prior Received Anthracyclin, Taxane or Trastuzumab",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 15
+    },
+    {
+      "id": "NCT03062072",
+      "title": "Emergence of Chemotherapy Related Hyperglycemia in nOn-diabetic Patients",
+      "sharedClasses": [
+        "D000970"
+      ],
+      "shared": 0,
+      "onlySelected": 30,
+      "onlyPeer": 4
+    }
+  ],
+  "sameCondition": [
+    {
+      "id": "NCT00088829",
+      "title": "Genetic Testing in Predicting Response to Paclitaxel in Women With Breast Cancer"
+    },
+    {
+      "id": "NCT00129376",
+      "title": "Doxorubicin and Cyclophosphamide (AC) Followed by Weekly Docetaxel as Neoadjuvant Treatment of Breast Cancer Patients"
+    },
+    {
+      "id": "NCT00130533",
+      "title": "Maintenance Treatment With Capecitabine Versus Observation in Breast Cancer Patients"
+    },
+    {
+      "id": "NCT00138125",
+      "title": "Fulvestrant and/or Trastuzumab as First-Line Therapy in Treating Postmenopausal Women With Stage IV Breast Cancer"
+    },
+    {
+      "id": "NCT00378638",
+      "title": "Dose-Dense Chemotherapy Plus Bevacizumab in High Risk Lymph Node Positive Breast Cancer: A Pilot Study"
+    },
+    {
+      "id": "NCT00427427",
+      "title": "Delayed Adjuvant Herceptin® Treatment in Patients With HER-2 Positive Breast Cancer"
+    },
+    {
+      "id": "NCT00476203",
+      "title": "Yoga Study in Breast Cancer Patients"
+    },
+    {
+      "id": "NCT01047358",
+      "title": "Post Marketing Surveillance Study To Observe Safety And Efficacy Of Aromasin In The Patients With Early Or Advanced Breast Cancer"
+    },
+    {
+      "id": "NCT03940625",
+      "title": "Anthracycline Induced Cardiotoxicity - Early Detection by Combination of Diastolic Strain and T2-mapping"
+    },
+    {
+      "id": "NCT00372424",
+      "title": "Study Of SU011248 In Combination With Docetaxel And Trastuzumab In Patients With Advanced Breast Cancer HER-2 Positive"
+    },
+    {
+      "id": "NCT00393939",
+      "title": "Study Of Sunitinib In Combination With Docetaxel Vs Docetaxel In Patients With Advanced Breast Cancer"
+    },
+    {
+      "id": "NCT01619514",
+      "title": "Uncovering Potential Breast Cancer Biomarkers Amp; Possible Drug Targets Using Advanced Quantitative Mass Spectrometry"
+    },
+    {
+      "id": "NCT00002542",
+      "title": "Tamoxifen in Treating Women With High-Risk Breast Cancer"
+    },
+    {
+      "id": "NCT00002762",
+      "title": "Correlation of Menstrual Cycle Phase at Time of Primary Surgery With 5-Year Disease-Free Survival in Women With Stage I or Stage II Breast Cancer"
+    },
+    {
+      "id": "NCT00002873",
+      "title": "Radiation Therapy in Treating Women With Stage I or Stage II Breast Cancer"
+    },
+    {
+      "id": "NCT00003002",
+      "title": "HER-2/Neu Vaccine Plus GM-CSF in Treating Patients With Stage III or Stage IV Breast, Ovarian, or Non-small Cell Lung Cancer"
+    },
+    {
+      "id": "NCT00003041",
+      "title": "Pyrazoloacridine in Treating Women With Refractory Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00003519",
+      "title": "Combination Chemotherapy in Treating Women With Breast Cancer"
+    },
+    {
+      "id": "NCT00003654",
+      "title": "Diagnostic Study to Identify Sentinel Lymph Nodes in Women With Stage I or Stage II Breast Cancer"
+    },
+    {
+      "id": "NCT00004157",
+      "title": "Interleukin-11 Plus Filgrastim Prior to Peripheral Stem Cell Transplantation in Patients With Non-Hodgkin's Lymphoma, Hodgkin's Disease, Breast Cancer, or Other Solid Tumors"
+    },
+    {
+      "id": "NCT00005635",
+      "title": "Trastuzumab Plus Paclitaxel in Treating Women With Metastatic Breast Cancer That Overexpresses HER2"
+    },
+    {
+      "id": "NCT00014638",
+      "title": "Letrozole in Treating Postmenopausal Women With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00019643",
+      "title": "Factors Affecting Weight Gain in Women Receiving Adjuvant Chemotherapy for Breast Cancer"
+    },
+    {
+      "id": "NCT00022672",
+      "title": "A Study to Evaluate the Efficacy and Safety of Herceptin® (Trastuzumab) in Combination With Arimidex® (Anastrozole) an Aromatase Inhibitor Compared to Arimidex® Alone in Patients With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00031720",
+      "title": "Soy Protein Supplement In Treating Hot Flashes in Postmenopausal Women Receiving Tamoxifen for Breast Disease"
+    },
+    {
+      "id": "NCT00046527",
+      "title": "Study of ABI-007 and Taxol in Patients With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00067691",
+      "title": "Acupuncture for Shortness of Breath in Cancer Patients"
+    },
+    {
+      "id": "NCT00076024",
+      "title": "AG-013736 In Combination With Docetaxel Versus Docetaxel Alone For Patients With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00127465",
+      "title": "Investigating the Impact of Tailored Reports on Anxiety Amongst Cancer Patients and Their Confidants"
+    },
+    {
+      "id": "NCT00146536",
+      "title": "Upstaging of ALH/LCIS Found on Core Biopsy Based on Subsequent Excisional Biopsy"
+    },
+    {
+      "id": "NCT00161980",
+      "title": "Efficacy and Safety of Fibrin Sealant Vapor Heated Solvent/Detergent Treated (FS VH S/D) for Reduction of Lymphatic Leakage by Sealing Axillary Lymph Node Dissection Sites"
+    },
+    {
+      "id": "NCT00172068",
+      "title": "Zoledronic Acid in the Treatment of Breast Cancer With Minimal Residual Disease in the Bone Marrow"
+    },
+    {
+      "id": "NCT00215748",
+      "title": "Reduced Dexamethasone Pre-Medication Dose in Elderly Patients Receiving Weekly Docetaxel"
+    },
+    {
+      "id": "NCT00235937",
+      "title": "Study on Pre-menopausal Patients With Advanced ER and PR + BC Treated With Arimidex Plus Zoladex"
+    },
+    {
+      "id": "NCT00237133",
+      "title": "Treatment of Locally Advanced Breast Cancer With Letrozole in Postmenopausal Women"
+    },
+    {
+      "id": "NCT00243685",
+      "title": "Chemotherapy Drug Sensitivity Microculture (MiCK) Assay for Apoptosis"
+    },
+    {
+      "id": "NCT00246571",
+      "title": "Study Of SU011248 Versus Chemotherapy For Patients With Previously Treated Triple Receptor Negative Breast Cancer"
+    },
+    {
+      "id": "NCT00251329",
+      "title": "Docetaxel, Carboplatin, and Capecitabine as Treatment for Patients With Locally Advanced or Inflammatory Breast Cancer Before Surgery"
+    },
+    {
+      "id": "NCT00273208",
+      "title": "An Intervention to Decrease Fatigue Among Breast Cancer Survivors"
+    },
+    {
+      "id": "NCT00310882",
+      "title": "Involvement of Endogenous Digitalis-like Compounds in Breast Cancer"
+    },
+    {
+      "id": "NCT00314405",
+      "title": "Identification of Sentinel Lymph Nodes With Methylene Blue and Isotope"
+    },
+    {
+      "id": "NCT00323479",
+      "title": "Arthralgia During Anastrozole Therapy for Breast Cancer"
+    },
+    {
+      "id": "NCT00329017",
+      "title": "Protocol for Postmenopausal Women at Increased Risk of Developing Breast Cancer"
+    },
+    {
+      "id": "NCT00352872",
+      "title": "Pharmacogenetics as a Predictor of Toxicity in Pre-Menopausal Women Receiving Doxorubicin and Cyclophosphamide in Early Breast Cancer"
+    },
+    {
+      "id": "NCT00372710",
+      "title": "Safety/Efficacy of Intravenous Zoledronic Acid When Added to Standard Therapies in Patients With Breast Cancer and Metastatic Bone Lesions"
+    },
+    {
+      "id": "NCT00380055",
+      "title": "Reducing Cancer Disparities for American Indians in the Rural Intermountain West"
+    },
+    {
+      "id": "NCT00383409",
+      "title": "Multivitamins do Not Improve Radiation Therapy Related Fatigue"
+    },
+    {
+      "id": "NCT00386620",
+      "title": "Spousal Relationships and Pain in Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00405782",
+      "title": "Exercise Intervention in Women With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00407706",
+      "title": "Using Test of SCM for Detection Breast Cancer"
+    },
+    {
+      "id": "NCT00428220",
+      "title": "A Continuation Study Using Sunitinib Malate For Patients Leaving Treatment On A Previous Sunitinib Study."
+    },
+    {
+      "id": "NCT00507611",
+      "title": "Axillary Lymph Node Status After Completion of Preoperative Neoadjuvant Systemic Chemotherapy in Patients"
+    },
+    {
+      "id": "NCT00529737",
+      "title": "Effect on Clip Markers After Vacuum-Assisted Biopsy by Postprocedure Mammogram"
+    },
+    {
+      "id": "NCT00542191",
+      "title": "Phase II Trial of Neoadjuvant Metronomic Chemotherapy in Triple-Negative Breast Cancer"
+    },
+    {
+      "id": "NCT00566280",
+      "title": "Molecular Breast Imaging in Patients With a History of Bloody Nipple Discharge"
+    },
+    {
+      "id": "NCT00579488",
+      "title": "Clinical Significance of Germline BRCA Mutations"
+    },
+    {
+      "id": "NCT00582920",
+      "title": "Investigation of Changes in Bone Scan Imaging Before and After Intravenous Bisphosphonate Therapy for Osseous Metastases From Breast Cancer"
+    },
+    {
+      "id": "NCT00618657",
+      "title": "Carboplatin+Nab-paclitaxel, Plus Trastuzumab (HER2+) or Bevacizumab (HER2-) in the Neoadjuvant Setting"
+    },
+    {
+      "id": "NCT00633464",
+      "title": "Randomized Phase II Study of Ixabepilone Alone and Ixabepilone Plus Cetuximab as First-Line Treatment for Female Subjects With Triple Negative Locally Advanced Non-resectable and/or Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00645541",
+      "title": "Axillary Reverse Mapping for Invasive Carcinoma of the Breast"
+    },
+    {
+      "id": "NCT00649337",
+      "title": "Earlier Breast Cancer Detection Using Automated Whole Breast Ultrasound With Mammography, Including Cost Comparisons"
+    },
+    {
+      "id": "NCT00688740",
+      "title": "Docetaxel in Node Positive Adjuvant Breast Cancer"
+    },
+    {
+      "id": "NCT00696527",
+      "title": "National Survey on Infiltrative Breast Cancer"
+    },
+    {
+      "id": "NCT00701584",
+      "title": "The Role of Diet and Lifestyle in Breast Cancer Survival"
+    },
+    {
+      "id": "NCT00717886",
+      "title": "Upper Extremity Lymphatic Mapping for Breast Cancer Patients"
+    },
+    {
+      "id": "NCT00722683",
+      "title": "Evaluate Breast Masses Using a New Method of Ultrasound Contrast to Detect Abnormal Blood Flow in Breasts"
+    },
+    {
+      "id": "NCT00723294",
+      "title": "Cryoablation Therapy in Treating Patients With Invasive Ductal Breast Cancer"
+    },
+    {
+      "id": "NCT00734838",
+      "title": "Optical Spectroscopy During Breast Cancer Surgery and Core Needle Biopsy"
+    },
+    {
+      "id": "NCT00757302",
+      "title": "Intraoperative Gamma Camera for Breast Cancer Surgery"
+    },
+    {
+      "id": "NCT00864175",
+      "title": "Open Label Trial of INCB07839 to Determine Effect and Safety of INCB007839 Plus Trastuzumab in HER2 Positive Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT00869674",
+      "title": "GeneSearch™ Breast Lymph Node (BLN) Assay China Registration Study"
+    },
+    {
+      "id": "NCT00881361",
+      "title": "Surgery to Remove the Sentinel Lymph Node and Axillary Lymph Nodes After Chemotherapy in Treating Women With Stage II, Stage IIIA, or Stage IIIB Breast Cancer"
+    },
+    {
+      "id": "NCT00888589",
+      "title": "Detection of Aggressive Breast Tumors Using Tc-99m-NC100692"
+    },
+    {
+      "id": "NCT00891969",
+      "title": "Treatment Decision Making Between Oncologists and Women With Newly Diagnosed Breast Cancer and Their Healthy Companions"
+    },
+    {
+      "id": "NCT00896818",
+      "title": "Genes and Other Risk Factors for Second Primary Breast Cancer in Women With Breast Cancer and Their Female Family Members and Friends"
+    },
+    {
+      "id": "NCT00898014",
+      "title": "Blood Levels of Tumor Cells in Predicting Response in Patients Receiving First-Line Chemotherapy for Stage IV Breast Cancer"
+    },
+    {
+      "id": "NCT00898937",
+      "title": "Gene Expression in Tumor Tissue From Women Undergoing Surgery for Breast Cancer or Core Biopsy of the Breast"
+    },
+    {
+      "id": "NCT00908531",
+      "title": "Trial of Endocrine Against Locoregional Therapy First in Postmenopausal Women With Early Breast Cancer"
+    },
+    {
+      "id": "NCT00929591",
+      "title": "SWOG-8814 Tamoxifen With or Without Combination Chemotherapy in Postmenopausal Women Who Have Undergone Surgery for Breast Cancer"
+    },
+    {
+      "id": "NCT00943644",
+      "title": "Pre-biopsy With Dynamic Acquisitions"
+    },
+    {
+      "id": "NCT00965276",
+      "title": "Relationship of pAKT to Survival in Patients With Node-Positive Breast Cancer"
+    },
+    {
+      "id": "NCT00981305",
+      "title": "Impact of Lactate-Containing Vaginal Lubricant on Sexual Dysfunction in Young Breast Cancer Survivors"
+    },
+    {
+      "id": "NCT00996632",
+      "title": "The Use of a High-frequency Ultrasonic Knife in Breast Cancer Surgery"
+    },
+    {
+      "id": "NCT01031238",
+      "title": "Comparison of PEM Uptake Value (PUV) and Standardized Uptake Value (SUV) in Patients With Malignancies of the Breast"
+    },
+    {
+      "id": "NCT01042548",
+      "title": "Proteomics and Radiomics Research of Breast Cancer Markers in Tissue, Interstitial Fluid and Serum"
+    },
+    {
+      "id": "NCT01066507",
+      "title": "Detection of Amplification of Her2 Fluorescent in Situ Hybridization (FISH) in Breast Tissue Sections"
+    },
+    {
+      "id": "NCT01095913",
+      "title": "Fluorescent Dyes for Lymph Node Mapping"
+    },
+    {
+      "id": "NCT01135849",
+      "title": "B-Receptor Signaling in Cardiomyopathy"
+    },
+    {
+      "id": "NCT01152606",
+      "title": "A Study of Cardiac Safety in Patients With HER2 Positive Early Breast Cancer Treated With Herceptin"
+    },
+    {
+      "id": "NCT01164748",
+      "title": "Lymphatic Mapping After Previous Breast Surgery"
+    },
+    {
+      "id": "NCT01178736",
+      "title": "Early Detection of Cancers in Low Resource Countries"
+    },
+    {
+      "id": "NCT01215123",
+      "title": "An Observational Study of Avastin (Bevacizumab) in Patients With Metastatic Breast Cancer"
+    },
+    {
+      "id": "NCT01239251",
+      "title": "GlowCap Reminder System in Patients With Early Stage Breast Cancer Receiving Adjuvant Endocrine Therapy"
+    },
+    {
+      "id": "NCT01251900",
+      "title": "BRCA Mutations in Latinas"
+    },
+    {
+      "id": "NCT01320488",
+      "title": "Breast Cancer in Young Women: Is it Different?"
+    },
+    {
+      "id": "NCT01332032",
+      "title": "Promoting Breast Cancer Screening in Non-adherent Women"
+    },
+    {
+      "id": "NCT01334021",
+      "title": "Genetic Testing in Predicting Tumor Response in Patients With Stage I-III HER2 Negative Invasive Breast Cancer"
+    },
+    {
+      "id": "NCT01382667",
+      "title": "Plasma Levels of Glucagon-like Peptide-2 and Dyspepsia in Patients With Extraintestinal Cancer During Chemotherapy"
+    },
+    {
+      "id": "NCT01388777",
+      "title": "Cryoablation for Invasive Breast Carcinoma Following Neoadjuvant Therapy"
+    },
+    {
+      "id": "NCT01391806",
+      "title": "The Impact of Preoperative Breast MRI in Patients With Breast Cancer Selected for Breast Conserving Surgery"
+    },
+    {
+      "id": "NCT01409811",
+      "title": "Biomarkers in Tissue Samples From Patients With Newly Diagnosed Breast Cancer Treated With Zoledronic Acid"
+    },
+    {
+      "id": "NCT01484483",
+      "title": "An Observational Study to Register the Incidence of Breast Cancer and Current Clinical Care Patterns in Kenya"
+    },
+    {
+      "id": "NCT01501487",
+      "title": "MINT I Multi- Institutional Neo-adjuvant Therapy MammaPrint Project I"
+    },
+    {
+      "id": "NCT01509963",
+      "title": "The Memorial Sloan-Kettering Cancer Center (MSKCC"
+    },
+    {
+      "id": "NCT01528345",
+      "title": "Trial Evaluating Dovitinib Combined With Fulvestrant, in Postmenopausal Patients With HER2- and HR+ Breast Cancer"
+    },
+    {
+      "id": "NCT01560663",
+      "title": "Predictors of Response to Neoadjuvant Docetaxel-Carboplatin Chemotherapy for Patients With Stage II and III Triple Negative Breast Cancer"
+    },
+    {
+      "id": "NCT01567137",
+      "title": "MR Characterisation/Localisation of Breast Cancer"
+    },
+    {
+      "id": "NCT01599039",
+      "title": "Study the Usefulness of Bio-impedance Spectroscopy in the Early Assessment of Breast Cancer Related Lymphoedema"
+    },
+    {
+      "id": "NCT01689610",
+      "title": "Non-interventional Study With Nab-Paclitaxel (Abraxane®)"
+    },
+    {
+      "id": "NCT01723124",
+      "title": "Low-dose Molecular Breast Imaging: Comparison of Breast Cancer Detection Rate at Initial Screening and Two-year Follow-up"
+    },
+    {
+      "id": "NCT01723943",
+      "title": "Educational Counseling in Improving Communication and Quality of Life in Spouses and Breast Cancer Patients"
+    },
+    {
+      "id": "NCT01791998",
+      "title": "Magnetic Resonance Thermal Image Guided Laser Interstitial Thermal Therapy in Treating Patients With Breast Cancer"
+    },
+    {
+      "id": "NCT01811264",
+      "title": "Improving Psychosocial Quality of Life in Women With Advanced Breast Cancer"
+    },
+    {
+      "id": "NCT01840306",
+      "title": "Exosomal and Free Extracellular RNAs and Proteins as Predictive Biomarkers for HER2 Therapies in Breast Cancer"
+    },
+    {
+      "id": "NCT01850628",
+      "title": "NSABP Biospecimen Discovery Project"
+    },
+    {
+      "id": "NCT01880645",
+      "title": "Selective Image Guided Resection of Axillary Lymph Nodes"
+    },
+    {
+      "id": "NCT01897441",
+      "title": "Chemotherapy Before Surgery and Tissue Sample Collection in Patients With Stage IIA-IIIC Breast Cancer"
+    },
+    {
+      "id": "NCT01901991",
+      "title": "Localization of Nonpalpable Breast Lesions"
+    },
+    {
+      "id": "NCT01920139",
+      "title": "Ultrasound Guided Core Biopsy vs Fine Needle Aspiration for Evaluation of Axillary Lymphadenopathy"
+    },
+    {
+      "id": "NCT01927939",
+      "title": "18F-FDG PET Metabolic Phenotype in Evaluating Therapeutic Response for Breast Cancer Patients With Bone Metastases."
+    },
+    {
+      "id": "NCT01928589",
+      "title": "Partial Irradiation and Sequential vs. Concurrent Chemo Early Breast Cancer"
+    },
+    {
+      "id": "NCT01931644",
+      "title": "At-Home Research Study for Patients With Autoimmune, Inflammatory, Genetic, Hematological, Infectious, Neurological, CNS, Oncological, Respiratory, Metabolic Conditions"
+    },
+    {
+      "id": "NCT01941784",
+      "title": "Health Education Intervention in Reducing Weight Gain in Patients With Newly Diagnosed Stage I-IV Breast Cancer Undergoing Chemotherapy"
+    },
+    {
+      "id": "NCT02046057",
+      "title": "Evaluation of Needle Core Biopsy of Axillary Sentinel Lymph Node in Breast Cancer"
+    },
+    {
+      "id": "NCT02094742",
+      "title": "BIG Molecular Screening Feasibility Study"
+    },
+    {
+      "id": "NCT02127073",
+      "title": "Pilot Study of Oxytocin and microRNA Identification in NAF, Serum, and Tissue in Women With Breast Cancer"
+    },
+    {
+      "id": "NCT02156648",
+      "title": "A Feasibility Study for Women Receiving Anthracycline Chemotherapy With or Without Radiation for HER2-neu Positive Invasive Ductal Carcinoma"
+    },
+    {
+      "id": "NCT02204462",
+      "title": "FBnTP Imaging of Breast Cancer"
+    },
+    {
+      "id": "NCT02250352",
+      "title": "Core Biopsies for Establishing a Breast Tumor Tissue Repository"
+    },
+    {
+      "id": "NCT02295033",
+      "title": "Randomized Boost Versus no Boost Irradiation of Early Breast Cancer"
+    },
+    {
+      "id": "NCT02338167",
+      "title": "Praegnant Breast Cancer: Early/Advanced/Metastatic"
+    },
+    {
+      "id": "NCT02348684",
+      "title": "Evaluate Cardiac Function Using Cardiac MRI and Dosimetric Correlation"
+    },
+    {
+      "id": "NCT02389673",
+      "title": "Intra-operative Radiotherapy For Women With Ductal Carcinoma in Situ Breast Cancer"
+    },
+    {
+      "id": "NCT02422199",
+      "title": "A Study of Pyrotinib Plus Capecitabine Versus Lapatinib Plus Capecitabine in Patients With HER2+Metastatic Breast Cancer Who Have Prior Received Anthracyclin, Taxane or Trastuzumab"
+    },
+    {
+      "id": "NCT02439554",
+      "title": "Risk Factors for Medium-term Adverse Outcomes and Predictive Modeling for Breast Cancer Patients"
+    },
+    {
+      "id": "NCT02441946",
+      "title": "A Neoadjuvant Study of Abemaciclib (LY2835219) in Postmenopausal Women With Hormone Receptor Positive, HER2 Negative Breast Cancer"
+    },
+    {
+      "id": "NCT02464982",
+      "title": "Psycho-esthetic Impact of Tattoo Technology as Part of Mammary Reconstruction After Surgery Against Breast Cancer"
+    },
+    {
+      "id": "NCT02488187",
+      "title": "Comparison of Preoperative ABUS and MRI in Newly Diagnosed Breast Cancer Patients"
+    },
+    {
+      "id": "NCT02514837",
+      "title": "Microwave Radiometry for the Diagnosis and Monitoring of Breast Cancer"
+    },
+    {
+      "id": "NCT02526719",
+      "title": "Nipple Delay Prior to Nipple Sparing Mastectomy: A Pilot RCT"
+    },
+    {
+      "id": "NCT02535026",
+      "title": "An Observational Study on Human Epidermal Growth Factor Receptor (HER) 2 Status of Breast Invasive Carcinoma in Latin American Participants"
+    },
+    {
+      "id": "NCT02557776",
+      "title": "Written Genetic Counseling and Mutation Analysis of BRCA1 and BRCA2 to Patients With Breast Cancer"
+    },
+    {
+      "id": "NCT02900248",
+      "title": "CureOne Registry: Advanced Malignancy or Myelodysplasia, Tested by Standard Sequencing and Treated by Physician Choice"
+    },
+    {
+      "id": "NCT03452774",
+      "title": "SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry"
+    },
+    {
+      "id": "NCT03702309",
+      "title": "Liquid Biopsy Evaluation and Repository Development at Princess Margaret"
+    },
+    {
+      "id": "NCT04028479",
+      "title": "The Registry of Oncology Outcomes Associated With Testing and Treatment"
+    },
+    {
+      "id": "NCT04258813",
+      "title": "Onco-primary Care Networking to Support TEAM-based Care"
+    },
+    {
+      "id": "NCT02678832",
+      "title": "Momentum Project Heidelberg - Dealing Actively With a Cancerous Disease"
+    },
+    {
+      "id": "NCT03062072",
+      "title": "Emergence of Chemotherapy Related Hyperglycemia in nOn-diabetic Patients"
+    },
+    {
+      "id": "NCT03471494",
+      "title": "GlobalSurg 3: Quality and Outcomes in Global Cancer Surgery"
+    }
+  ],
+  "disclaimer": "Ariadne explains trial rules. It is not medical advice."
+}

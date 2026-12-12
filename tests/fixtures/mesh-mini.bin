@@ -1,0 +1,67 @@
+*NEWRECORD
+RECTYPE = D
+MH = Cardiovascular Diseases
+MN = C14
+UI = D002318
+
+*NEWRECORD
+RECTYPE = D
+MH = Heart Diseases
+ENTRY = Cardiac Diseases|T047|NON|EQV|NLM (1975)|740101|abbcdef
+MN = C14.280
+UI = D006331
+
+*NEWRECORD
+RECTYPE = D
+MH = Myocardial Infarction
+ENTRY = Heart Attack|T047|EQV|NLM (1975)|740101|abbcdef
+MN = C14.280.647.500
+UI = D009203
+
+*NEWRECORD
+RECTYPE = D
+MH = Myocardial Ischemia
+MN = C14.280.647
+UI = D017202
+
+*NEWRECORD
+RECTYPE = D
+MH = Neoplasms
+ENTRY = Cancer|T191|NON|EQV|NLM (1975)|740101|abbcdef
+ENTRY = Malignancy
+MN = C04
+UI = D009369
+
+*NEWRECORD
+RECTYPE = D
+MH = Breast Neoplasms
+ENTRY = Breast Cancer|T191|NON|EQV|NLM (1975)|740101|abbcdef
+MN = C04.588.180
+MN = C17.800.090.500
+UI = D001943
+
+*NEWRECORD
+RECTYPE = D
+MH = Neoplasms by Site
+MN = C04.588
+UI = D009371
+
+*NEWRECORD
+RECTYPE = D
+MH = Diabetes Mellitus
+MN = C18.452.394.750
+MN = C19.246
+UI = D003920
+
+*NEWRECORD
+RECTYPE = D
+MH = Diabetes Mellitus, Type 2
+MN = C18.452.394.750.149
+MN = C19.246.300
+UI = D003924
+
+*NEWRECORD
+RECTYPE = D
+MH = Women
+MN = M01.975
+UI = D014930

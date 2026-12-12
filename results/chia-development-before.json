@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "archive": "chia_without_scope.zip",
+  "split": "development",
+  "trials": 782,
+  "sha256": "cea82efd2d6e4ce6ac532c8cd93af00aba27f0b40a28a2a99226aae6ecab2312",
+  "deterministic": {
+    "documents": 1564,
+    "criteria": 9643,
+    "droppedAnnotations": 3,
+    "entities": {
+      "correct": 4849,
+      "predicted": 15464,
+      "expected": 18895,
+      "precision": 0.3135669943093637,
+      "recall": 0.2566287377613125,
+      "f1": 0.28225501324252744
+    },
+    "relations": {
+      "correct": 1310,
+      "predicted": 13289,
+      "expected": 20632,
+      "precision": 0.09857777108887049,
+      "recall": 0.06349360217138426,
+      "f1": 0.07723828896553757
+    },
+    "comparableTrees": 4689,
+    "exactTrees": 784,
+    "exactTreeMatch": 0.16719982938792918,
+    "exactTreeMatchOverAll": 0.08130249922223375,
+    "missesBySignal": {
+      "Boolean edge omitted or misanchored": 12581,
+      "no dictionary hit": 5663,
+      "dictionary hit omitted or misanchored": 5627,
+      "window relation omitted or misanchored": 2284,
+      "value relation omitted or misanchored": 2008,
+      "qualifier relation omitted or misanchored": 1976,
+      "abbreviation without dictionary hit": 1344,
+      "discontinuous span": 1085,
+      "negation relation omitted or misanchored": 473,
+      "named measurement omitted or misanchored": 297,
+      "ambiguous dictionary alias": 30
+    }
+  },
+  "model": {
+    "status": "waiting_for_api_key"
+  }
+}

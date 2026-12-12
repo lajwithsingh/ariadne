@@ -1,0 +1,1719 @@
+{
+  "source": "2021-04-27 registry eligibility",
+  "trials": 375580,
+  "policies": {
+    "entryAliasPerTrial": 0.002,
+    "generalBehaviorPerTrial": 0.00002
+  },
+  "preferredHeadingRemovals": [],
+  "restoredPreferredHeadings": [
+    {
+      "id": "D000124",
+      "heading": "Achievement",
+      "word": "achievement",
+      "documents": 341,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000339",
+      "heading": "Affect",
+      "word": "affect",
+      "documents": 25603,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000786",
+      "heading": "Anger",
+      "word": "anger",
+      "documents": 103,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D001007",
+      "heading": "Anxiety",
+      "word": "anxiety",
+      "documents": 6226,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D057565",
+      "heading": "Apathy",
+      "word": "apathy",
+      "documents": 81,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D001290",
+      "heading": "Attitude",
+      "word": "attitude",
+      "documents": 552,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D001519",
+      "heading": "Behavior",
+      "word": "behavior",
+      "documents": 4439,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D001601",
+      "heading": "Bereavement",
+      "word": "bereavement",
+      "documents": 61,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D002605",
+      "heading": "Character",
+      "word": "character",
+      "documents": 323,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000094407",
+      "heading": "Chronotype",
+      "word": "chronotype",
+      "documents": 41,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D003075",
+      "heading": "Coitus",
+      "word": "coitus",
+      "documents": 73,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D003142",
+      "heading": "Communication",
+      "word": "communication",
+      "documents": 2650,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D003242",
+      "heading": "Conscience",
+      "word": "conscience",
+      "documents": 18,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D032921",
+      "heading": "Consensus",
+      "word": "consensus",
+      "documents": 1463,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D066249",
+      "heading": "Craving",
+      "word": "craving",
+      "documents": 83,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D003441",
+      "heading": "Crowding",
+      "word": "crowding",
+      "documents": 142,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D003448",
+      "heading": "Crying",
+      "word": "crying",
+      "documents": 102,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D030881",
+      "heading": "Disclosure",
+      "word": "disclosure",
+      "documents": 432,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D004243",
+      "heading": "Divorce",
+      "word": "divorce",
+      "documents": 40,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D004328",
+      "heading": "Drive",
+      "word": "drive",
+      "documents": 396,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000078385",
+      "heading": "Embarrassment",
+      "word": "embarrassment",
+      "documents": 14,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D004644",
+      "heading": "Emotions",
+      "word": "emotion",
+      "documents": 99,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005190",
+      "heading": "Family",
+      "word": "family",
+      "documents": 18551,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005215",
+      "heading": "Fasting",
+      "word": "fasting",
+      "documents": 7998,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005220",
+      "heading": "Fathers",
+      "word": "father",
+      "documents": 2474,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005239",
+      "heading": "Fear",
+      "word": "fear",
+      "documents": 573,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D061347",
+      "heading": "Forgiveness",
+      "word": "forgiveness",
+      "documents": 9,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005639",
+      "heading": "Frustration",
+      "word": "frustration",
+      "documents": 16,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D005868",
+      "heading": "Gestures",
+      "word": "gesture",
+      "documents": 182,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006040",
+      "heading": "Goals",
+      "word": "goal",
+      "documents": 874,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000066502",
+      "heading": "Grandparents",
+      "word": "grandparent",
+      "documents": 623,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006117",
+      "heading": "Grief",
+      "word": "grief",
+      "documents": 44,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006120",
+      "heading": "Grooming",
+      "word": "grooming",
+      "documents": 19,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006167",
+      "heading": "Guilt",
+      "word": "guilt",
+      "documents": 16,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006184",
+      "heading": "Habits",
+      "word": "habit",
+      "documents": 2361,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D060845",
+      "heading": "Hoarding",
+      "word": "hoarding",
+      "documents": 60,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D065026",
+      "heading": "Hope",
+      "word": "hope",
+      "documents": 184,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006791",
+      "heading": "Hostility",
+      "word": "hostility",
+      "documents": 78,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D006815",
+      "heading": "Hunger",
+      "word": "hunger",
+      "documents": 43,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D007360",
+      "heading": "Intelligence",
+      "word": "intelligence",
+      "documents": 880,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D033182",
+      "heading": "Intention",
+      "word": "intention",
+      "documents": 3029,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D007802",
+      "heading": "Language",
+      "word": "language",
+      "documents": 11033,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D007845",
+      "heading": "Laughter",
+      "word": "laughter",
+      "documents": 9,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D007857",
+      "heading": "Leadership",
+      "word": "leadership",
+      "documents": 78,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000067010",
+      "heading": "Literacy",
+      "word": "literacy",
+      "documents": 533,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D008132",
+      "heading": "Loneliness",
+      "word": "loneliness",
+      "documents": 23,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D008149",
+      "heading": "Love",
+      "word": "love",
+      "documents": 10,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D008393",
+      "heading": "Marriage",
+      "word": "marriage",
+      "documents": 55,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D008418",
+      "heading": "Masturbation",
+      "word": "masturbation",
+      "documents": 48,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D009014",
+      "heading": "Morals",
+      "word": "moral",
+      "documents": 14,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D009035",
+      "heading": "Mothers",
+      "word": "mother",
+      "documents": 6605,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D009042",
+      "heading": "Motivation",
+      "word": "motivation",
+      "documents": 582,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D009948",
+      "heading": "Orgasm",
+      "word": "orgasm",
+      "documents": 31,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D009949",
+      "heading": "Orientation",
+      "word": "orientation",
+      "documents": 651,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D010200",
+      "heading": "Panic",
+      "word": "panic",
+      "documents": 1120,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D010290",
+      "heading": "Parents",
+      "word": "parent",
+      "documents": 16910,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D016487",
+      "heading": "Parenting",
+      "word": "parenting",
+      "documents": 91,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D010551",
+      "heading": "Personality",
+      "word": "personality",
+      "documents": 2193,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D057181",
+      "heading": "Pleasure",
+      "word": "pleasure",
+      "documents": 34,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D011287",
+      "heading": "Prejudice",
+      "word": "prejudice",
+      "documents": 694,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D011385",
+      "heading": "Projection",
+      "word": "projection",
+      "documents": 72,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D011889",
+      "heading": "Rage",
+      "word": "rage",
+      "documents": 26,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000075665",
+      "heading": "Recidivism",
+      "word": "recidivism",
+      "documents": 13,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000078682",
+      "heading": "Respect",
+      "word": "respect",
+      "documents": 747,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D012380",
+      "heading": "Role",
+      "word": "role",
+      "documents": 351,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000078602",
+      "heading": "Sadness",
+      "word": "sadness",
+      "documents": 34,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D019529",
+      "heading": "Sexuality",
+      "word": "sexuality",
+      "documents": 22,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D035781",
+      "heading": "Siblings",
+      "word": "sibling",
+      "documents": 2412,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D012904",
+      "heading": "Smiling",
+      "word": "smiling",
+      "documents": 12,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D013060",
+      "heading": "Speech",
+      "word": "speech",
+      "documents": 1132,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D018454",
+      "heading": "Spouses",
+      "word": "spouse",
+      "documents": 1666,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D000073859",
+      "heading": "Survivorship",
+      "word": "survivorship",
+      "documents": 50,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D013694",
+      "heading": "Temperament",
+      "word": "temperament",
+      "documents": 8,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D013894",
+      "heading": "Thirst",
+      "word": "thirst",
+      "documents": 72,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D035502",
+      "heading": "Trust",
+      "word": "trust",
+      "documents": 305,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    },
+    {
+      "id": "D028722",
+      "heading": "Virtues",
+      "word": "virtue",
+      "documents": 162,
+      "reason": "Preferred MeSH heading. Registry frequency does not establish lexical ambiguity."
+    }
+  ],
+  "sensitivity": [
+    {
+      "aliasScale": 0.5,
+      "behaviorScale": 1,
+      "legacyWords": 402,
+      "words": 326,
+      "added": [
+        "ambulation",
+        "amphotericin",
+        "anakinra",
+        "antiandrogen",
+        "antiinflammatory",
+        "atazanavir",
+        "avastin",
+        "botox",
+        "boy",
+        "brainstem",
+        "carrying",
+        "charge",
+        "cholestyramine",
+        "cholinergic",
+        "client",
+        "conference",
+        "constitution",
+        "corticoid",
+        "cortisol",
+        "cow",
+        "cytostatic",
+        "decongestant",
+        "demographic",
+        "dhea",
+        "dopa",
+        "dressing",
+        "duloxetine",
+        "embryo",
+        "falling",
+        "fetoprotein",
+        "fmri",
+        "folate",
+        "grant",
+        "grass",
+        "hamster",
+        "handedness",
+        "hbeag",
+        "heat",
+        "herceptin",
+        "hispanic",
+        "hybrid",
+        "jaw",
+        "lmwh",
+        "luminal",
+        "mail",
+        "map",
+        "mek",
+        "methacholine",
+        "mouse",
+        "norplant",
+        "ogtt",
+        "peanut",
+        "peptidase",
+        "phosphodiesterase",
+        "plavix",
+        "play",
+        "prasugrel",
+        "premolar",
+        "prosthese",
+        "proteasome",
+        "psoralen",
+        "quetiapine",
+        "raloxifene",
+        "rapamycin",
+        "register",
+        "salbutamol",
+        "scintigraphy",
+        "serm",
+        "sildenafil",
+        "spect",
+        "spectacle",
+        "ssris",
+        "stain",
+        "supply",
+        "thrombocyte",
+        "transcriptase",
+        "uteri",
+        "valproate",
+        "vasodilator",
+        "venlafaxine",
+        "workshop",
+        "youth"
+      ],
+      "removed": []
+    },
+    {
+      "aliasScale": 2,
+      "behaviorScale": 1,
+      "legacyWords": 255,
+      "words": 179,
+      "added": [],
+      "removed": [
+        "abortifacient",
+        "adrenergic",
+        "african",
+        "angiogram",
+        "antidiabetic",
+        "antiepileptic",
+        "anxiolytic",
+        "black",
+        "car",
+        "chewing",
+        "cigar",
+        "compensation",
+        "conception",
+        "dilation",
+        "dmard",
+        "dye",
+        "elderly",
+        "elisa",
+        "email",
+        "equipment",
+        "erlotinib",
+        "exhibit",
+        "feet",
+        "fibrate",
+        "film",
+        "floor",
+        "formalin",
+        "girl",
+        "gnrh",
+        "gum",
+        "imatinib",
+        "immunomodulator",
+        "indicator",
+        "ingestion",
+        "inhaler",
+        "ivig",
+        "justice",
+        "lhrh",
+        "lip",
+        "litigation",
+        "military",
+        "mucosa",
+        "neonate",
+        "newborn",
+        "nonsmoker",
+        "orange",
+        "permit",
+        "pharmaceutical",
+        "positron",
+        "postpartum",
+        "production",
+        "progestogen",
+        "provera",
+        "radionuclide",
+        "reductase",
+        "referral",
+        "rifampicin",
+        "secretion",
+        "sit",
+        "specialist",
+        "sponge",
+        "supervision",
+        "systematic",
+        "throat",
+        "ventilator"
+      ]
+    },
+    {
+      "aliasScale": 1,
+      "behaviorScale": 0.5,
+      "legacyWords": 333,
+      "words": 251,
+      "added": [
+        "enjoyment",
+        "mediating",
+        "prostitution",
+        "recontact",
+        "virginity",
+        "widowed",
+        "wive"
+      ],
+      "removed": []
+    },
+    {
+      "aliasScale": 1,
+      "behaviorScale": 2,
+      "legacyWords": 306,
+      "words": 238,
+      "added": [],
+      "removed": [
+        "criminality",
+        "dignity",
+        "grandfather",
+        "ritual",
+        "stepparent",
+        "widow"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "ability",
+      "documents": 41693
+    },
+    {
+      "word": "abortifacient",
+      "documents": 822
+    },
+    {
+      "word": "accomplishment",
+      "documents": 37
+    },
+    {
+      "word": "accountability",
+      "documents": 626
+    },
+    {
+      "word": "adjustment",
+      "documents": 1380
+    },
+    {
+      "word": "administration",
+      "documents": 29702
+    },
+    {
+      "word": "adrenergic",
+      "documents": 1009
+    },
+    {
+      "word": "african",
+      "documents": 1499
+    },
+    {
+      "word": "aminotransferase",
+      "documents": 15133
+    },
+    {
+      "word": "angiogram",
+      "documents": 918
+    },
+    {
+      "word": "antibiotic",
+      "documents": 20511
+    },
+    {
+      "word": "anticholinergic",
+      "documents": 1927
+    },
+    {
+      "word": "antidepressant",
+      "documents": 7630
+    },
+    {
+      "word": "antidiabetic",
+      "documents": 1412
+    },
+    {
+      "word": "antiepileptic",
+      "documents": 1439
+    },
+    {
+      "word": "antihistamine",
+      "documents": 2498
+    },
+    {
+      "word": "antihypertensive",
+      "documents": 4260
+    },
+    {
+      "word": "antineoplastic",
+      "documents": 1569
+    },
+    {
+      "word": "antipsychotic",
+      "documents": 4322
+    },
+    {
+      "word": "antiviral",
+      "documents": 4140
+    },
+    {
+      "word": "anxiolytic",
+      "documents": 1272
+    },
+    {
+      "word": "appointment",
+      "documents": 2225
+    },
+    {
+      "word": "arm",
+      "documents": 5900
+    },
+    {
+      "word": "art",
+      "documents": 1698
+    },
+    {
+      "word": "aspartate",
+      "documents": 15694
+    },
+    {
+      "word": "biologic",
+      "documents": 13488
+    },
+    {
+      "word": "biological",
+      "documents": 6653
+    },
+    {
+      "word": "birth",
+      "documents": 27924
+    },
+    {
+      "word": "bisphosphonate",
+      "documents": 3299
+    },
+    {
+      "word": "black",
+      "documents": 1059
+    },
+    {
+      "word": "bladder",
+      "documents": 7229
+    },
+    {
+      "word": "bone",
+      "documents": 29611
+    },
+    {
+      "word": "breastfed",
+      "documents": 206
+    },
+    {
+      "word": "breastfeeding",
+      "documents": 26559
+    },
+    {
+      "word": "breathing",
+      "documents": 2019
+    },
+    {
+      "word": "bronchodilator",
+      "documents": 2660
+    },
+    {
+      "word": "brother",
+      "documents": 223
+    },
+    {
+      "word": "car",
+      "documents": 887
+    },
+    {
+      "word": "caring",
+      "documents": 294
+    },
+    {
+      "word": "catastrophizing",
+      "documents": 34
+    },
+    {
+      "word": "celibacy",
+      "documents": 86
+    },
+    {
+      "word": "cervix",
+      "documents": 11118
+    },
+    {
+      "word": "chest",
+      "documents": 11754
+    },
+    {
+      "word": "chewing",
+      "documents": 939
+    },
+    {
+      "word": "children",
+      "documents": 16604
+    },
+    {
+      "word": "cigar",
+      "documents": 1325
+    },
+    {
+      "word": "cigarette",
+      "documents": 9074
+    },
+    {
+      "word": "clip",
+      "documents": 3065
+    },
+    {
+      "word": "cold",
+      "documents": 1892
+    },
+    {
+      "word": "community",
+      "documents": 3483
+    },
+    {
+      "word": "compassion",
+      "documents": 16
+    },
+    {
+      "word": "compensation",
+      "documents": 964
+    },
+    {
+      "word": "competence",
+      "documents": 481
+    },
+    {
+      "word": "conception",
+      "documents": 1323
+    },
+    {
+      "word": "consultation",
+      "documents": 3040
+    },
+    {
+      "word": "consumption",
+      "documents": 9587
+    },
+    {
+      "word": "contraceptive",
+      "documents": 25271
+    },
+    {
+      "word": "corticosteroid",
+      "documents": 28441
+    },
+    {
+      "word": "coumadin",
+      "documents": 2257
+    },
+    {
+      "word": "couple",
+      "documents": 670
+    },
+    {
+      "word": "criminality",
+      "documents": 9
+    },
+    {
+      "word": "dangerousness",
+      "documents": 31
+    },
+    {
+      "word": "date",
+      "documents": 8381
+    },
+    {
+      "word": "daughter",
+      "documents": 107
+    },
+    {
+      "word": "dehydrogenase",
+      "documents": 1856
+    },
+    {
+      "word": "device",
+      "documents": 36273
+    },
+    {
+      "word": "diagnose",
+      "documents": 3597
+    },
+    {
+      "word": "dialect",
+      "documents": 30
+    },
+    {
+      "word": "did",
+      "documents": 4796
+    },
+    {
+      "word": "dignity",
+      "documents": 9
+    },
+    {
+      "word": "dilation",
+      "documents": 1145
+    },
+    {
+      "word": "dispute",
+      "documents": 30
+    },
+    {
+      "word": "dissent",
+      "documents": 27
+    },
+    {
+      "word": "divorced",
+      "documents": 17
+    },
+    {
+      "word": "dmard",
+      "documents": 1092
+    },
+    {
+      "word": "donor",
+      "documents": 5584
+    },
+    {
+      "word": "drug",
+      "documents": 111064
+    },
+    {
+      "word": "dye",
+      "documents": 1046
+    },
+    {
+      "word": "ear",
+      "documents": 2480
+    },
+    {
+      "word": "elderly",
+      "documents": 1081
+    },
+    {
+      "word": "electrocardiogram",
+      "documents": 8118
+    },
+    {
+      "word": "elisa",
+      "documents": 1219
+    },
+    {
+      "word": "email",
+      "documents": 1104
+    },
+    {
+      "word": "employee",
+      "documents": 3805
+    },
+    {
+      "word": "equipment",
+      "documents": 788
+    },
+    {
+      "word": "erlotinib",
+      "documents": 902
+    },
+    {
+      "word": "european",
+      "documents": 1995
+    },
+    {
+      "word": "exhibit",
+      "documents": 1446
+    },
+    {
+      "word": "eye",
+      "documents": 10715
+    },
+    {
+      "word": "fall",
+      "documents": 2205
+    },
+    {
+      "word": "feeling",
+      "documents": 589
+    },
+    {
+      "word": "feet",
+      "documents": 1237
+    },
+    {
+      "word": "fibrate",
+      "documents": 825
+    },
+    {
+      "word": "film",
+      "documents": 1222
+    },
+    {
+      "word": "floor",
+      "documents": 948
+    },
+    {
+      "word": "formalin",
+      "documents": 926
+    },
+    {
+      "word": "future",
+      "documents": 2937
+    },
+    {
+      "word": "gender",
+      "documents": 7448
+    },
+    {
+      "word": "generation",
+      "documents": 1324
+    },
+    {
+      "word": "genital",
+      "documents": 1750
+    },
+    {
+      "word": "gestation",
+      "documents": 4956
+    },
+    {
+      "word": "gift",
+      "documents": 39
+    },
+    {
+      "word": "girl",
+      "documents": 1052
+    },
+    {
+      "word": "gnrh",
+      "documents": 928
+    },
+    {
+      "word": "graft",
+      "documents": 7466
+    },
+    {
+      "word": "grandfather",
+      "documents": 9
+    },
+    {
+      "word": "grandmother",
+      "documents": 35
+    },
+    {
+      "word": "grapefruit",
+      "documents": 3444
+    },
+    {
+      "word": "gum",
+      "documents": 960
+    },
+    {
+      "word": "hbsag",
+      "documents": 8253
+    },
+    {
+      "word": "healthcare",
+      "documents": 2077
+    },
+    {
+      "word": "heterosexual",
+      "documents": 2607
+    },
+    {
+      "word": "hip",
+      "documents": 5252
+    },
+    {
+      "word": "hipaa",
+      "documents": 1574
+    },
+    {
+      "word": "household",
+      "documents": 2350
+    },
+    {
+      "word": "husband",
+      "documents": 201
+    },
+    {
+      "word": "hypnotic",
+      "documents": 1555
+    },
+    {
+      "word": "hypoglycemic",
+      "documents": 1829
+    },
+    {
+      "word": "illiteracy",
+      "documents": 456
+    },
+    {
+      "word": "imatinib",
+      "documents": 875
+    },
+    {
+      "word": "immunomodulator",
+      "documents": 1361
+    },
+    {
+      "word": "immunosuppressant",
+      "documents": 5060
+    },
+    {
+      "word": "impulsivity",
+      "documents": 68
+    },
+    {
+      "word": "incentive",
+      "documents": 54
+    },
+    {
+      "word": "indicator",
+      "documents": 939
+    },
+    {
+      "word": "influential",
+      "documents": 24
+    },
+    {
+      "word": "ingestion",
+      "documents": 1347
+    },
+    {
+      "word": "inhaler",
+      "documents": 1144
+    },
+    {
+      "word": "institute",
+      "documents": 3771
+    },
+    {
+      "word": "instruction",
+      "documents": 8261
+    },
+    {
+      "word": "inventory",
+      "documents": 1662
+    },
+    {
+      "word": "investigator",
+      "documents": 73654
+    },
+    {
+      "word": "irb",
+      "documents": 4034
+    },
+    {
+      "word": "ivig",
+      "documents": 809
+    },
+    {
+      "word": "judgement",
+      "documents": 3437
+    },
+    {
+      "word": "justice",
+      "documents": 968
+    },
+    {
+      "word": "kinase",
+      "documents": 3842
+    },
+    {
+      "word": "law",
+      "documents": 1924
+    },
+    {
+      "word": "leg",
+      "documents": 4193
+    },
+    {
+      "word": "lhrh",
+      "documents": 1073
+    },
+    {
+      "word": "liberty",
+      "documents": 2008
+    },
+    {
+      "word": "lifestyle",
+      "documents": 3371
+    },
+    {
+      "word": "limb",
+      "documents": 7690
+    },
+    {
+      "word": "lip",
+      "documents": 793
+    },
+    {
+      "word": "litigation",
+      "documents": 925
+    },
+    {
+      "word": "lying",
+      "documents": 487
+    },
+    {
+      "word": "marijuana",
+      "documents": 2042
+    },
+    {
+      "word": "marrow",
+      "documents": 19769
+    },
+    {
+      "word": "measure",
+      "documents": 11036
+    },
+    {
+      "word": "mediation",
+      "documents": 123
+    },
+    {
+      "word": "military",
+      "documents": 822
+    },
+    {
+      "word": "mood",
+      "documents": 3064
+    },
+    {
+      "word": "mucosa",
+      "documents": 891
+    },
+    {
+      "word": "native",
+      "documents": 2240
+    },
+    {
+      "word": "need",
+      "documents": 20551
+    },
+    {
+      "word": "neonate",
+      "documents": 977
+    },
+    {
+      "word": "nervousness",
+      "documents": 25
+    },
+    {
+      "word": "neuroleptic",
+      "documents": 1859
+    },
+    {
+      "word": "newborn",
+      "documents": 1476
+    },
+    {
+      "word": "nonsmoker",
+      "documents": 784
+    },
+    {
+      "word": "nsaid",
+      "documents": 7247
+    },
+    {
+      "word": "opiate",
+      "documents": 3253
+    },
+    {
+      "word": "opinion",
+      "documents": 40712
+    },
+    {
+      "word": "opioid",
+      "documents": 7639
+    },
+    {
+      "word": "orange",
+      "documents": 1264
+    },
+    {
+      "word": "oxidase",
+      "documents": 2134
+    },
+    {
+      "word": "paracetamol",
+      "documents": 1901
+    },
+    {
+      "word": "permit",
+      "documents": 1428
+    },
+    {
+      "word": "personnel",
+      "documents": 2528
+    },
+    {
+      "word": "pharmaceutical",
+      "documents": 1382
+    },
+    {
+      "word": "phosphatase",
+      "documents": 8012
+    },
+    {
+      "word": "platelet",
+      "documents": 38400
+    },
+    {
+      "word": "positron",
+      "documents": 984
+    },
+    {
+      "word": "postpartum",
+      "documents": 1309
+    },
+    {
+      "word": "power",
+      "documents": 1165
+    },
+    {
+      "word": "procedure",
+      "documents": 59058
+    },
+    {
+      "word": "production",
+      "documents": 962
+    },
+    {
+      "word": "progestogen",
+      "documents": 763
+    },
+    {
+      "word": "prosthesis",
+      "documents": 2049
+    },
+    {
+      "word": "protease",
+      "documents": 1505
+    },
+    {
+      "word": "provera",
+      "documents": 940
+    },
+    {
+      "word": "questionnaire",
+      "documents": 12297
+    },
+    {
+      "word": "race",
+      "documents": 3164
+    },
+    {
+      "word": "radionuclide",
+      "documents": 883
+    },
+    {
+      "word": "randomization",
+      "documents": 14703
+    },
+    {
+      "word": "recist",
+      "documents": 10065
+    },
+    {
+      "word": "reductase",
+      "documents": 1012
+    },
+    {
+      "word": "referral",
+      "documents": 1479
+    },
+    {
+      "word": "regulation",
+      "documents": 3264
+    },
+    {
+      "word": "relative",
+      "documents": 6497
+    },
+    {
+      "word": "report",
+      "documents": 10720
+    },
+    {
+      "word": "researcher",
+      "documents": 2742
+    },
+    {
+      "word": "retinal",
+      "documents": 4113
+    },
+    {
+      "word": "rifampicin",
+      "documents": 1310
+    },
+    {
+      "word": "ritual",
+      "documents": 9
+    },
+    {
+      "word": "satisfaction",
+      "documents": 243
+    },
+    {
+      "word": "scale",
+      "documents": 19929
+    },
+    {
+      "word": "schedule",
+      "documents": 8103
+    },
+    {
+      "word": "screening",
+      "documents": 62915
+    },
+    {
+      "word": "secretion",
+      "documents": 995
+    },
+    {
+      "word": "sedative",
+      "documents": 2206
+    },
+    {
+      "word": "self",
+      "documents": 14234
+    },
+    {
+      "word": "sensitivity",
+      "documents": 11658
+    },
+    {
+      "word": "separated",
+      "documents": 766
+    },
+    {
+      "word": "separation",
+      "documents": 343
+    },
+    {
+      "word": "sgot",
+      "documents": 8598
+    },
+    {
+      "word": "sgpt",
+      "documents": 8139
+    },
+    {
+      "word": "sister",
+      "documents": 247
+    },
+    {
+      "word": "sit",
+      "documents": 813
+    },
+    {
+      "word": "sitting",
+      "documents": 2073
+    },
+    {
+      "word": "son",
+      "documents": 80
+    },
+    {
+      "word": "specialist",
+      "documents": 1474
+    },
+    {
+      "word": "sperm",
+      "documents": 4556
+    },
+    {
+      "word": "sponge",
+      "documents": 1121
+    },
+    {
+      "word": "staining",
+      "documents": 1574
+    },
+    {
+      "word": "standard",
+      "documents": 24534
+    },
+    {
+      "word": "statin",
+      "documents": 3270
+    },
+    {
+      "word": "stem",
+      "documents": 9186
+    },
+    {
+      "word": "stepparent",
+      "documents": 8
+    },
+    {
+      "word": "supervision",
+      "documents": 1043
+    },
+    {
+      "word": "surgery",
+      "documents": 90777
+    },
+    {
+      "word": "survey",
+      "documents": 2626
+    },
+    {
+      "word": "swallowing",
+      "documents": 2056
+    },
+    {
+      "word": "systematic",
+      "documents": 1203
+    },
+    {
+      "word": "taxane",
+      "documents": 1870
+    },
+    {
+      "word": "technique",
+      "documents": 4013
+    },
+    {
+      "word": "teeth",
+      "documents": 3376
+    },
+    {
+      "word": "these",
+      "documents": 17118
+    },
+    {
+      "word": "thought",
+      "documents": 2040
+    },
+    {
+      "word": "throat",
+      "documents": 1379
+    },
+    {
+      "word": "thyroid",
+      "documents": 12133
+    },
+    {
+      "word": "transient",
+      "documents": 8178
+    },
+    {
+      "word": "understanding",
+      "documents": 8631
+    },
+    {
+      "word": "unmarried",
+      "documents": 49
+    },
+    {
+      "word": "vegf",
+      "documents": 1861
+    },
+    {
+      "word": "ventilator",
+      "documents": 1016
+    },
+    {
+      "word": "virus",
+      "documents": 25930
+    },
+    {
+      "word": "vision",
+      "documents": 4317
+    },
+    {
+      "word": "weight",
+      "documents": 30375
+    },
+    {
+      "word": "widow",
+      "documents": 10
+    },
+    {
+      "word": "wife",
+      "documents": 110
+    },
+    {
+      "word": "wit",
+      "documents": 46
+    },
+    {
+      "word": "woman",
+      "documents": 12620
+    },
+    {
+      "word": "worker",
+      "documents": 2572
+    }
+  ]
+}

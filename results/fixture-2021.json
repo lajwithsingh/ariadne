@@ -1,0 +1,197 @@
+{
+  "split": "2021",
+  "topics": 1,
+  "trials": 4,
+  "weights": {
+    "study": 2
+  },
+  "methods": [
+    {
+      "id": "keyword",
+      "name": "Keyword only (BM25)",
+      "mean": {
+        "ndcg10": 0.5174418337467067,
+        "p10": 0.1,
+        "rr": 0.25,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.5174418337467067,
+          "p10": 0.1,
+          "rr": 0.25,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "demographics",
+      "name": "+ Age and sex",
+      "mean": {
+        "ndcg10": 0.6199062332840657,
+        "p10": 0.1,
+        "rr": 0.3333333333333333,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.6199062332840657,
+          "p10": 0.1,
+          "rr": 0.3333333333333333,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "condition",
+      "name": "+ Study condition",
+      "mean": {
+        "ndcg10": 0.8597186998521972,
+        "p10": 0.1,
+        "rr": 0.5,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.8597186998521972,
+          "p10": 0.1,
+          "rr": 0.5,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "exact",
+      "name": "Exact concept only",
+      "mean": {
+        "ndcg10": 0.8597186998521972,
+        "p10": 0.1,
+        "rr": 0.5,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.8597186998521972,
+          "p10": 0.1,
+          "rr": 0.5,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "name": "Full hierarchy (compiler v1)",
+      "mean": {
+        "ndcg10": 0.9238850086262381,
+        "p10": 0.1,
+        "rr": 1,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.9238850086262381,
+          "p10": 0.1,
+          "rr": 1,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "noDrugClasses",
+      "name": "Without drug classes",
+      "mean": {
+        "ndcg10": 0.9238850086262381,
+        "p10": 0.1,
+        "rr": 1,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.9238850086262381,
+          "p10": 0.1,
+          "rr": 1,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "noWindows",
+      "name": "Without time windows",
+      "mean": {
+        "ndcg10": 0.9502344167898356,
+        "p10": 0.1,
+        "rr": 1,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.9502344167898356,
+          "p10": 0.1,
+          "rr": 1,
+          "excluded10": 1
+        }
+      ]
+    },
+    {
+      "id": "unknownAsTrue",
+      "name": "Unknown as true",
+      "mean": {
+        "ndcg10": 0.6199062332840657,
+        "p10": 0.1,
+        "rr": 0.3333333333333333,
+        "excluded10": 1
+      },
+      "perTopic": [
+        {
+          "topic": "1",
+          "ndcg10": 0.6199062332840657,
+          "p10": 0.1,
+          "rr": 0.3333333333333333,
+          "excluded10": 1
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "ndcgVsKeyword": {
+      "p": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 0
+    },
+    "excludedVsKeyword": {
+      "p": 1,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    },
+    "ndcgVsExact": {
+      "p": 1,
+      "wins": 1,
+      "losses": 0,
+      "ties": 0
+    },
+    "excludedVsExact": {
+      "p": 1,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1
+    }
+  },
+  "gateB": {
+    "lowerExcludedThanKeyword": false,
+    "higherNdcgThanExact": true,
+    "passed": false
+  },
+  "compilerV2": {
+    "status": "waiting for API key"
+  },
+  "fixture": true
+}

@@ -1,0 +1,84 @@
+{
+  "benchmark": "claims",
+  "split": "2021",
+  "seed": "ariadne-agent-2021-development-v1",
+  "pairsPerJudgment": 25,
+  "repeats": 1,
+  "provider": "mock",
+  "model": "synthetic-fixture",
+  "temperature": 0,
+  "contextTokens": 16384,
+  "outputTokens": 384,
+  "promptHash": "c704c7b79cf884c79b74ff913dbbb64e4ff7d182c15f8cc75ecfec1fed7a4f7d",
+  "sampleHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "sourceHash": "94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca",
+  "judgmentsHash": "ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac",
+  "registryHash": "7b886c844b9d098c2ae031eed6cae845527cc8b21df63e15174cf7ce4e37bed3",
+  "responseContract": "claims-text-v1",
+  "registrationHash": "caaf2b11a0af633c705e3db21db3b4aeb792f578fca1a659a89df9396da3391d",
+  "pairs": [],
+  "requests": 0,
+  "maxAttempts": 0,
+  "estimatedProviderUsd": 0,
+  "maxRequestUsd": 0,
+  "mode": "fixture_mock",
+  "answersChecked": 4,
+  "withoutClaims": 0,
+  "truncatedAnswers": 0,
+  "counts": {
+    "verified": 1,
+    "contradicted": 2,
+    "unverifiable": 1
+  },
+  "answers": [
+    {
+      "id": "missed-exclusion",
+      "trial": "NCT00000001",
+      "checks": [
+        {
+          "result": "contradicted",
+          "trial": "NCT00000001",
+          "rule": "NCT00000001#2"
+        }
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "id": "correct-exclusion",
+      "trial": "NCT00000001",
+      "checks": [
+        {
+          "result": "verified",
+          "trial": "NCT00000001",
+          "rule": "NCT00000001#2"
+        }
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "id": "invented-trial",
+      "trial": "NCT00000001",
+      "checks": [
+        {
+          "result": "unverifiable",
+          "trial": "NCT99999999"
+        }
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "id": "invented-fact",
+      "trial": "NCT00000001",
+      "checks": [
+        {
+          "result": "contradicted"
+        }
+      ],
+      "inputTokens": 0,
+      "outputTokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Ariadne browser distribution
+
+Relate WASM (including its JavaScript bindings) is distributed under
+the Apache License, Version 2.0.
+https://github.com/relatedb/relate
+See Relate-THIRDPARTY-NOTICES.md from Relate v1.6.0 for the Rust
+dependency notices supplied by its publisher.
+
+See Apache-2.0.txt for the Apache license text. See Zod.txt for the Zod
+MIT license. The Inter and JetBrains Mono OFL files are in ../fonts/.
+
+The registry slice in data/demo.json contains public study records from
+ClinicalTrials.gov (snapshot of April 27, 2021) and vocabulary from the
+Medical Subject Headings (MeSH, 2025), produced by the U.S. National Library
+of Medicine. See https://clinicaltrials.gov/about-site/terms-conditions and
+https://www.nlm.nih.gov/databases/download/terms_and_conditions.html.
+The patient notes are written by the project.

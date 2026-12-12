@@ -1,0 +1,2232 @@
+{
+  "split": 2021,
+  "trials": 26162,
+  "criteria": 402034,
+  "concepts": 16357,
+  "drugClassEdges": 7668,
+  "supplementary": 3589,
+  "compoundSupplementary": [
+    "C034587"
+  ],
+  "snapshotTrials": 375580,
+  "dictionaryBuildMs": 2920.724599999987,
+  "excludedAliases": [
+    "affect",
+    "appendix",
+    "arm",
+    "birth",
+    "cell",
+    "contraindication",
+    "diagnosis",
+    "disease",
+    "emergency",
+    "screening",
+    "syndrome",
+    "therapeutic",
+    "therapy",
+    "tissue",
+    "treatment"
+  ],
+  "mostFrequent": [
+    {
+      "term": "treatment",
+      "count": 23945,
+      "concepts": [
+        {
+          "ui": "D013812",
+          "name": "Therapeutics"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "therapy",
+      "count": 16249,
+      "concepts": [
+        {
+          "ui": "D013812",
+          "name": "Therapeutics"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "disease",
+      "count": 14295,
+      "concepts": [
+        {
+          "ui": "D004194",
+          "name": "Disease"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "screening",
+      "count": 14239,
+      "concepts": [
+        {
+          "ui": "D008403",
+          "name": "Mass Screening"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "pregnant",
+      "count": 10905,
+      "concepts": [
+        {
+          "ui": "D011247",
+          "name": "Pregnancy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diagnosis",
+      "count": 10483,
+      "concepts": [
+        {
+          "ui": "D003933",
+          "name": "Diagnosis"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "serum",
+      "count": 7740,
+      "concepts": [
+        {
+          "ui": "D044967",
+          "name": "Serum"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "infection",
+      "count": 6771,
+      "concepts": [
+        {
+          "ui": "D007239",
+          "name": "Infections"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pregnancy",
+      "count": 6641,
+      "concepts": [
+        {
+          "ui": "D011247",
+          "name": "Pregnancy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "chemotherapy",
+      "count": 5101,
+      "concepts": [
+        {
+          "ui": "D004358",
+          "name": "Drug Therapy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "contraception",
+      "count": 4444,
+      "concepts": [
+        {
+          "ui": "D003267",
+          "name": "Contraception"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cancer",
+      "count": 4334,
+      "concepts": [
+        {
+          "ui": "D009369",
+          "name": "Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "tumor",
+      "count": 4306,
+      "concepts": [
+        {
+          "ui": "D009369",
+          "name": "Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "blood",
+      "count": 4250,
+      "concepts": [
+        {
+          "ui": "D001769",
+          "name": "Blood"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "asthma",
+      "count": 3973,
+      "concepts": [
+        {
+          "ui": "D001249",
+          "name": "Asthma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "bilirubin",
+      "count": 3884,
+      "concepts": [
+        {
+          "ui": "D001663",
+          "name": "Bilirubin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "malignancy",
+      "count": 3708,
+      "concepts": [
+        {
+          "ui": "D009369",
+          "name": "Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "liver",
+      "count": 3616,
+      "concepts": [
+        {
+          "ui": "D008099",
+          "name": "Liver"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pregnancy test",
+      "count": 3591,
+      "concepts": [
+        {
+          "ui": "D011258",
+          "name": "Pregnancy Tests"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "biopsy",
+      "count": 3532,
+      "concepts": [
+        {
+          "ui": "D001706",
+          "name": "Biopsy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "allergy",
+      "count": 3422,
+      "concepts": [
+        {
+          "ui": "D006967",
+          "name": "Hypersensitivity"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "urine",
+      "count": 3411,
+      "concepts": [
+        {
+          "ui": "D014556",
+          "name": "Urine"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hypersensitivity",
+      "count": 3152,
+      "concepts": [
+        {
+          "ui": "D006967",
+          "name": "Hypersensitivity"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "bleeding",
+      "count": 3111,
+      "concepts": [
+        {
+          "ui": "D006470",
+          "name": "Hemorrhage"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pain",
+      "count": 2888,
+      "concepts": [
+        {
+          "ui": "D010146",
+          "name": "Pain"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hypertension",
+      "count": 2817,
+      "concepts": [
+        {
+          "ui": "D006973",
+          "name": "Hypertension"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hepatitis b",
+      "count": 2796,
+      "concepts": [
+        {
+          "ui": "D006509",
+          "name": "Hepatitis B"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "blood pressure",
+      "count": 2749,
+      "concepts": [
+        {
+          "ui": "D001794",
+          "name": "Blood Pressure"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "stroke",
+      "count": 2728,
+      "concepts": [
+        {
+          "ui": "D020521",
+          "name": "Stroke"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "radiotherapy",
+      "count": 2604,
+      "concepts": [
+        {
+          "ui": "D011878",
+          "name": "Radiotherapy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "myocardial infarction",
+      "count": 2547,
+      "concepts": [
+        {
+          "ui": "D009203",
+          "name": "Myocardial Infarction"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "vaccine",
+      "count": 2520,
+      "concepts": [
+        {
+          "ui": "D014612",
+          "name": "Vaccines"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diabetes",
+      "count": 2506,
+      "concepts": [
+        {
+          "ui": "D003920",
+          "name": "Diabetes Mellitus"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "skin",
+      "count": 2368,
+      "concepts": [
+        {
+          "ui": "D012867",
+          "name": "Skin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "birth control",
+      "count": 2291,
+      "concepts": [
+        {
+          "ui": "D003267",
+          "name": "Contraception"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "breastfeeding",
+      "count": 2140,
+      "concepts": [
+        {
+          "ui": "D001942",
+          "name": "Breast Feeding"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "vaccination",
+      "count": 2138,
+      "concepts": [
+        {
+          "ui": "D014611",
+          "name": "Vaccination"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "affect",
+      "count": 2057,
+      "concepts": [
+        {
+          "ui": "D000339",
+          "name": "Affect"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "heart",
+      "count": 2055,
+      "concepts": [
+        {
+          "ui": "D006321",
+          "name": "Heart"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "congestive heart failure",
+      "count": 2038,
+      "concepts": [
+        {
+          "ui": "D006333",
+          "name": "Heart Failure"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diseases",
+      "count": 1989,
+      "concepts": [
+        {
+          "ui": "D004194",
+          "name": "Disease"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "breast cancer",
+      "count": 1933,
+      "concepts": [
+        {
+          "ui": "D001943",
+          "name": "Breast Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "platelet count",
+      "count": 1911,
+      "concepts": [
+        {
+          "ui": "D010976",
+          "name": "Platelet Count"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "copd",
+      "count": 1887,
+      "concepts": [
+        {
+          "ui": "D029424",
+          "name": "Pulmonary Disease, Chronic Obstructive"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "liver disease",
+      "count": 1859,
+      "concepts": [
+        {
+          "ui": "D008107",
+          "name": "Liver Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "contraindication",
+      "count": 1836,
+      "concepts": [
+        {
+          "ui": "D000075202",
+          "name": "Contraindications"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "bone marrow",
+      "count": 1820,
+      "concepts": [
+        {
+          "ui": "D001853",
+          "name": "Bone Marrow"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "insulin",
+      "count": 1816,
+      "concepts": [
+        {
+          "ui": "D007328",
+          "name": "Insulin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "breast",
+      "count": 1783,
+      "concepts": [
+        {
+          "ui": "D001940",
+          "name": "Breast"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "heart failure",
+      "count": 1780,
+      "concepts": [
+        {
+          "ui": "D006333",
+          "name": "Heart Failure"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "breast feeding",
+      "count": 1758,
+      "concepts": [
+        {
+          "ui": "D001942",
+          "name": "Breast Feeding"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cell",
+      "count": 1748,
+      "concepts": [
+        {
+          "ui": "D002477",
+          "name": "Cells"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "brain",
+      "count": 1629,
+      "concepts": [
+        {
+          "ui": "D001921",
+          "name": "Brain"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "antibiotics",
+      "count": 1588,
+      "concepts": [
+        {
+          "ui": "D000900",
+          "name": "Anti-Bacterial Agents"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "neutrophil",
+      "count": 1559,
+      "concepts": [
+        {
+          "ui": "D009504",
+          "name": "Neutrophils"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "transplant",
+      "count": 1557,
+      "concepts": [
+        {
+          "ui": "D019737",
+          "name": "Transplants"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hormone",
+      "count": 1547,
+      "concepts": [
+        {
+          "ui": "D006728",
+          "name": "Hormones"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "bone",
+      "count": 1536,
+      "concepts": [
+        {
+          "ui": "D001842",
+          "name": "Bone and Bones"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "depression",
+      "count": 1529,
+      "concepts": [
+        {
+          "ui": "D003863",
+          "name": "Depression"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hepatitis c",
+      "count": 1503,
+      "concepts": [
+        {
+          "ui": "D006526",
+          "name": "Hepatitis C"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "metastatic",
+      "count": 1497,
+      "concepts": [
+        {
+          "ui": "D009362",
+          "name": "Neoplasm Metastasis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "radiation therapy",
+      "count": 1408,
+      "concepts": [
+        {
+          "ui": "D011878",
+          "name": "Radiotherapy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cells",
+      "count": 1398,
+      "concepts": [
+        {
+          "ui": "D002477",
+          "name": "Cells"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "prostate",
+      "count": 1383,
+      "concepts": [
+        {
+          "ui": "D011467",
+          "name": "Prostate"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "glucose",
+      "count": 1379,
+      "concepts": [
+        {
+          "ui": "D005947",
+          "name": "Glucose"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "metastases",
+      "count": 1379,
+      "concepts": [
+        {
+          "ui": "D009362",
+          "name": "Neoplasm Metastasis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "contraindications",
+      "count": 1360,
+      "concepts": [
+        {
+          "ui": "D000075202",
+          "name": "Contraindications"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "body mass index",
+      "count": 1350,
+      "concepts": [
+        {
+          "ui": "D015992",
+          "name": "Body Mass Index"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "ecg",
+      "count": 1334,
+      "concepts": [
+        {
+          "ui": "D004562",
+          "name": "Electrocardiography"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "tumors",
+      "count": 1334,
+      "concepts": [
+        {
+          "ui": "D009369",
+          "name": "Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "tissue",
+      "count": 1312,
+      "concepts": [
+        {
+          "ui": "D014024",
+          "name": "Tissues"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "hospitalization",
+      "count": 1302,
+      "concepts": [
+        {
+          "ui": "D006760",
+          "name": "Hospitalization"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "smoking",
+      "count": 1296,
+      "concepts": [
+        {
+          "ui": "D012907",
+          "name": "Smoking"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "syndrome",
+      "count": 1229,
+      "concepts": [
+        {
+          "ui": "D013577",
+          "name": "Syndrome"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "diabetes mellitus",
+      "count": 1215,
+      "concepts": [
+        {
+          "ui": "D003920",
+          "name": "Diabetes Mellitus"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cirrhosis",
+      "count": 1214,
+      "concepts": [
+        {
+          "ui": "D005355",
+          "name": "Fibrosis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "thyroid",
+      "count": 1200,
+      "concepts": [
+        {
+          "ui": "D013961",
+          "name": "Thyroid Gland"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "physical examination",
+      "count": 1163,
+      "concepts": [
+        {
+          "ui": "D010808",
+          "name": "Physical Examination"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "skin cancer",
+      "count": 1153,
+      "concepts": [
+        {
+          "ui": "D012878",
+          "name": "Skin Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "dementia",
+      "count": 1149,
+      "concepts": [
+        {
+          "ui": "D003704",
+          "name": "Dementia"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "platelets",
+      "count": 1126,
+      "concepts": [
+        {
+          "ui": "D001792",
+          "name": "Blood Platelets"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hysterectomy",
+      "count": 1119,
+      "concepts": [
+        {
+          "ui": "D007044",
+          "name": "Hysterectomy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "chest",
+      "count": 1115,
+      "concepts": [
+        {
+          "ui": "D013909",
+          "name": "Thorax"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "prednisone",
+      "count": 1115,
+      "concepts": [
+        {
+          "ui": "D011241",
+          "name": "Prednisone"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "therapeutic",
+      "count": 1112,
+      "concepts": [
+        {
+          "ui": "D013812",
+          "name": "Therapeutics"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "carcinoma",
+      "count": 1101,
+      "concepts": [
+        {
+          "ui": "D002277",
+          "name": "Carcinoma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "fasting",
+      "count": 1100,
+      "concepts": [
+        {
+          "ui": "D005215",
+          "name": "Fasting"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "postmenopausal",
+      "count": 1094,
+      "concepts": [
+        {
+          "ui": "D017698",
+          "name": "Postmenopause"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "lymphoma",
+      "count": 1084,
+      "concepts": [
+        {
+          "ui": "D008223",
+          "name": "Lymphoma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "therapies",
+      "count": 1050,
+      "concepts": [
+        {
+          "ui": "D013812",
+          "name": "Therapeutics"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "seizures",
+      "count": 1033,
+      "concepts": [
+        {
+          "ui": "D012640",
+          "name": "Seizures"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "lung",
+      "count": 1022,
+      "concepts": [
+        {
+          "ui": "D008168",
+          "name": "Lung"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "treatments",
+      "count": 1015,
+      "concepts": [
+        {
+          "ui": "D013812",
+          "name": "Therapeutics"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "psychiatric illness",
+      "count": 1013,
+      "concepts": [
+        {
+          "ui": "D001523",
+          "name": "Mental Disorders"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "prostate cancer",
+      "count": 1010,
+      "concepts": [
+        {
+          "ui": "D011471",
+          "name": "Prostatic Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "epilepsy",
+      "count": 1002,
+      "concepts": [
+        {
+          "ui": "D004827",
+          "name": "Epilepsy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "alcohol abuse",
+      "count": 999,
+      "concepts": [
+        {
+          "ui": "D000437",
+          "name": "Alcoholism"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "contraceptive",
+      "count": 998,
+      "concepts": [
+        {
+          "ui": "D003270",
+          "name": "Contraceptive Agents"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "drug abuse",
+      "count": 997,
+      "concepts": [
+        {
+          "ui": "D019966",
+          "name": "Substance-Related Disorders"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "bladder",
+      "count": 994,
+      "concepts": [
+        {
+          "ui": "D001743",
+          "name": "Urinary Bladder"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "infections",
+      "count": 994,
+      "concepts": [
+        {
+          "ui": "D007239",
+          "name": "Infections"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "aspirin",
+      "count": 985,
+      "concepts": [
+        {
+          "ui": "D001241",
+          "name": "Aspirin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "fever",
+      "count": 980,
+      "concepts": [
+        {
+          "ui": "D005334",
+          "name": "Fever"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "unstable angina",
+      "count": 976,
+      "concepts": [
+        {
+          "ui": "D000789",
+          "name": "Angina, Unstable"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diarrhea",
+      "count": 968,
+      "concepts": [
+        {
+          "ui": "D003967",
+          "name": "Diarrhea"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pacemaker",
+      "count": 963,
+      "concepts": [
+        {
+          "ui": "D010138",
+          "name": "Pacemaker, Artificial"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "inr",
+      "count": 957,
+      "concepts": [
+        {
+          "ui": "D019934",
+          "name": "International Normalized Ratio"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "antibody",
+      "count": 948,
+      "concepts": [
+        {
+          "ui": "D000906",
+          "name": "Antibodies"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "kidney",
+      "count": 944,
+      "concepts": [
+        {
+          "ui": "D007668",
+          "name": "Kidney"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "emergency",
+      "count": 943,
+      "concepts": [
+        {
+          "ui": "D004630",
+          "name": "Emergencies"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "cardiovascular disease",
+      "count": 938,
+      "concepts": [
+        {
+          "ui": "D002318",
+          "name": "Cardiovascular Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "substance abuse",
+      "count": 934,
+      "concepts": [
+        {
+          "ui": "D019966",
+          "name": "Substance-Related Disorders"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "tuberculosis",
+      "count": 930,
+      "concepts": [
+        {
+          "ui": "D014376",
+          "name": "Tuberculosis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "plasma",
+      "count": 904,
+      "concepts": [
+        {
+          "ui": "D010949",
+          "name": "Plasma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "headache",
+      "count": 902,
+      "concepts": [
+        {
+          "ui": "D006261",
+          "name": "Headache"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "injury",
+      "count": 902,
+      "concepts": [
+        {
+          "ui": "D014947",
+          "name": "Wounds and Injuries"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "carcinoma in situ",
+      "count": 901,
+      "concepts": [
+        {
+          "ui": "D002278",
+          "name": "Carcinoma in Situ"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "metastatic disease",
+      "count": 899,
+      "concepts": [
+        {
+          "ui": "D009362",
+          "name": "Neoplasm Metastasis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "stenosis",
+      "count": 891,
+      "concepts": [
+        {
+          "ui": "D003251",
+          "name": "Constriction, Pathologic"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "central nervous system",
+      "count": 876,
+      "concepts": [
+        {
+          "ui": "D002490",
+          "name": "Central Nervous System"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "melanoma",
+      "count": 871,
+      "concepts": [
+        {
+          "ui": "D008545",
+          "name": "Melanoma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "injection",
+      "count": 851,
+      "concepts": [
+        {
+          "ui": "D007267",
+          "name": "Injections"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "trauma",
+      "count": 851,
+      "concepts": [
+        {
+          "ui": "D014947",
+          "name": "Wounds and Injuries"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "vaccines",
+      "count": 846,
+      "concepts": [
+        {
+          "ui": "D014612",
+          "name": "Vaccines"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "antibiotic",
+      "count": 845,
+      "concepts": [
+        {
+          "ui": "D000900",
+          "name": "Anti-Bacterial Agents"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "influenza",
+      "count": 845,
+      "concepts": [
+        {
+          "ui": "D007251",
+          "name": "Influenza, Human"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "relapse",
+      "count": 845,
+      "concepts": [
+        {
+          "ui": "D012008",
+          "name": "Recurrence"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "seizure",
+      "count": 842,
+      "concepts": [
+        {
+          "ui": "D012640",
+          "name": "Seizures"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hiv infection",
+      "count": 839,
+      "concepts": [
+        {
+          "ui": "D015658",
+          "name": "HIV Infections"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "migraine",
+      "count": 838,
+      "concepts": [
+        {
+          "ui": "D008881",
+          "name": "Migraine Disorders"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "neck",
+      "count": 838,
+      "concepts": [
+        {
+          "ui": "D009333",
+          "name": "Neck"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cervix",
+      "count": 837,
+      "concepts": [
+        {
+          "ui": "D002584",
+          "name": "Cervix Uteri"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "malignancies",
+      "count": 820,
+      "concepts": [
+        {
+          "ui": "D009369",
+          "name": "Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "weight loss",
+      "count": 808,
+      "concepts": [
+        {
+          "ui": "D015431",
+          "name": "Weight Loss"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "metastasis",
+      "count": 796,
+      "concepts": [
+        {
+          "ui": "D009362",
+          "name": "Neoplasm Metastasis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "autoimmune disease",
+      "count": 788,
+      "concepts": [
+        {
+          "ui": "D001327",
+          "name": "Autoimmune Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "anemia",
+      "count": 782,
+      "concepts": [
+        {
+          "ui": "D000740",
+          "name": "Anemia"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "coronary artery disease",
+      "count": 782,
+      "concepts": [
+        {
+          "ui": "D003324",
+          "name": "Coronary Artery Disease"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "arrhythmia",
+      "count": 765,
+      "concepts": [
+        {
+          "ui": "D001145",
+          "name": "Arrhythmias, Cardiac"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "inflammatory bowel disease",
+      "count": 760,
+      "concepts": [
+        {
+          "ui": "D015212",
+          "name": "Inflammatory Bowel Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "arm",
+      "count": 757,
+      "concepts": [
+        {
+          "ui": "D001132",
+          "name": "Arm"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "atrial fibrillation",
+      "count": 754,
+      "concepts": [
+        {
+          "ui": "D001281",
+          "name": "Atrial Fibrillation"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "recurrence",
+      "count": 754,
+      "concepts": [
+        {
+          "ui": "D012008",
+          "name": "Recurrence"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "immunotherapy",
+      "count": 736,
+      "concepts": [
+        {
+          "ui": "D007167",
+          "name": "Immunotherapy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cardiac disease",
+      "count": 728,
+      "concepts": [
+        {
+          "ui": "D006331",
+          "name": "Heart Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "thrombocytopenia",
+      "count": 723,
+      "concepts": [
+        {
+          "ui": "D013921",
+          "name": "Thrombocytopenia"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "post menopausal",
+      "count": 721,
+      "concepts": [
+        {
+          "ui": "D017698",
+          "name": "Postmenopause"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "body weight",
+      "count": 719,
+      "concepts": [
+        {
+          "ui": "D001835",
+          "name": "Body Weight"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hepatitis",
+      "count": 719,
+      "concepts": [
+        {
+          "ui": "D006505",
+          "name": "Hepatitis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "knee",
+      "count": 718,
+      "concepts": [
+        {
+          "ui": "D007717",
+          "name": "Knee"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "brain metastases",
+      "count": 715,
+      "concepts": [
+        {
+          "ui": "D001932",
+          "name": "Brain Neoplasms"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "heart disease",
+      "count": 714,
+      "concepts": [
+        {
+          "ui": "D006331",
+          "name": "Heart Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "ventricular ejection fraction",
+      "count": 710,
+      "concepts": [
+        {
+          "ui": "D013318",
+          "name": "Stroke Volume"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "warfarin",
+      "count": 709,
+      "concepts": [
+        {
+          "ui": "D014859",
+          "name": "Warfarin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "oophorectomy",
+      "count": 703,
+      "concepts": [
+        {
+          "ui": "D010052",
+          "name": "Ovariectomy"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "ascites",
+      "count": 701,
+      "concepts": [
+        {
+          "ui": "D001201",
+          "name": "Ascites"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "head",
+      "count": 700,
+      "concepts": [
+        {
+          "ui": "D006257",
+          "name": "Head"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "language",
+      "count": 698,
+      "concepts": [
+        {
+          "ui": "D007802",
+          "name": "Language"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "tubal ligation",
+      "count": 696,
+      "concepts": [
+        {
+          "ui": "D013246",
+          "name": "Sterilization, Tubal"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "appendix",
+      "count": 691,
+      "concepts": [
+        {
+          "ui": "D001065",
+          "name": "Appendix"
+        }
+      ],
+      "retained": false
+    },
+    {
+      "term": "calcium",
+      "count": 682,
+      "concepts": [
+        {
+          "ui": "D002118",
+          "name": "Calcium"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "vomiting",
+      "count": 668,
+      "concepts": [
+        {
+          "ui": "D014839",
+          "name": "Vomiting"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "cardiac arrhythmia",
+      "count": 666,
+      "concepts": [
+        {
+          "ui": "D001145",
+          "name": "Arrhythmias, Cardiac"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "multiple myeloma",
+      "count": 666,
+      "concepts": [
+        {
+          "ui": "D009101",
+          "name": "Multiple Myeloma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "chronic obstructive pulmonary disease",
+      "count": 660,
+      "concepts": [
+        {
+          "ui": "D029424",
+          "name": "Pulmonary Disease, Chronic Obstructive"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "renal disease",
+      "count": 647,
+      "concepts": [
+        {
+          "ui": "D007674",
+          "name": "Kidney Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "parkinson's disease",
+      "count": 638,
+      "concepts": [
+        {
+          "ui": "D010300",
+          "name": "Parkinson Disease"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "squamous cell carcinoma",
+      "count": 637,
+      "concepts": [
+        {
+          "ui": "D002294",
+          "name": "Carcinoma, Squamous Cell"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "glomerular filtration rate",
+      "count": 630,
+      "concepts": [
+        {
+          "ui": "D005919",
+          "name": "Glomerular Filtration Rate"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "excipients",
+      "count": 623,
+      "concepts": [
+        {
+          "ui": "D005079",
+          "name": "Excipients"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "rheumatoid arthritis",
+      "count": 612,
+      "concepts": [
+        {
+          "ui": "D001172",
+          "name": "Arthritis, Rheumatoid"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hemorrhage",
+      "count": 611,
+      "concepts": [
+        {
+          "ui": "D006470",
+          "name": "Hemorrhage"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "abdominal pain",
+      "count": 608,
+      "concepts": [
+        {
+          "ui": "D015746",
+          "name": "Abdominal Pain"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "hypothyroidism",
+      "count": 600,
+      "concepts": [
+        {
+          "ui": "D007037",
+          "name": "Hypothyroidism"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pulmonary disease",
+      "count": 599,
+      "concepts": [
+        {
+          "ui": "D008171",
+          "name": "Lung Diseases"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "arrhythmias",
+      "count": 596,
+      "concepts": [
+        {
+          "ui": "D001145",
+          "name": "Arrhythmias, Cardiac"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "allergies",
+      "count": 594,
+      "concepts": [
+        {
+          "ui": "D006967",
+          "name": "Hypersensitivity"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "anticoagulants",
+      "count": 594,
+      "concepts": [
+        {
+          "ui": "D000925",
+          "name": "Anticoagulants"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "antibodies",
+      "count": 592,
+      "concepts": [
+        {
+          "ui": "D000906",
+          "name": "Antibodies"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "adenocarcinoma",
+      "count": 589,
+      "concepts": [
+        {
+          "ui": "D000230",
+          "name": "Adenocarcinoma"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "renal insufficiency",
+      "count": 589,
+      "concepts": [
+        {
+          "ui": "D051437",
+          "name": "Renal Insufficiency"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "dyspnea",
+      "count": 587,
+      "concepts": [
+        {
+          "ui": "D004417",
+          "name": "Dyspnea"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "heart rate",
+      "count": 585,
+      "concepts": [
+        {
+          "ui": "D006339",
+          "name": "Heart Rate"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "heparin",
+      "count": 585,
+      "concepts": [
+        {
+          "ui": "D006493",
+          "name": "Heparin"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "renal failure",
+      "count": 585,
+      "concepts": [
+        {
+          "ui": "D051437",
+          "name": "Renal Insufficiency"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "obesity",
+      "count": 580,
+      "concepts": [
+        {
+          "ui": "D009765",
+          "name": "Obesity"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "schizophrenia",
+      "count": 578,
+      "concepts": [
+        {
+          "ui": "D012559",
+          "name": "Schizophrenia"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "electrocardiogram",
+      "count": 571,
+      "concepts": [
+        {
+          "ui": "D004562",
+          "name": "Electrocardiography"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "intrauterine device",
+      "count": 569,
+      "concepts": [
+        {
+          "ui": "D007434",
+          "name": "Intrauterine Devices"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "anticoagulant",
+      "count": 561,
+      "concepts": [
+        {
+          "ui": "D000925",
+          "name": "Anticoagulants"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "sepsis",
+      "count": 559,
+      "concepts": [
+        {
+          "ui": "D018805",
+          "name": "Sepsis"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "estrogen",
+      "count": 556,
+      "concepts": [
+        {
+          "ui": "D004967",
+          "name": "Estrogens"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "basal cell carcinoma",
+      "count": 553,
+      "concepts": [
+        {
+          "ui": "D002280",
+          "name": "Carcinoma, Basal Cell"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "pneumonia",
+      "count": 549,
+      "concepts": [
+        {
+          "ui": "D011014",
+          "name": "Pneumonia"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "tomography",
+      "count": 548,
+      "concepts": [
+        {
+          "ui": "D014054",
+          "name": "Tomography"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "nausea",
+      "count": 545,
+      "concepts": [
+        {
+          "ui": "D009325",
+          "name": "Nausea"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "contraceptives",
+      "count": 541,
+      "concepts": [
+        {
+          "ui": "D003270",
+          "name": "Contraceptive Agents"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diaphragm",
+      "count": 539,
+      "concepts": [
+        {
+          "ui": "D003964",
+          "name": "Diaphragm"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "diabetic",
+      "count": 534,
+      "concepts": [
+        {
+          "ui": "D003920",
+          "name": "Diabetes Mellitus"
+        }
+      ],
+      "retained": true
+    },
+    {
+      "term": "covid 19",
+      "count": 532,
+      "concepts": [
+        {
+          "ui": "D000086382",
+          "name": "COVID-19"
+        }
+      ],
+      "retained": true
+    }
+  ]
+}

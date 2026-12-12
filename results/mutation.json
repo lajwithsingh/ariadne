@@ -1,0 +1,66 @@
+{
+  "totals": {
+    "Killed": 1979,
+    "Survived": 337,
+    "NoCoverage": 16,
+    "Timeout": 22,
+    "RuntimeError": 14
+  },
+  "valid": 2354,
+  "detected": 2001,
+  "score": 85.00424808836024,
+  "files": {
+    "src/bench/nist.ts": {
+      "Killed": 128,
+      "Survived": 14,
+      "NoCoverage": 3
+    },
+    "src/core/compiler/deterministic.ts": {
+      "Killed": 393,
+      "Survived": 134,
+      "Timeout": 9,
+      "NoCoverage": 5
+    },
+    "src/core/compiler/patterns.ts": {
+      "RuntimeError": 14,
+      "Killed": 396,
+      "Survived": 64,
+      "Timeout": 8,
+      "NoCoverage": 6
+    },
+    "src/core/compiler/validator.ts": {
+      "Killed": 196,
+      "Survived": 12,
+      "NoCoverage": 1
+    },
+    "src/core/demographics.ts": {
+      "Killed": 86,
+      "Survived": 19
+    },
+    "src/core/evaluator/evaluate.ts": {
+      "Killed": 329,
+      "Survived": 61,
+      "NoCoverage": 1
+    },
+    "src/core/evaluator/kleene.ts": {
+      "Killed": 55
+    },
+    "src/core/metrics.ts": {
+      "Killed": 111,
+      "Timeout": 5,
+      "Survived": 12
+    },
+    "src/core/rank.ts": {
+      "Killed": 54,
+      "Survived": 1
+    },
+    "src/core/temporal.ts": {
+      "Killed": 124,
+      "Survived": 17
+    },
+    "src/core/units.ts": {
+      "Killed": 107,
+      "Survived": 3
+    }
+  }
+}

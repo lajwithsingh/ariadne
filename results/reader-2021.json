@@ -1,0 +1,21 @@
+{
+  "split": 2021,
+  "sample": "test",
+  "labelProvenance": "AI-drafted reference labels, not clinician-reviewed",
+  "topics": 15,
+  "correct": 91,
+  "predicted": 118,
+  "expected": 139,
+  "precision": 0.7711864406779662,
+  "recall": 0.6546762589928058,
+  "f1": 0.708171206225681,
+  "frozen": {
+    "commit": "db7d64d58a52f845b843149ba9dfec47557d62b6",
+    "testHash": "4a36682688b8d37daa0a4a26eec78c211aea89e0b1c3ebbd3531819888bc90ec",
+    "inputs": "59991d3df10ce284fba1a8fc2fe453197eb0a3d3d6ac588663638f4c59ed0ff0"
+  },
+  "gate": {
+    "threshold": 0.85,
+    "passed": false
+  }
+}

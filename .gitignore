@@ -1,0 +1,17 @@
+node_modules/
+/data/
+/web/data/seed.json
+/web/data/registry-aura.json
+/web/data/registry-aura-sw.js
+/tests/fixtures/data/
+playwright-report/
+test-results/
+build/
+.stryker-tmp/
+*.log
+.env
+# Agent instructions and audit notes stay local
+/CLAUDE.md
+/AGENTS.md
+/docs/review/
+/Ariadne implementation plan.md

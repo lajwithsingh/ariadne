@@ -1,0 +1,1424 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "promptHash": "fa2ac784dfc7ca2280f711686f844f66aad6f1c73125c8984acba6cfa1f3a87d"
+  },
+  "provider": "deepinfra/fp8",
+  "scope": "pilot",
+  "requests": 50,
+  "distinct": 50,
+  "estimatedInputTokens": 45934,
+  "maxOutputTokens": 51200,
+  "budgetExhausted": false,
+  "usage": {
+    "inputTokens": 16372,
+    "outputTokens": 51200,
+    "reasoningTokens": 51021,
+    "usd": 0.01546482336,
+    "unsettledUsd": 0,
+    "requests": 50,
+    "projectReservedAndBilledUsd": 0.01546482336000024,
+    "capUsd": 25
+  },
+  "labelHash": "8c4b97b8569737c466e28afe5762b3a1ab2a0411150c0f4a2b8fc538544b4aee",
+  "criteria": 50,
+  "labelProvenance": "AI-drafted reference labels, not clinician-reviewed",
+  "status": "complete",
+  "deterministic": {
+    "concept": {
+      "strict": {
+        "correct": 8,
+        "predicted": 48,
+        "expected": 75,
+        "precision": 0.16666666666666666,
+        "recall": 0.10666666666666667,
+        "f1": 0.13008130081300814
+      },
+      "overlap": {
+        "correct": 37,
+        "predicted": 48,
+        "expected": 75,
+        "precision": 0.7708333333333334,
+        "recall": 0.49333333333333335,
+        "f1": 0.6016260162601627
+      }
+    },
+    "value": {
+      "strict": {
+        "correct": 0,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "overlap": {
+        "correct": 2,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25
+      }
+    },
+    "window": {
+      "strict": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      },
+      "overlap": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      }
+    }
+  },
+  "modelWithFallback": {
+    "concept": {
+      "strict": {
+        "correct": 8,
+        "predicted": 48,
+        "expected": 75,
+        "precision": 0.16666666666666666,
+        "recall": 0.10666666666666667,
+        "f1": 0.13008130081300814
+      },
+      "overlap": {
+        "correct": 37,
+        "predicted": 48,
+        "expected": 75,
+        "precision": 0.7708333333333334,
+        "recall": 0.49333333333333335,
+        "f1": 0.6016260162601627
+      }
+    },
+    "value": {
+      "strict": {
+        "correct": 0,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "overlap": {
+        "correct": 2,
+        "predicted": 4,
+        "expected": 12,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25
+      }
+    },
+    "window": {
+      "strict": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      },
+      "overlap": {
+        "correct": 0,
+        "predicted": 1,
+        "expected": 1
+      }
+    }
+  },
+  "validator": {
+    "accepted": 0,
+    "completed": 50,
+    "fallbackReasons": {
+      "schema": 50
+    }
+  },
+  "cases": [
+    {
+      "rule": "NCT01397162#1",
+      "text": "Male and female patients aged at least 12 to 65 years",
+      "observed": [
+        {
+          "kind": "sex",
+          "span": "Male"
+        },
+        {
+          "kind": "observation",
+          "span": "female patients aged at least 12 to 65 years"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "aged at least 12 to 65 years",
+          "value": {
+            "cmp": "between",
+            "v": 12,
+            "v2": 65,
+            "unit": "year"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT00562705#11",
+      "text": "Malignant diseases in the past or in the present. Treated with chemotherapy or radiation.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Malignant diseases in the past",
+          "concept": "D009369"
+        },
+        {
+          "kind": "procedure",
+          "span": "in the present. Treated with chemotherapy",
+          "concept": "D004358"
+        },
+        {
+          "kind": "observation",
+          "span": "radiation."
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Malignant diseases",
+          "concept": "D009369"
+        },
+        {
+          "span": "chemotherapy",
+          "concept": "D004358"
+        },
+        {
+          "span": "radiation",
+          "concept": "D011878"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03952845#2",
+      "text": "American Association of Anesthesiology Class 1,\"A normal, healthy patient\" only",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "American Association of Anesthesiology Class 1,\"A normal, healthy patient\" only",
+          "qualifier": [
+            "class"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": []
+    },
+    {
+      "rule": "NCT03008369#47",
+      "text": "Pulmonary embolism, untreated deep venous thrombosis (DVT) or DVT which has been treated with therapeutic anticoagulation =< 30 days",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Pulmonary embolism, untreated deep venous thrombosis (DVT)",
+          "concept": "D011655",
+          "qualifier": [
+            "untreated"
+          ]
+        },
+        {
+          "kind": "observation",
+          "span": "DVT which has been treated with therapeutic anticoagulation =< 30 days"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Pulmonary embolism",
+          "concept": "D011655"
+        },
+        {
+          "span": "deep venous thrombosis",
+          "concept": "D020246"
+        },
+        {
+          "span": "DVT",
+          "concept": "D020246"
+        },
+        {
+          "span": "therapeutic anticoagulation =< 30 days",
+          "concept": "D000925",
+          "value": {
+            "cmp": "<=",
+            "v": 30,
+            "unit": "day"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT03997513#2",
+      "text": "Moderate or severe COPD with a forced expiratory volume in 1 second - forced vital capacity ratio (FEV1/FVC) < 0.70 and FEV1 < 80% predicted",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Moderate"
+        },
+        {
+          "kind": "condition",
+          "span": "severe COPD with a forced expiratory volume in 1 second - forced vital capacity ratio (FEV1/FVC) < 0.70",
+          "concept": "D029424",
+          "qualifier": [
+            "severe"
+          ]
+        },
+        {
+          "kind": "observation",
+          "span": "FEV1 < 80% predicted"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "COPD",
+          "concept": "D029424"
+        },
+        {
+          "span": "FEV1 < 80% predicted",
+          "concept": "D005541",
+          "value": {
+            "cmp": "<",
+            "v": 80,
+            "unit": "%"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT01236027#45",
+      "text": "Participation in a microbicide and/or contraceptive study within one month of genital sample collection.",
+      "observed": [
+        {
+          "kind": "drug",
+          "span": "Participation in a microbicide",
+          "concept": "D000890"
+        },
+        {
+          "kind": "drug",
+          "span": "contraceptive study within one month of genital sample collection.",
+          "concept": "D003270",
+          "qualifier": [
+            "within"
+          ],
+          "window": {
+            "within": {
+              "n": 1,
+              "unit": "month"
+            }
+          }
+        }
+      ],
+      "fallback": "schema",
+      "expected": []
+    },
+    {
+      "rule": "NCT03252392#1",
+      "text": "Children aged 3-12 years diagnosed to have mild to moderate autism spectrum disorder diagnosed by childhood autism spectrum disorder(CARS 35% or less)",
+      "observed": [
+        {
+          "kind": "age",
+          "span": "Children aged 3-12 years diagnosed to have mild to moderate autism spectrum disorder diagnosed by childhood autism spectrum disorder(CARS 35% or less)",
+          "concept": "D000067877",
+          "value": {
+            "cmp": "between",
+            "v": 3,
+            "v2": 12,
+            "unit": "year"
+          }
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "aged 3-12 years",
+          "value": {
+            "cmp": "between",
+            "v": 3,
+            "v2": 12,
+            "unit": "year"
+          }
+        },
+        {
+          "span": "autism spectrum disorder",
+          "concept": "D000067877"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03852433#38",
+      "text": "Receipt of bulevirtide previously, e.g. in clinical trials.",
+      "observed": [
+        {
+          "kind": "drug",
+          "span": "Receipt of bulevirtide previously, e.g. in clinical trials.",
+          "concept": "C000718249"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "bulevirtide",
+          "concept": "C000718249"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02865187#6",
+      "text": "3. Report sexual dysfunction",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "3. Report sexual dysfunction"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "sexual dysfunction",
+          "concept": "D012735"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02606383#8",
+      "text": "Drugs addiction, including alcohol;",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Drugs addiction, including alcohol;",
+          "concept": "D019966"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Drugs addiction",
+          "concept": "D019966"
+        },
+        {
+          "span": "alcohol",
+          "concept": "D000437"
+        }
+      ]
+    },
+    {
+      "rule": "NCT04702139#5",
+      "text": "Subject affiliated to a social security scheme or beneficiary of such a scheme",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Subject affiliated to a social security scheme"
+        },
+        {
+          "kind": "observation",
+          "span": "beneficiary of such a scheme"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "social security",
+          "concept": "D012943"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01749384#31",
+      "text": "Patients with clinically significant cardiovascular disease, including any of the following, are excluded:",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Patients with clinically significant cardiovascular disease, including any of the following, are excluded:",
+          "concept": "D002318",
+          "qualifier": [
+            "clinically",
+            "significant"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "cardiovascular disease",
+          "concept": "D002318"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00823511#4",
+      "text": "have never been diagnosed with genital warts;",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "genital warts;",
+          "concept": "D003218"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "genital warts",
+          "concept": "D003218"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01782443#23",
+      "text": "HIV positive or active Hepatitis infection",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "HIV positive"
+        },
+        {
+          "kind": "condition",
+          "span": "active Hepatitis infection",
+          "concept": "D006505",
+          "qualifier": [
+            "active"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "HIV positive",
+          "concept": "D015658"
+        },
+        {
+          "span": "Hepatitis infection",
+          "concept": "D006505"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01161966#5",
+      "text": "Has s/he provided written informed consent?",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Has s/he provided written informed consent?"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "informed consent",
+          "concept": "D007258"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00272545#5",
+      "text": "Diagnosis of a psychotic disorder",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Diagnosis of a psychotic disorder",
+          "concept": "D011618"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "psychotic disorder",
+          "concept": "D011618"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02948166#1",
+      "text": "Patients with occlusive lesions of C and D type femoral artery and with chronic lower limb ischemia (II-IV degree by Fontaine, 4-6 degree by Rutherford)",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Patients with occlusive lesions of C"
+        },
+        {
+          "kind": "observation",
+          "span": "D type femoral artery",
+          "concept": "D005263"
+        },
+        {
+          "kind": "condition",
+          "span": "with chronic lower limb ischemia (II-IV degree by Fontaine, 4-6 degree by Rutherford)",
+          "concept": "D007511"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "occlusive lesions",
+          "concept": "D001157"
+        },
+        {
+          "span": "chronic lower limb ischemia",
+          "concept": "D058729"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03833011#8",
+      "text": "Patients with diagnosed psychiatric disorders.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Patients with diagnosed psychiatric disorders.",
+          "concept": "D001523"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "psychiatric disorders",
+          "concept": "D001523"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00490165#2",
+      "text": "Child bearing age or above",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Child bearing age or above"
+        }
+      ],
+      "fallback": "schema",
+      "expected": []
+    },
+    {
+      "rule": "NCT02160717#7",
+      "text": "On any medications that alter blood sugar",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "On any medications that alter blood sugar",
+          "concept": "D001786"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "blood sugar",
+          "concept": "D001786"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01421797#3",
+      "text": "Early to late puberty (expected age range 7-18)",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Early to late puberty (expected age range 7-18)"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "puberty",
+          "concept": "D011627"
+        },
+        {
+          "span": "age range 7-18",
+          "value": {
+            "cmp": "between",
+            "v": 7,
+            "v2": 18,
+            "unit": "year"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT02351128#13",
+      "text": "pregnancy or breast-feeding",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "pregnancy",
+          "concept": "D011247"
+        },
+        {
+          "kind": "observation",
+          "span": "breast-feeding",
+          "concept": "D001942"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "pregnancy",
+          "concept": "D011247"
+        },
+        {
+          "span": "breast-feeding",
+          "concept": "D001942"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00139828#3",
+      "text": "Tested positive for HAV and HBV antibodies, induced by infection or vaccination, and negative for HBsAg",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Tested positive for HAV"
+        },
+        {
+          "kind": "drug",
+          "span": "HBV antibodies, induced by infection",
+          "concept": "D000906"
+        },
+        {
+          "kind": "procedure",
+          "span": "vaccination,",
+          "concept": "D014611"
+        },
+        {
+          "kind": "observation",
+          "span": "HBsAg"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "HAV",
+          "concept": "D035922"
+        },
+        {
+          "span": "HBV antibodies",
+          "concept": "D006510"
+        },
+        {
+          "span": "vaccination",
+          "concept": "D014611"
+        },
+        {
+          "span": "HBsAg",
+          "concept": "D006514"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02921893#48",
+      "text": "EXCEPTIONS: Non-melanotic skin cancer, ductal carcinoma in-situ, or carcinoma-in-situ of the cervix",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "EXCEPTIONS: Non-melanotic skin cancer, ductal carcinoma in-situ,",
+          "concept": "D012878"
+        },
+        {
+          "kind": "condition",
+          "span": "carcinoma-in-situ of the cervix",
+          "concept": "D002278"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Non-melanotic skin cancer",
+          "concept": "D012878"
+        },
+        {
+          "span": "ductal carcinoma in-situ",
+          "concept": "D002285"
+        },
+        {
+          "span": "carcinoma-in-situ of the cervix",
+          "concept": "D002278"
+        }
+      ]
+    },
+    {
+      "rule": "NCT04138069#1",
+      "text": "COPD stage 2 and 3 patients [based on \"Global Initiative for Chronic Obstructive Lung Disease (GOLD) criteria]",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "COPD stage 2",
+          "concept": "D029424",
+          "qualifier": [
+            "stage"
+          ]
+        },
+        {
+          "kind": "condition",
+          "span": "3 patients [based on \"Global Initiative for Chronic Obstructive Lung Disease (GOLD) criteria]",
+          "concept": "D029424"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "COPD",
+          "concept": "D029424"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01677091#12",
+      "text": "Visual disorder that does not allow assessment of the longitudinal axis or visual straight ahead",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Visual disorder that does not allow assessment of the longitudinal axis",
+          "concept": "D014786"
+        },
+        {
+          "kind": "observation",
+          "span": "visual straight ahead"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Visual disorder",
+          "concept": "D014786"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02752906#1",
+      "text": "Aged >= 15 years on the day of inclusion.",
+      "observed": [
+        {
+          "kind": "age",
+          "span": "Aged >= 15 years on the day of inclusion.",
+          "value": {
+            "cmp": ">=",
+            "v": 15,
+            "unit": "year"
+          }
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Aged >= 15 years",
+          "value": {
+            "cmp": ">=",
+            "v": 15,
+            "unit": "year"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT03018132#6",
+      "text": "Any diagnosis of psychosis, past or current (evident by either meds taken via medical intake, or in clinical assessment - SCID)",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Any diagnosis of psychosis, past",
+          "concept": "D011618"
+        },
+        {
+          "kind": "observation",
+          "span": "current (evident by either meds taken via medical intake, or in clinical assessment - SCID)",
+          "qualifier": [
+            "current"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "psychosis",
+          "concept": "D011618"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03471936#5",
+      "text": "a gradient across the RV outflow tract of ≥ 3 m/s on echocardiography and/or",
+      "observed": [
+        {
+          "kind": "procedure",
+          "span": "a gradient across the RV outflow tract of ≥ 3 m/s on echocardiography and/or",
+          "concept": "D004452"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "gradient across the RV outflow tract of ≥ 3 m/s",
+          "value": {
+            "cmp": ">=",
+            "v": 3,
+            "unit": "m/s"
+          }
+        },
+        {
+          "span": "echocardiography",
+          "concept": "D004452"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01466036#32",
+      "text": "Previous history of pulmonary embolism or deep venous thrombosis",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Previous history of pulmonary embolism",
+          "concept": "D011655"
+        },
+        {
+          "kind": "condition",
+          "span": "deep venous thrombosis",
+          "concept": "D020246"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "pulmonary embolism",
+          "concept": "D011655"
+        },
+        {
+          "span": "deep venous thrombosis",
+          "concept": "D020246"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02731417#1",
+      "text": "Patients with postpartum urinary retention with either difficulty having voluntary micturition or a post-void residual (PVR) urine volume greater than 100 ml. confirmed by ultrasonography.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Patients with postpartum urinary retention with either difficulty having voluntary micturition",
+          "concept": "D016055"
+        },
+        {
+          "kind": "procedure",
+          "span": "a post-void residual (PVR) urine volume greater than 100 ml. confirmed by ultrasonography.",
+          "concept": "D014463"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "urinary retention",
+          "concept": "D016055"
+        },
+        {
+          "span": "micturition",
+          "concept": "D014554"
+        },
+        {
+          "span": "post-void residual (PVR) urine volume greater than 100 ml",
+          "value": {
+            "cmp": ">",
+            "v": 100,
+            "unit": "mL"
+          }
+        },
+        {
+          "span": "ultrasonography",
+          "concept": "D014463"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03623295#5",
+      "text": "Comorbidity affecting the musculoskeletal status",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Comorbidity affecting the musculoskeletal status"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Comorbidity",
+          "concept": "D015897"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00968760#15",
+      "text": "Not experiencing any new Grade >2 (CTC version 4) adverse neurologic, pulmonary, cardiac, gastrointestinal, renal or hepatic (excluding albumin) event within 24 hours prior to T-cell infusion.",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "experiencing any new Grade >2 (CTC version 4) adverse neurologic, pulmonary, cardiac, gastrointestinal, renal",
+          "qualifier": [
+            "grade"
+          ]
+        },
+        {
+          "kind": "observation",
+          "span": "hepatic (excluding albumin) event within 24 hours prior to T-cell infusion.",
+          "concept": "D013601",
+          "qualifier": [
+            "within"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "neurologic",
+          "concept": "D009422"
+        },
+        {
+          "span": "pulmonary",
+          "concept": "D008171"
+        },
+        {
+          "span": "cardiac",
+          "concept": "D006331"
+        },
+        {
+          "span": "gastrointestinal",
+          "concept": "D005767"
+        },
+        {
+          "span": "renal",
+          "concept": "D007674"
+        },
+        {
+          "span": "hepatic",
+          "concept": "D008107"
+        }
+      ]
+    },
+    {
+      "rule": "NCT04663685#8",
+      "text": "Absolute exercise contraindications (ACSM guidelines)",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Absolute exercise contraindications (ACSM guidelines)"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "exercise",
+          "concept": "D015444"
+        }
+      ]
+    },
+    {
+      "rule": "NCT03447340#4",
+      "text": "Systolic blood pressure 120 mm Hg or more or Diastolic blood pressure 80 mm Hg or more and not on blood pressure medication",
+      "observed": [
+        {
+          "kind": "measurement",
+          "span": "Systolic blood pressure 120 mm Hg or more",
+          "concept": "D001794",
+          "value": {
+            "cmp": "=",
+            "v": 120,
+            "unit": "mmHg systolic"
+          }
+        },
+        {
+          "kind": "measurement",
+          "span": "Diastolic blood pressure 80 mm Hg or more",
+          "concept": "D001794",
+          "value": {
+            "cmp": "=",
+            "v": 80,
+            "unit": "mmHg diastolic"
+          }
+        },
+        {
+          "kind": "measurement",
+          "span": "on blood pressure medication",
+          "concept": "D001794"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Systolic blood pressure 120 mm Hg or more",
+          "concept": "D001794",
+          "value": {
+            "cmp": ">=",
+            "v": 120,
+            "unit": "mmHg"
+          }
+        },
+        {
+          "span": "Diastolic blood pressure 80 mm Hg or more",
+          "concept": "D001794",
+          "value": {
+            "cmp": ">=",
+            "v": 80,
+            "unit": "mmHg"
+          }
+        },
+        {
+          "span": "blood pressure medication",
+          "concept": "D000959"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01105858#6",
+      "text": "Children under 18 years old",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Children under 18 years old"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "under 18 years old",
+          "value": {
+            "cmp": "<",
+            "v": 18,
+            "unit": "year"
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT04415138#2",
+      "text": "Severe mitral regurgitation due to degenerative disease with indication to mitral repair surgery.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Severe mitral regurgitation due to degenerative disease with indication to mitral repair surgery.",
+          "concept": "D008944",
+          "qualifier": [
+            "severe"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "mitral regurgitation",
+          "concept": "D008944"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00318708#21",
+      "text": "Inability, in the opinion of the study investigator, to coordinate use of dry powder or metered-dose inhaler or to comply with medication regimens",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Inability, in the opinion of the study investigator, to coordinate use of dry powder"
+        },
+        {
+          "kind": "observation",
+          "span": "metered-dose inhaler"
+        },
+        {
+          "kind": "observation",
+          "span": "to comply with medication regimens"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "metered-dose inhaler",
+          "concept": "D036501"
+        },
+        {
+          "span": "comply with medication regimens",
+          "concept": "D055118"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01536678#2",
+      "text": "Males between 18 and 50 years of age (both inclusive), who are willing to participate in the study and provide a written signed and dated informed consent.",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Males between 18"
+        },
+        {
+          "kind": "observation",
+          "span": "50 years of age (both inclusive), who are willing to participate in the study"
+        },
+        {
+          "kind": "observation",
+          "span": "provide a written signed"
+        },
+        {
+          "kind": "observation",
+          "span": "dated informed consent."
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "between 18 and 50 years of age",
+          "value": {
+            "cmp": "between",
+            "v": 18,
+            "v2": 50,
+            "unit": "year"
+          }
+        },
+        {
+          "span": "informed consent",
+          "concept": "D007258"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01104051#6",
+      "text": "Greater than Grade 2 listhesis",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Greater than Grade 2 listhesis",
+          "qualifier": [
+            "grade"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "listhesis",
+          "concept": "D013168"
+        }
+      ]
+    },
+    {
+      "rule": "NCT02370108#3",
+      "text": "Patients with Parkinson's disease diagnosed according to the UKPDSBB criteria with predominantly feature of rest tremor that intractable to medically treatment.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Patients with Parkinson's disease diagnosed according to the UKPDSBB criteria with predominantly feature of rest tremor that intractable to medically treatment.",
+          "concept": "D010300"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Parkinson's disease",
+          "concept": "D010300"
+        },
+        {
+          "span": "rest tremor",
+          "concept": "D014202"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01469663#17",
+      "text": "Post-Traumatic Stress Disorder in non-borderline personality disorder groups",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Post-Traumatic Stress Disorder in non-borderline personality disorder groups",
+          "concept": "D013313"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Post-Traumatic Stress Disorder",
+          "concept": "D013313"
+        },
+        {
+          "span": "borderline personality disorder",
+          "concept": "D001883"
+        }
+      ]
+    },
+    {
+      "rule": "NCT00466518#3",
+      "text": "1 year post kidney transplant",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "1 year post kidney transplant",
+          "concept": "D007668"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "1 year post kidney transplant",
+          "concept": "D016030",
+          "window": {
+            "since": {
+              "n": 1,
+              "unit": "year"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "rule": "NCT03747874#3",
+      "text": "past medical history of fluctuant hearing loss or pre-existant significative hearing loss",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "past medical history of fluctuant hearing loss",
+          "concept": "D034381"
+        },
+        {
+          "kind": "condition",
+          "span": "pre-existant significative hearing loss",
+          "concept": "D034381"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "hearing loss",
+          "concept": "D034381"
+        },
+        {
+          "span": "hearing loss",
+          "concept": "D034381"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01936584#2",
+      "text": "Primary unilateral inguinal hernia undergoing a preperitoneal laparoscopic repair.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Primary unilateral inguinal hernia undergoing a preperitoneal laparoscopic repair.",
+          "concept": "D006552"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "inguinal hernia",
+          "concept": "D006552"
+        },
+        {
+          "span": "laparoscopic",
+          "concept": "D010535"
+        }
+      ]
+    },
+    {
+      "rule": "NCT04332198#3",
+      "text": "Alcohol or psychotropic drug the lasts 24 hours",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "Alcohol"
+        },
+        {
+          "kind": "drug",
+          "span": "psychotropic drug the lasts 24 hours",
+          "concept": "D011619"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Alcohol",
+          "concept": "D000428"
+        },
+        {
+          "span": "psychotropic drug",
+          "concept": "D011619"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01570231#2",
+      "text": "Trial of Org 10172 in Acute Stroke Treatment-1 (TOAST-1) subtype",
+      "observed": [
+        {
+          "kind": "drug",
+          "span": "Trial of Org 10172 in Acute Stroke Treatment-1 (TOAST-1) subtype",
+          "concept": "C035838",
+          "qualifier": [
+            "acute"
+          ]
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Acute Stroke",
+          "concept": "D020521"
+        }
+      ]
+    },
+    {
+      "rule": "NCT01202448#6",
+      "text": "Lymphomas other than diffuse large B cell lymphoma",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "Lymphomas",
+          "concept": "D008223"
+        },
+        {
+          "kind": "condition",
+          "span": "diffuse large B cell lymphoma",
+          "concept": "D016403"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "Lymphomas",
+          "concept": "D008223"
+        },
+        {
+          "span": "diffuse large B cell lymphoma",
+          "concept": "D016403"
+        }
+      ]
+    },
+    {
+      "rule": "NCT04178915#2",
+      "text": "the patient's ability to comply with the instructions of the research doctor and follow the procedures required by the test protocol;",
+      "observed": [
+        {
+          "kind": "observation",
+          "span": "the patient's ability to comply with the instructions of the research doctor"
+        },
+        {
+          "kind": "observation",
+          "span": "follow the procedures required by the test protocol;"
+        }
+      ],
+      "fallback": "schema",
+      "expected": []
+    },
+    {
+      "rule": "NCT04821882#5",
+      "text": "The subject with congenital disorders of the urinary tract.",
+      "observed": [
+        {
+          "kind": "condition",
+          "span": "The subject with congenital disorders of the urinary tract.",
+          "concept": "D009358"
+        }
+      ],
+      "fallback": "schema",
+      "expected": [
+        {
+          "span": "congenital disorders of the urinary tract",
+          "concept": "D014564"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "screens": [
+    {
+      "layout": "desktop",
+      "screen": "patient",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "desktop",
+      "screen": "claims",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "desktop",
+      "screen": "team",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "desktop",
+      "screen": "evidence",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "phone",
+      "screen": "patient",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "phone",
+      "screen": "claims",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "phone",
+      "screen": "team",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "layout": "phone",
+      "screen": "evidence",
+      "seriousOrCritical": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "counts": [
+    {
+      "layout": "desktop",
+      "firstResultMs": 3113,
+      "printPages": 1,
+      "pageErrors": 0
+    },
+    {
+      "layout": "phone",
+      "firstResultMs": 2496,
+      "printPages": 1,
+      "pageErrors": 0
+    }
+  ]
+}

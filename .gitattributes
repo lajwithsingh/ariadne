@@ -1,0 +1,13 @@
+# The reader label checksums cover the owner-provided bytes.
+labels/** -text
+prompts/** text eol=lf
+web/*.css text eol=lf
+web/*.html text eol=lf
+web/*.js text eol=lf
+web/data/*.json text eol=lf
+web/data/*.js text eol=lf
+web/licenses/NOTICE.txt text eol=lf
+web/licenses/Relate-THIRDPARTY-NOTICES.md -whitespace
+web/licenses/Apache-2.0.txt text eol=lf
+web/licenses/Zod.txt text eol=lf
+store/*.rl binary

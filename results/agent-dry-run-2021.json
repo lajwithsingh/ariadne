@@ -1,0 +1,1028 @@
+{
+  "benchmark": "agent",
+  "split": "2021",
+  "seed": "ariadne-agent-2021-development-v1",
+  "pairsPerJudgment": 100,
+  "repeats": 3,
+  "provider": "openai-compatible",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "endpointHash": "76ef4ad6f0c8a4ae66efb13875c107cee40c78997a212353d379acfbb2f45591",
+  "providerHost": "openrouter.ai",
+  "temperature": 0,
+  "contextTokens": 16384,
+  "outputTokens": 384,
+  "promptHash": "bc2ddd818f6605f0a083df56439390f76db392521805d8cb90b8bca8bc5bb498",
+  "sampleHash": "6bb256cf6343bf9c71fd555a6e3a6d865211702bd3b406e3f85bbd2f4405500a",
+  "sourceHash": "94bda921ce7c40a0353f251abb2ea938c77331759a9f83a36abd145ab5840aca",
+  "judgmentsHash": "ba7a2cddc90285e75cd76adcd483394a6c9bacf7017113222058ba6537e6d8ac",
+  "registryHash": "7b886c844b9d098c2ae031eed6cae845527cc8b21df63e15174cf7ce4e37bed3",
+  "responseContract": "decision-and-rule-ids-v1",
+  "registrationHash": "bd9dbc3fa9392c6742dbd97dbb53d7854b286fc1b5346941ff7f0ecbce551cec",
+  "pairs": [
+    {
+      "topic": "24",
+      "trial": "NCT04807569",
+      "expected": "excluded"
+    },
+    {
+      "topic": "64",
+      "trial": "NCT00354653",
+      "expected": "excluded"
+    },
+    {
+      "topic": "44",
+      "trial": "NCT02062606",
+      "expected": "excluded"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT00179413",
+      "expected": "excluded"
+    },
+    {
+      "topic": "41",
+      "trial": "NCT02415062",
+      "expected": "excluded"
+    },
+    {
+      "topic": "73",
+      "trial": "NCT03536078",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT01141023",
+      "expected": "excluded"
+    },
+    {
+      "topic": "57",
+      "trial": "NCT03635372",
+      "expected": "excluded"
+    },
+    {
+      "topic": "61",
+      "trial": "NCT02973737",
+      "expected": "excluded"
+    },
+    {
+      "topic": "68",
+      "trial": "NCT01449266",
+      "expected": "excluded"
+    },
+    {
+      "topic": "67",
+      "trial": "NCT01145781",
+      "expected": "excluded"
+    },
+    {
+      "topic": "52",
+      "trial": "NCT01339845",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT03045211",
+      "expected": "excluded"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT01232829",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT02344992",
+      "expected": "excluded"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT00367185",
+      "expected": "excluded"
+    },
+    {
+      "topic": "27",
+      "trial": "NCT01465516",
+      "expected": "excluded"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT01144910",
+      "expected": "excluded"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT01156844",
+      "expected": "excluded"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT00150111",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT00709501",
+      "expected": "excluded"
+    },
+    {
+      "topic": "44",
+      "trial": "NCT04186104",
+      "expected": "excluded"
+    },
+    {
+      "topic": "11",
+      "trial": "NCT00062348",
+      "expected": "excluded"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT02996877",
+      "expected": "excluded"
+    },
+    {
+      "topic": "58",
+      "trial": "NCT00414375",
+      "expected": "excluded"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT00870896",
+      "expected": "excluded"
+    },
+    {
+      "topic": "54",
+      "trial": "NCT00430105",
+      "expected": "excluded"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT02705599",
+      "expected": "excluded"
+    },
+    {
+      "topic": "22",
+      "trial": "NCT04861753",
+      "expected": "excluded"
+    },
+    {
+      "topic": "69",
+      "trial": "NCT01761435",
+      "expected": "excluded"
+    },
+    {
+      "topic": "1",
+      "trial": "NCT03332355",
+      "expected": "excluded"
+    },
+    {
+      "topic": "69",
+      "trial": "NCT03318315",
+      "expected": "excluded"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT02078258",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT01966393",
+      "expected": "excluded"
+    },
+    {
+      "topic": "18",
+      "trial": "NCT04561505",
+      "expected": "excluded"
+    },
+    {
+      "topic": "16",
+      "trial": "NCT04538976",
+      "expected": "excluded"
+    },
+    {
+      "topic": "4",
+      "trial": "NCT04516655",
+      "expected": "excluded"
+    },
+    {
+      "topic": "1",
+      "trial": "NCT00526812",
+      "expected": "excluded"
+    },
+    {
+      "topic": "4",
+      "trial": "NCT00199108",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT00134784",
+      "expected": "excluded"
+    },
+    {
+      "topic": "64",
+      "trial": "NCT01682720",
+      "expected": "excluded"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT00909220",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT00426413",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT03523247",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT01239147",
+      "expected": "excluded"
+    },
+    {
+      "topic": "14",
+      "trial": "NCT01849406",
+      "expected": "excluded"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT01438593",
+      "expected": "excluded"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT00909766",
+      "expected": "excluded"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT00889031",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT00753142",
+      "expected": "excluded"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT01498081",
+      "expected": "excluded"
+    },
+    {
+      "topic": "2",
+      "trial": "NCT01314313",
+      "expected": "excluded"
+    },
+    {
+      "topic": "31",
+      "trial": "NCT01506128",
+      "expected": "excluded"
+    },
+    {
+      "topic": "1",
+      "trial": "NCT00115440",
+      "expected": "excluded"
+    },
+    {
+      "topic": "67",
+      "trial": "NCT02561208",
+      "expected": "excluded"
+    },
+    {
+      "topic": "27",
+      "trial": "NCT03283176",
+      "expected": "excluded"
+    },
+    {
+      "topic": "5",
+      "trial": "NCT04322240",
+      "expected": "excluded"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT03229174",
+      "expected": "excluded"
+    },
+    {
+      "topic": "22",
+      "trial": "NCT04030741",
+      "expected": "excluded"
+    },
+    {
+      "topic": "41",
+      "trial": "NCT03523065",
+      "expected": "excluded"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT00971035",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT01454284",
+      "expected": "excluded"
+    },
+    {
+      "topic": "9",
+      "trial": "NCT01762215",
+      "expected": "excluded"
+    },
+    {
+      "topic": "20",
+      "trial": "NCT00993356",
+      "expected": "excluded"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT02683109",
+      "expected": "excluded"
+    },
+    {
+      "topic": "34",
+      "trial": "NCT03676426",
+      "expected": "excluded"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT00749788",
+      "expected": "excluded"
+    },
+    {
+      "topic": "24",
+      "trial": "NCT03589196",
+      "expected": "excluded"
+    },
+    {
+      "topic": "31",
+      "trial": "NCT00534638",
+      "expected": "excluded"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT02139644",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT03083964",
+      "expected": "excluded"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT04166344",
+      "expected": "excluded"
+    },
+    {
+      "topic": "68",
+      "trial": "NCT03764085",
+      "expected": "excluded"
+    },
+    {
+      "topic": "64",
+      "trial": "NCT02399345",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT03504046",
+      "expected": "excluded"
+    },
+    {
+      "topic": "18",
+      "trial": "NCT03521648",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT02105103",
+      "expected": "excluded"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT03973086",
+      "expected": "excluded"
+    },
+    {
+      "topic": "27",
+      "trial": "NCT01258101",
+      "expected": "excluded"
+    },
+    {
+      "topic": "41",
+      "trial": "NCT00947037",
+      "expected": "excluded"
+    },
+    {
+      "topic": "44",
+      "trial": "NCT03880292",
+      "expected": "excluded"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT00822861",
+      "expected": "excluded"
+    },
+    {
+      "topic": "27",
+      "trial": "NCT01425970",
+      "expected": "excluded"
+    },
+    {
+      "topic": "49",
+      "trial": "NCT03189160",
+      "expected": "excluded"
+    },
+    {
+      "topic": "14",
+      "trial": "NCT02329522",
+      "expected": "excluded"
+    },
+    {
+      "topic": "22",
+      "trial": "NCT04512196",
+      "expected": "excluded"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT04552743",
+      "expected": "excluded"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT02643212",
+      "expected": "excluded"
+    },
+    {
+      "topic": "29",
+      "trial": "NCT03841526",
+      "expected": "excluded"
+    },
+    {
+      "topic": "16",
+      "trial": "NCT01307722",
+      "expected": "excluded"
+    },
+    {
+      "topic": "5",
+      "trial": "NCT03905434",
+      "expected": "excluded"
+    },
+    {
+      "topic": "49",
+      "trial": "NCT03672617",
+      "expected": "excluded"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT01772147",
+      "expected": "excluded"
+    },
+    {
+      "topic": "58",
+      "trial": "NCT01678365",
+      "expected": "excluded"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT01403324",
+      "expected": "excluded"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT00200681",
+      "expected": "excluded"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT00602459",
+      "expected": "excluded"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT03820843",
+      "expected": "excluded"
+    },
+    {
+      "topic": "1",
+      "trial": "NCT00002569",
+      "expected": "excluded"
+    },
+    {
+      "topic": "9",
+      "trial": "NCT03457961",
+      "expected": "excluded"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT03155282",
+      "expected": "eligible"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT04752202",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT03052049",
+      "expected": "eligible"
+    },
+    {
+      "topic": "19",
+      "trial": "NCT04609436",
+      "expected": "eligible"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT04354298",
+      "expected": "eligible"
+    },
+    {
+      "topic": "45",
+      "trial": "NCT01565616",
+      "expected": "eligible"
+    },
+    {
+      "topic": "38",
+      "trial": "NCT03743740",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT04175691",
+      "expected": "eligible"
+    },
+    {
+      "topic": "31",
+      "trial": "NCT03577613",
+      "expected": "eligible"
+    },
+    {
+      "topic": "69",
+      "trial": "NCT03686514",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT02844829",
+      "expected": "eligible"
+    },
+    {
+      "topic": "34",
+      "trial": "NCT00641108",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT03775291",
+      "expected": "eligible"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT04132778",
+      "expected": "eligible"
+    },
+    {
+      "topic": "33",
+      "trial": "NCT02547792",
+      "expected": "eligible"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT00889837",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT01135329",
+      "expected": "eligible"
+    },
+    {
+      "topic": "56",
+      "trial": "NCT00068042",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT00005654",
+      "expected": "eligible"
+    },
+    {
+      "topic": "46",
+      "trial": "NCT03350048",
+      "expected": "eligible"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT04472988",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT02938000",
+      "expected": "eligible"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT02992301",
+      "expected": "eligible"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT03812692",
+      "expected": "eligible"
+    },
+    {
+      "topic": "24",
+      "trial": "NCT04764903",
+      "expected": "eligible"
+    },
+    {
+      "topic": "42",
+      "trial": "NCT03891394",
+      "expected": "eligible"
+    },
+    {
+      "topic": "21",
+      "trial": "NCT02617199",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT02117635",
+      "expected": "eligible"
+    },
+    {
+      "topic": "37",
+      "trial": "NCT01071694",
+      "expected": "eligible"
+    },
+    {
+      "topic": "64",
+      "trial": "NCT03170076",
+      "expected": "eligible"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT03554447",
+      "expected": "eligible"
+    },
+    {
+      "topic": "58",
+      "trial": "NCT01953289",
+      "expected": "eligible"
+    },
+    {
+      "topic": "36",
+      "trial": "NCT01239550",
+      "expected": "eligible"
+    },
+    {
+      "topic": "6",
+      "trial": "NCT04725123",
+      "expected": "eligible"
+    },
+    {
+      "topic": "61",
+      "trial": "NCT01848197",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT01539512",
+      "expected": "eligible"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT01034995",
+      "expected": "eligible"
+    },
+    {
+      "topic": "23",
+      "trial": "NCT04181905",
+      "expected": "eligible"
+    },
+    {
+      "topic": "38",
+      "trial": "NCT02066519",
+      "expected": "eligible"
+    },
+    {
+      "topic": "63",
+      "trial": "NCT04222803",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT00086840",
+      "expected": "eligible"
+    },
+    {
+      "topic": "47",
+      "trial": "NCT02455427",
+      "expected": "eligible"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT00003838",
+      "expected": "eligible"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT02023229",
+      "expected": "eligible"
+    },
+    {
+      "topic": "22",
+      "trial": "NCT03770897",
+      "expected": "eligible"
+    },
+    {
+      "topic": "2",
+      "trial": "NCT02791880",
+      "expected": "eligible"
+    },
+    {
+      "topic": "18",
+      "trial": "NCT01196572",
+      "expected": "eligible"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT02040779",
+      "expected": "eligible"
+    },
+    {
+      "topic": "46",
+      "trial": "NCT03822156",
+      "expected": "eligible"
+    },
+    {
+      "topic": "10",
+      "trial": "NCT00001356",
+      "expected": "eligible"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT04209166",
+      "expected": "eligible"
+    },
+    {
+      "topic": "2",
+      "trial": "NCT04333875",
+      "expected": "eligible"
+    },
+    {
+      "topic": "68",
+      "trial": "NCT01522183",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT01700686",
+      "expected": "eligible"
+    },
+    {
+      "topic": "24",
+      "trial": "NCT03109925",
+      "expected": "eligible"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT04254692",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT04209192",
+      "expected": "eligible"
+    },
+    {
+      "topic": "53",
+      "trial": "NCT00395538",
+      "expected": "eligible"
+    },
+    {
+      "topic": "26",
+      "trial": "NCT03305783",
+      "expected": "eligible"
+    },
+    {
+      "topic": "12",
+      "trial": "NCT02879825",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT01973387",
+      "expected": "eligible"
+    },
+    {
+      "topic": "71",
+      "trial": "NCT00975013",
+      "expected": "eligible"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT00440635",
+      "expected": "eligible"
+    },
+    {
+      "topic": "28",
+      "trial": "NCT03871933",
+      "expected": "eligible"
+    },
+    {
+      "topic": "26",
+      "trial": "NCT02212717",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT03145480",
+      "expected": "eligible"
+    },
+    {
+      "topic": "25",
+      "trial": "NCT04829890",
+      "expected": "eligible"
+    },
+    {
+      "topic": "75",
+      "trial": "NCT00674895",
+      "expected": "eligible"
+    },
+    {
+      "topic": "6",
+      "trial": "NCT02743234",
+      "expected": "eligible"
+    },
+    {
+      "topic": "35",
+      "trial": "NCT00210535",
+      "expected": "eligible"
+    },
+    {
+      "topic": "60",
+      "trial": "NCT03264482",
+      "expected": "eligible"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT02555735",
+      "expected": "eligible"
+    },
+    {
+      "topic": "8",
+      "trial": "NCT03197259",
+      "expected": "eligible"
+    },
+    {
+      "topic": "26",
+      "trial": "NCT03139383",
+      "expected": "eligible"
+    },
+    {
+      "topic": "62",
+      "trial": "NCT00005189",
+      "expected": "eligible"
+    },
+    {
+      "topic": "51",
+      "trial": "NCT01904188",
+      "expected": "eligible"
+    },
+    {
+      "topic": "20",
+      "trial": "NCT03789656",
+      "expected": "eligible"
+    },
+    {
+      "topic": "4",
+      "trial": "NCT00002663",
+      "expected": "eligible"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT03513900",
+      "expected": "eligible"
+    },
+    {
+      "topic": "32",
+      "trial": "NCT01410916",
+      "expected": "eligible"
+    },
+    {
+      "topic": "25",
+      "trial": "NCT00407888",
+      "expected": "eligible"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT03776955",
+      "expected": "eligible"
+    },
+    {
+      "topic": "34",
+      "trial": "NCT04507555",
+      "expected": "eligible"
+    },
+    {
+      "topic": "69",
+      "trial": "NCT00968890",
+      "expected": "eligible"
+    },
+    {
+      "topic": "48",
+      "trial": "NCT00848666",
+      "expected": "eligible"
+    },
+    {
+      "topic": "59",
+      "trial": "NCT01346852",
+      "expected": "eligible"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT01276886",
+      "expected": "eligible"
+    },
+    {
+      "topic": "42",
+      "trial": "NCT02982213",
+      "expected": "eligible"
+    },
+    {
+      "topic": "26",
+      "trial": "NCT00370344",
+      "expected": "eligible"
+    },
+    {
+      "topic": "19",
+      "trial": "NCT00382928",
+      "expected": "eligible"
+    },
+    {
+      "topic": "70",
+      "trial": "NCT01022632",
+      "expected": "eligible"
+    },
+    {
+      "topic": "30",
+      "trial": "NCT00271427",
+      "expected": "eligible"
+    },
+    {
+      "topic": "46",
+      "trial": "NCT03561753",
+      "expected": "eligible"
+    },
+    {
+      "topic": "15",
+      "trial": "NCT04658524",
+      "expected": "eligible"
+    },
+    {
+      "topic": "45",
+      "trial": "NCT02776202",
+      "expected": "eligible"
+    },
+    {
+      "topic": "17",
+      "trial": "NCT04649060",
+      "expected": "eligible"
+    },
+    {
+      "topic": "6",
+      "trial": "NCT00304876",
+      "expected": "eligible"
+    },
+    {
+      "topic": "2",
+      "trial": "NCT04722796",
+      "expected": "eligible"
+    },
+    {
+      "topic": "7",
+      "trial": "NCT01847651",
+      "expected": "eligible"
+    },
+    {
+      "topic": "46",
+      "trial": "NCT01811823",
+      "expected": "eligible"
+    }
+  ],
+  "requests": 1800,
+  "maxAttempts": 5400,
+  "estimatedProviderUsd": 10.8,
+  "maxRequestUsd": 0.002,
+  "decisionsPerArm": 600
+}

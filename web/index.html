@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Ariadne — Clinical trial eligibility</title>
+  <link rel="stylesheet" href="style.css" integrity="sha256-HCqyrp9RCZF8GJEtwTqox8UCF+pDgTLu6dYkT6s4Tqo=">
+</head>
+<body>
+<ariadne-app>
+  <nav class="rail" aria-label="Screens">
+    <a href="#home" class="brand" aria-label="Ariadne home"><span aria-hidden="true">◇</span><b>Ariadne</b></a>
+    <a href="#home"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>Home</span><small aria-hidden="true">Start here</small></a>
+    <a href="#patient"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Patient</span><small aria-hidden="true">Find trials for a note</small></a>
+    <a href="#claims"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></svg><span>Check an AI</span><small aria-hidden="true">Verify a chatbot's answer</small></a>
+    <a href="#team"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Trial team</span><small aria-hidden="true">Which rules cost patients</small></a>
+    <a href="#evidence"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg><span>Evidence</span><small aria-hidden="true">How well it scores</small></a>
+  </nav>
+  <div class="frame">
+    <header class="topbar">
+      <span id="crumb" class="crumb">Home</span>
+      <button id="ask-open" type="button" class="ask">Ask Ariadne</button>
+      <div class="connection">
+        <output id="network" title="Your note is read inside this browser tab. Ariadne counts every network request the page makes after you add a note, and the count stays at zero, so no server ever sees it.">Private: nothing leaves this device</output>
+        <span id="offline" class="mute" role="status" title="After the first load Ariadne saves itself in this browser, so it keeps working with no internet connection.">Saving for offline use…</span>
+      </div>
+    </header>
+  <main>
+    <section id="home" class="screen">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Clinical trial eligibility · Relate by Neo4j</p>
+          <h1 class="display">Can this patient <span class="faded">join the trial?</span></h1>
+          <p class="lead">Matching a note to trials one rule at a time misses what a note leaves out. Ariadne reads the note, walks a graph of the trial rules, and shows the path behind every answer, including what it still needs to check.</p>
+          <div class="actions">
+            <a class="button primary" href="#patient" data-try-sample>Try a sample patient <span aria-hidden="true">→</span></a>
+            <a class="button" href="#patient" data-new-note>Paste your own note</a>
+            <a class="button" href="#evidence">See the evidence</a>
+          </div>
+        </div>
+        <figure class="thread-card" aria-label="Example of how Ariadne reaches a verdict">
+          <figcaption class="eyebrow">Example · synthetic note</figcaption>
+          <ol class="thread">
+            <li><span class="kind">Note</span><span>“She has a recent heart attack (MI).”</span></li>
+            <li><span class="kind">MeSH</span><span>Myocardial Infarction → Heart Diseases → Cardiovascular Diseases</span></li>
+            <li><span class="kind">Rule</span><span>Exclusion: history of cardiovascular disease</span></li>
+            <li><span class="kind">Verdict</span><span class="pill ruled_out">✕ Ruled out</span></li>
+          </ol>
+          <a class="more" href="#patient">See why <span aria-hidden="true">→</span></a>
+        </figure>
+      </div>
+      <section class="band" aria-labelledby="pages-title">
+        <h2 id="pages-title" class="section-title">Four things you can do.</h2>
+        <ol class="steps pages">
+          <li><h3>Find trials for a patient</h3><p>Paste a note. Every trial comes back eligible, needs checking or ruled out, with the rule and the reason.</p><a class="more" href="#patient">Open Patient <span aria-hidden="true">→</span></a></li>
+          <li><h3>Check what a chatbot said</h3><p>Paste an AI's answer about a trial. Each claim is marked right, wrong or unverifiable against the same rules.</p><a class="more" href="#claims">Open Check an AI <span aria-hidden="true">→</span></a></li>
+          <li><h3>Tune a trial's rules</h3><p>For trial staff: see which exclusion rules keep the most patients out, and what loosening one would change.</p><a class="more" href="#team">Open Trial team <span aria-hidden="true">→</span></a></li>
+          <li><h3>See how well it works</h3><p>Scores on NIST's official 2021 benchmark against keyword search, including where it does not win.</p><a class="more" href="#evidence">Open Evidence <span aria-hidden="true">→</span></a></li>
+        </ol>
+      </section>
+      <section class="band" aria-labelledby="store-title">
+        <p class="eyebrow">In the Relate store right now</p>
+        <h2 id="store-title" class="section-title">Real trials, compiled into one graph.</h2>
+        <dl class="stat-row">
+          <div><dd id="stat-trials">…</dd><dt>real trials</dt></div>
+          <div><dd id="stat-rules">…</dd><dt>compiled rules</dt></div>
+          <div><dd id="stat-concepts">…</dd><dt>MeSH concepts</dt></div>
+          <div><dd id="stat-broader">…</dd><dt>BROADER links</dt></div>
+          <div><dd id="stat-cases">…</dd><dt>sample patients</dt></div>
+        </dl>
+        <p class="caption">Counted from the data this page loaded. The same graph is committed as <code>store/ariadne-registry-2021.rl</code>, and <code>npm run judge</code> checks it.</p>
+      </section>
+      <section class="band" aria-labelledby="flow-title">
+        <p class="eyebrow">How a verdict is made</p>
+        <h2 id="flow-title" class="section-title">From a note to a proof, in five steps.</h2>
+        <figure class="diagram">
+          <svg viewBox="0 0 1000 150" role="img" aria-labelledby="flow-desc">
+            <title id="flow-desc">A note is read into facts, loaded into a Relate graph, evaluated with three-valued logic, and ends as a verdict with its proof.</title>
+            <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs>
+            <g class="flow">
+              <g><rect x="0" y="20" width="170" height="90" rx="8"/><text x="85" y="55" class="t">1 · Note</text><text x="85" y="78" class="s">free text, never stored</text></g>
+              <g><rect x="207" y="20" width="170" height="90" rx="8"/><text x="292" y="55" class="t">2 · Reader</text><text x="292" y="78" class="s">concepts, certainty, dates</text></g>
+              <g><rect x="414" y="20" width="170" height="90" rx="8" class="hot"/><text x="499" y="55" class="t">3 · Relate graph</text><text x="499" y="78" class="s">paths over BROADER</text></g>
+              <g><rect x="621" y="20" width="170" height="90" rx="8"/><text x="706" y="55" class="t">4 · Evaluator</text><text x="706" y="78" class="s">true · false · unknown</text></g>
+              <g><rect x="828" y="20" width="170" height="90" rx="8"/><text x="913" y="55" class="t">5 · Verdict</text><text x="913" y="78" class="s">with the rule and the path</text></g>
+              <path d="M172 65H205" marker-end="url(#arrow)"/><path d="M379 65H412" marker-end="url(#arrow)"/><path d="M586 65H619" marker-end="url(#arrow)"/><path d="M793 65H826" marker-end="url(#arrow)"/>
+            </g>
+          </svg>
+          <figcaption>Silence is never a yes. When the note says nothing about a rule, the evaluator answers unknown and the trial is marked “needs checking”, never “eligible”.</figcaption>
+        </figure>
+      </section>
+      <section class="band" aria-labelledby="model-title">
+        <p class="eyebrow">The graph in Relate</p>
+        <h2 id="model-title" class="section-title">The note, the rule and the proof live in one graph.</h2>
+        <figure class="diagram">
+          <svg viewBox="0 0 1000 290" role="img" aria-labelledby="model-desc">
+            <title id="model-desc">A patient has a concept, which links up the MeSH hierarchy through BROADER edges to the concept that a trial rule atom mentions. The trial reaches that atom through its criterion and expression.</title>
+            <defs><marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="arrowhead"/></marker></defs>
+            <g class="model">
+              <g><rect x="20" y="50" width="170" height="56" rx="8"/><text x="105" y="74" class="k">Patient</text><text x="105" y="94" class="s">the note, in memory</text></g>
+              <g><rect x="270" y="50" width="170" height="56" rx="8"/><text x="355" y="74" class="k">Concept</text><text x="355" y="94" class="s">Myocardial Infarction</text></g>
+              <g><rect x="520" y="50" width="170" height="56" rx="8"/><text x="605" y="74" class="k">Concept</text><text x="605" y="94" class="s">Heart Diseases</text></g>
+              <g><rect x="770" y="50" width="210" height="56" rx="8" class="hot"/><text x="875" y="74" class="k">Concept</text><text x="875" y="94" class="s">Cardiovascular Diseases</text></g>
+              <g><rect x="20" y="190" width="170" height="56" rx="8"/><text x="105" y="214" class="k">Trial</text><text x="105" y="234" class="s">a registry study</text></g>
+              <g><rect x="270" y="190" width="170" height="56" rx="8"/><text x="355" y="214" class="k">Criterion</text><text x="355" y="234" class="s">one exclusion line</text></g>
+              <g><rect x="520" y="190" width="170" height="56" rx="8"/><text x="605" y="214" class="k">Expr</text><text x="605" y="234" class="s">AND · OR · NOT</text></g>
+              <g><rect x="770" y="190" width="210" height="56" rx="8"/><text x="875" y="214" class="k">Atom</text><text x="875" y="234" class="s">the rule's own wording</text></g>
+              <path d="M192 78H268" marker-end="url(#arrow2)"/><text x="230" y="68" class="e">HAS</text>
+              <path d="M442 78H518" marker-end="url(#arrow2)"/><text x="480" y="68" class="e">BROADER</text>
+              <path d="M692 78H768" marker-end="url(#arrow2)"/><text x="730" y="68" class="e">BROADER</text>
+              <path d="M192 218H268" marker-end="url(#arrow2)"/><text x="230" y="208" class="e">EXCLUDES</text>
+              <path d="M442 218H518" marker-end="url(#arrow2)"/><text x="480" y="208" class="e">ROOT</text>
+              <path d="M692 218H768" marker-end="url(#arrow2)"/><text x="730" y="208" class="e">ARG</text>
+              <path d="M875 188V108" marker-end="url(#arrow2)"/><text x="892" y="152" class="e">CONCEPT</text>
+            </g>
+          </svg>
+          <figcaption>The path from the note’s fact to the rule is a Cypher query over <code>BROADER*0..3</code>. Open any trial and the “How Relate found this” panel shows the query and the paths it returned. The note is loaded inside a transaction that rolls back.</figcaption>
+        </figure>
+      </section>
+      <section class="band" aria-labelledby="diff-title">
+        <p class="eyebrow">Why a graph</p>
+        <h2 id="diff-title" class="section-title">What keyword search cannot do.</h2>
+        <table class="compare">
+          <thead><tr><th scope="col">The question</th><th scope="col">Keyword search</th><th scope="col">Ariadne</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">“She denies heart disease.”</th><td>Matches “heart disease” and surfaces the wrong trials.</td><td>Reads the denial, so a rule about heart disease does not exclude her.</td></tr>
+            <tr><th scope="row">A recent heart attack, a rule about cardiovascular disease</th><td>No shared word, no match.</td><td>Follows MeSH from Myocardial Infarction up to Cardiovascular Diseases and applies the exclusion.</td></tr>
+            <tr><th scope="row">The note does not mention a rule</th><td>No signal either way.</td><td>Marks the trial “needs checking” and names the rule to ask about.</td></tr>
+            <tr><th scope="row">“Why was this ruled out?”</th><td>A relevance score.</td><td>The rule’s own words, the sentence from the note and the graph path that joins them.</td></tr>
+            <tr><th scope="row">Where does the note go?</th><td>Often to a server.</td><td>Nowhere. It is processed in this tab.</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="band" aria-labelledby="run-title">
+        <h2 id="run-title" class="section-title">Run it yourself.</h2>
+        <p class="lead">Node 22.13 or newer. No account, no API key, and it keeps working offline.</p>
+        <pre class="command"><code>npm ci
+npm run judge   # checks the committed Relate store
+npm run demo    # opens this app</code></pre>
+        <p class="caption">Ariadne explains trial rules. It is not medical advice.</p>
+      </section>
+    </section>
+    <section id="patient" class="screen" hidden>
+      <h1>Patient</h1>
+      <p id="status" class="lede" role="status">Preparing the local trial graph…</p>
+      <div class="stepper-row">
+        <nav class="stepper" aria-label="Patient steps">
+          <ol>
+            <li><button id="step-note-button" type="button" data-step="note" aria-current="step">1 · Note</button></li>
+            <li><button id="step-trials-button" type="button" data-step="trials" disabled>2 · Trials</button></li>
+            <li><button id="step-trial-button" type="button" data-step="trial" disabled>3 · Why and rehearse</button></li>
+          </ol>
+        </nav>
+        <div id="wording" class="wording" role="group" aria-label="Wording of explanations" hidden>
+          <span class="caption">Explain in</span>
+          <div class="tabs">
+            <button id="for-me" class="tab" type="button" aria-pressed="true">Plain words</button>
+            <button id="for-doctor" class="tab" type="button" aria-pressed="false">Clinical terms</button>
+          </div>
+        </div>
+      </div>
+      <div class="patient-flow">
+        <section id="step-note" aria-labelledby="note-title">
+          <div class="note-row">
+            <div id="note-card" class="card">
+              <h2 id="note-title">Start with a patient note</h2>
+              <div class="sample-row"><span class="caption">Or try a synthetic sample patient</span><div id="cases" class="actions" aria-label="Synthetic cases"></div></div>
+              <label for="note">Paste your own patient note</label>
+              <textarea id="note" rows="7" autocomplete="off" aria-describedby="privacy" placeholder="Paste or type any patient note here. It stays on this device. Or pick a sample patient above."></textarea>
+              <div class="note-footer">
+                <div class="note-date">
+                  <label for="ref-date">Note written on</label>
+                  <input id="ref-date" type="date" required aria-describedby="date-help">
+                  <span id="date-help" class="caption">Phrases like “two months ago” are counted from this date.</span>
+                </div>
+                <button id="run" class="primary" disabled>Find trials</button>
+              </div>
+              <p id="privacy" class="caption">This note stays on this device.</p>
+            </div>
+            <aside id="facts" class="card" aria-live="polite">
+              <p class="facts-title">Facts read from the note</p>
+              <p class="mute">Facts appear here as you type or paste a note.</p>
+            </aside>
+          </div>
+        </section>
+        <section id="results" aria-labelledby="results-title" hidden>
+          <h2 id="results-title" tabindex="-1">Trial results</h2>
+          <p id="note-excerpt" class="caption"></p>
+          <div class="tabs verdict-tabs" role="tablist" aria-label="Verdict">
+            <button id="verdict-tab-all" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-all" data-verdict="all" tabindex="-1"><span id="count-all" class="tab-count"></span><span class="tile-label">All trials</span></button>
+            <button id="verdict-tab-eligible" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-eligible" data-verdict="eligible" tabindex="-1"><span id="count-eligible" class="tab-count"></span><span class="tile-label">Eligible</span></button>
+            <button id="verdict-tab-needs_checking" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-needs_checking" data-verdict="needs_checking" tabindex="-1"><span id="count-needs_checking" class="tab-count"></span><span class="tile-label">Needs checking</span></button>
+            <button id="verdict-tab-ruled_out" class="tab" role="tab" type="button" aria-selected="false" aria-controls="verdict-panel-ruled_out" data-verdict="ruled_out" tabindex="-1"><span id="count-ruled_out" class="tab-count"></span><span class="tile-label">Ruled out</span></button>
+          </div>
+          <div id="overview" class="overview" aria-live="polite"></div>
+          <div class="toolbar">
+            <label class="filter"><span class="visually-hidden">Filter trials</span><input id="trial-filter" type="search" autocomplete="off" placeholder="Filter by condition, drug or title, for example stroke" /></label>
+            <label class="select-filter"><span class="visually-hidden">Condition</span><select id="condition-filter"><option value="">All conditions</option></select></label>
+            <label class="select-filter"><span class="visually-hidden">Phase</span><select id="phase-filter"><option value="">Any phase</option></select></label>
+            <p id="filter-count" class="caption" role="status"></p>
+            <button id="print-trials" type="button" disabled>Print shortlist</button>
+          </div>
+          <div id="ranked" aria-live="polite">
+            <div id="verdict-panel-all" role="tabpanel" aria-labelledby="verdict-tab-all" hidden><div id="list-all"></div></div>
+            <div id="verdict-panel-eligible" role="tabpanel" aria-labelledby="verdict-tab-eligible" hidden><div id="list-eligible"></div></div>
+            <div id="verdict-panel-needs_checking" role="tabpanel" aria-labelledby="verdict-tab-needs_checking" hidden><div id="list-needs_checking"></div></div>
+            <div id="verdict-panel-ruled_out" role="tabpanel" aria-labelledby="verdict-tab-ruled_out" hidden><div id="list-ruled_out"></div></div>
+          </div>
+          <nav id="pager" class="pager" aria-label="Pages"></nav>
+          <p class="caption">Ariadne explains trial rules. It is not medical advice. Open a trial to see why and to rehearse a change.</p>
+        </section>
+        <section id="trial-step" class="split" aria-label="Trial detail" hidden>
+          <nav id="trial-nav" class="trial-nav" aria-label="Trials in this list"></nav>
+          <div class="split-main">
+          <header id="trial-head" class="trial-head"></header>
+          <div class="tabs" role="tablist" aria-label="Trial detail">
+            <button id="tab-summary" class="tab" role="tab" type="button" aria-selected="true" aria-controls="panel-summary" data-tab="summary">Summary</button>
+            <button id="tab-why" class="tab" role="tab" type="button" aria-selected="false" aria-controls="panel-why" data-tab="why" tabindex="-1">Why</button>
+            <button id="tab-rehearse" class="tab" role="tab" type="button" aria-selected="false" aria-controls="panel-rehearse" data-tab="rehearse" tabindex="-1">Rehearse</button>
+          </div>
+          <div id="panel-summary" role="tabpanel" aria-labelledby="tab-summary"><div id="summary" class="summary"></div></div>
+          <div id="panel-why" role="tabpanel" aria-labelledby="tab-why" hidden>
+            <article id="detail" class="card">
+              <h2>Why</h2>
+              <p class="mute">Open a trial to see its rule evidence.</p>
+            </article>
+          </div>
+          <div id="panel-rehearse" role="tabpanel" aria-labelledby="tab-rehearse" hidden>
+            <div class="card">
+              <h2>Rehearse a change</h2>
+              <p class="caption">Try facts on this trial and watch its verdict change. Ariadne rechecks every trial and then puts the note back. Nothing is saved.</p>
+              <div id="rehearse-results" aria-live="polite"></div>
+              <div class="screening">
+                <label for="date-slider">Screening date <output id="screening-date" for="date-slider"></output></label>
+                <input id="date-slider" type="range" min="0" max="365" value="0" aria-describedby="screening-help">
+                <p id="screening-help" class="caption">What if the patient is screened later? Move the date up to one year ahead and the trial list rechecks time windows such as “within 6 months”. The dates in the note stay as written.</p>
+              </div>
+              <div id="rehearse-graph"></div>
+              <div class="actions"><button id="rehearse-reset" type="button">Reset</button></div>
+            </div>
+          </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section id="claims" class="screen" hidden>
+      <h1>Check an AI</h1>
+      <p class="lede">Chatbots often get trial eligibility wrong. Paste what one told you about a trial and Ariadne checks every claim against the trial's rules and the patient note.</p>
+      <ol class="how">
+        <li><strong>Paste the AI's answer.</strong> It should name a trial, for example “NCT00161291 is eligible”.</li>
+        <li><strong>Add the patient note</strong> so Ariadne can check the claim against the patient's facts.</li>
+        <li><strong>Read the result.</strong> <span class="pill">✓ Verified</span> the rules agree. <span class="pill ruled_out">✕ Contradicted</span> the rules disagree, with the rule shown. <span class="pill needs_checking">? Unverifiable</span> the note or the registry cannot settle it, or the trial does not exist.</li>
+      </ol>
+      <p><button id="claim-example" type="button" class="button">Fill in an example</button></p>
+      <div class="card">
+        <form id="claim-form">
+          <label for="claim-note">Patient note <span class="caption">Optional after finding trials on the Patient screen</span></label>
+          <textarea id="claim-note" rows="3" autocomplete="off" aria-describedby="claim-privacy"></textarea>
+          <p class="caption" id="claim-privacy">This note stays on this device.</p>
+          <label for="answer">AI answer</label>
+          <textarea id="answer" rows="5" autocomplete="off" required></textarea>
+          <button id="check" class="primary" type="submit" disabled>Check claims</button>
+        </form>
+        <p class="caption">Ariadne explains trial rules. It is not medical advice.</p>
+        <div id="claim-results" aria-live="polite"></div>
+      </div>
+    </section>
+    <section id="team" class="screen" hidden>
+      <h1>Trial team</h1>
+      <p class="lede">For a trial coordinator: which exclusion rules keep the most patients out? Pick a trial, see how a synthetic cohort fares against each rule, and test what happens if a rule is narrowed. Relate stages the change, counts the effect and rolls it back.</p>
+      <div>
+        <label for="trial-select">Trial</label>
+        <select id="trial-select" disabled></select>
+        <div id="team-results" aria-live="polite"></div>
+        <p class="caption">Ariadne explains trial rules. It is not medical advice.</p>
+      </div>
+    </section>
+    <section id="evidence" class="screen" hidden>
+      <h1>Evidence</h1>
+      <p class="lede">Does ranking trials with the rule graph beat plain keyword search? These are the results on NIST's 2021 patient topics, development data only, including the comparisons Ariadne does not win.</p>
+      <div id="evidence-results"></div>
+    </section>
+    <section id="print-shortlist" hidden></section>
+  </main>
+  <footer class="caption">Ariadne · Relate by Neo4j · Real registry trials · Synthetic sample patients</footer>
+  </div>
+  <dialog id="ask" class="drawer" aria-labelledby="ask-title">
+    <form method="dialog" class="drawer-head"><h2 id="ask-title">Ask Ariadne</h2><button type="submit" aria-label="Close">✕</button></form>
+    <p class="caption">Ask Ariadne uses no AI. It answers these questions straight from the verdicts on the Patient screen, so it knows only these questions, and a typed question is matched to the nearest one. Nothing leaves this tab.</p>
+    <p class="caption">For questions in your own words, an optional AI assistant runs on your computer: <code>npm run ask</code> with your own OpenRouter key. It reads the same graph results and is never sent a patient note. See docs/MCP.md.</p>
+    <div id="ask-suggestions" class="stack" aria-label="Suggested questions"></div>
+    <form id="ask-form" class="ask-form">
+      <label for="ask-input">Your question</label>
+      <input id="ask-input" type="text" autocomplete="off">
+      <button class="primary" type="submit">Ask</button>
+    </form>
+    <div id="ask-answer" aria-live="polite"></div>
+  </dialog>
+</ariadne-app>
+<script type="module" src="app.js" integrity="sha256-v28oWvB30mde8fs1T4rRvmHUtAuLKanpEk5KhH43wtI="></script>
+</body>
+</html>

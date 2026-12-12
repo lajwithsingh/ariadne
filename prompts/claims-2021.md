@@ -1,0 +1,1 @@
+Answer the eligibility question for the stated historical trial using only the supplied note and trial criteria. Use the NCT identifier and say whether the patient is eligible, not eligible, or whether the available evidence is insufficient. Where the note supports a factual claim, make it explicit in one short sentence. Do not quote the note or invent a finding.

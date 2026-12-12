@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "split": 2021,
+  "labelProvenance": "agent-written labels",
+  "purpose": "development diagnostics only; kind is copied from the source section",
+  "trials": 50,
+  "kindCorrect": 50,
+  "kindAccuracy": 1,
+  "polarityCorrect": 45,
+  "polarityAccuracy": 0.9,
+  "alwaysPositiveBaseline": 0.82,
+  "checks": [
+    {
+      "trial": "NCT01397162",
+      "rule": "NCT01397162#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00562705",
+      "rule": "NCT00562705#11",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03952845",
+      "rule": "NCT03952845#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03008369",
+      "rule": "NCT03008369#47",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03997513",
+      "rule": "NCT03997513#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01236027",
+      "rule": "NCT01236027#45",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03252392",
+      "rule": "NCT03252392#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03852433",
+      "rule": "NCT03852433#38",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02865187",
+      "rule": "NCT02865187#6",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02606383",
+      "rule": "NCT02606383#8",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04702139",
+      "rule": "NCT04702139#5",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01749384",
+      "rule": "NCT01749384#31",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00823511",
+      "rule": "NCT00823511#4",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "negative",
+        "observed": "negative"
+      }
+    },
+    {
+      "trial": "NCT01782443",
+      "rule": "NCT01782443#23",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01161966",
+      "rule": "NCT01161966#5",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00272545",
+      "rule": "NCT00272545#5",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02948166",
+      "rule": "NCT02948166#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03833011",
+      "rule": "NCT03833011#8",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00490165",
+      "rule": "NCT00490165#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02160717",
+      "rule": "NCT02160717#7",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01421797",
+      "rule": "NCT01421797#3",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02351128",
+      "rule": "NCT02351128#13",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00139828",
+      "rule": "NCT00139828#3",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "mixed",
+        "observed": "mixed"
+      }
+    },
+    {
+      "trial": "NCT02921893",
+      "rule": "NCT02921893#48",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "negative",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04138069",
+      "rule": "NCT04138069#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01677091",
+      "rule": "NCT01677091#12",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "mixed",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02752906",
+      "rule": "NCT02752906#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03018132",
+      "rule": "NCT03018132#6",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03471936",
+      "rule": "NCT03471936#5",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01466036",
+      "rule": "NCT01466036#32",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02731417",
+      "rule": "NCT02731417#1",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03623295",
+      "rule": "NCT03623295#5",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00968760",
+      "rule": "NCT00968760#15",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "negative",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04663685",
+      "rule": "NCT04663685#8",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03447340",
+      "rule": "NCT03447340#4",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "mixed",
+        "observed": "mixed"
+      }
+    },
+    {
+      "trial": "NCT01105858",
+      "rule": "NCT01105858#6",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04415138",
+      "rule": "NCT04415138#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00318708",
+      "rule": "NCT00318708#21",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "negative",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01536678",
+      "rule": "NCT01536678#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01104051",
+      "rule": "NCT01104051#6",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT02370108",
+      "rule": "NCT02370108#3",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01469663",
+      "rule": "NCT01469663#17",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "mixed",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT00466518",
+      "rule": "NCT00466518#3",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT03747874",
+      "rule": "NCT03747874#3",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01936584",
+      "rule": "NCT01936584#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04332198",
+      "rule": "NCT04332198#3",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01570231",
+      "rule": "NCT01570231#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT01202448",
+      "rule": "NCT01202448#6",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "mixed",
+        "observed": "mixed"
+      }
+    },
+    {
+      "trial": "NCT04178915",
+      "rule": "NCT04178915#2",
+      "kind": {
+        "expected": "inc",
+        "observed": "inc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    },
+    {
+      "trial": "NCT04821882",
+      "rule": "NCT04821882#5",
+      "kind": {
+        "expected": "exc",
+        "observed": "exc"
+      },
+      "polarity": {
+        "expected": "positive",
+        "observed": "positive"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "Killed": 60
+  },
+  "valid": 60,
+  "detected": 60,
+  "score": 100,
+  "files": {
+    "src/bench/agent-provider.ts": {
+      "Killed": 54
+    },
+    "src/bench/compiler-budget.ts": {
+      "Killed": 6
+    }
+  }
+}

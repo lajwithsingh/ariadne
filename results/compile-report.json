@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "split": 2021,
+  "trials": 26162,
+  "rules": 402034,
+  "deterministic": 402034,
+  "cachedModel": 0,
+  "validatorFallback": 0,
+  "cacheMiss": 0,
+  "unresolvedBySignal": {
+    "unresolved without dictionary hit": {
+      "atoms": 213740,
+      "criteria": 159592
+    },
+    "unread numeric limit": {
+      "atoms": 90525,
+      "criteria": 79561
+    },
+    "unresolved despite dictionary hit": {
+      "atoms": 67371,
+      "criteria": 63485
+    },
+    "unresolved abbreviation": {
+      "atoms": 32744,
+      "criteria": 29459
+    },
+    "other dictionary hit in resolved span": {
+      "atoms": 20654,
+      "criteria": 19471
+    },
+    "unresolved ambiguous alias": {
+      "atoms": 703,
+      "criteria": 690
+    }
+  }
+}
